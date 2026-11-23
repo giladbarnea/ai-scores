@@ -8,6 +8,11 @@
   for (const mode of ["effort", "cost"]) {
     document.querySelector(`label[for="x-${mode}"]`).click();
     await settle();
+    const intelligence = document.querySelector('[data-chart="aa-intelligence-index"] > .plot');
+    const names = [...intelligence.querySelectorAll(".name text, tspan.name")].filter(node => node.getBoundingClientRect().width);
+    assert(names.some(node => node.textContent === "4 Hydrogen"), "Gemini's chart label must retain the model number beside its icon");
+    assert(names.some(node => node.textContent === "6.2 Astra"), "GPT's chart label must omit GPT beside its icon");
+    assert(intelligence.querySelectorAll(".lab-icon").length >= names.length, "Every compact model name must have a vector lab icon");
     const wrongSizes = [];
     for (const plot of document.querySelectorAll(".panel:not([hidden]) > .plot")) {
       const svg = plot.querySelector("svg.chart");

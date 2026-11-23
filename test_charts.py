@@ -37,6 +37,22 @@ class ChartCoverageTests(unittest.TestCase):
         rendered = charts.plot_html(metric, charts.LAYOUTS[0], "effort")
         self.assertIn("1469", rendered, "A crowded nearest-score label must find a farther placement, not abort the build")
 
+    def test_compact_curve_labels_include_static_icons_and_preserve_full_tooltips(self) -> None:
+        metric = next(metric for metric in charts.CURVES if metric.name == "AA Intelligence Index")
+        for layout in charts.LAYOUTS[:2]:
+            with self.subTest(layout=layout.name):
+                rendered = charts.plot_html(metric, layout, "effort")
+                self.assertIn('<svg class="lab-icon"', rendered)
+                self.assertIn(">4 Hydrogen</text>", rendered)
+                self.assertIn(">6.2 Astra</text>", rendered)
+                self.assertIn("Gemini 4 Hydrogen</span>", rendered, "Tooltips keep the full model name")
+                self.assertNotIn("\u2003", rendered, "Static labels must replace the reserved space with an actual icon")
+        metric = next(metric for metric in charts.CURVES if metric.name == "DeepSWE v1.1")
+        rendered = charts.plot_html(metric, charts.LAYOUTS[0], "effort")
+        label = re.search(r'<g class="name m-mai-code-2">(.*?)</g>', rendered, re.DOTALL)[1]
+        self.assertIn("MAI Code 2", label)
+        self.assertNotIn("lab-icon", label, "MAI keeps its name without a lab icon")
+
     def test_reported_ranking_can_use_an_elo_scale(self) -> None:
         metric = charts.ReportedMetric("Example ranking", "Elo", {
             charts.GPT_6_ASTRA: (1318.0, "not stated"),

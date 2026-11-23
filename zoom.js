@@ -351,6 +351,7 @@
     element(element(templates, "g", { class: "name" }), "text", { x: x(lastLevel + 0.32) + 5 + scoreTemplate.getBBox().width },
       { fontFamily: "Menlo, monospace", fontSize: `${9 * labelScale}px`, fill: "var(--ink-3)" });
     filteredLabels(chart, metric, markers, labelScale);
+    decorateLabIcons(chart);
     templates.remove();
   }
 
@@ -462,6 +463,29 @@
     return Boolean(scoreTicks || costTicks || (effortTicks && `${effortTicks.low},${effortTicks.high}` !== plot.dataset.fullXLimits));
   }
 
+  const labIcons = data.labIcons;
+  const compactName = name => name.startsWith("MAI ") ? name : "\u2003" + name.replace(/^(GPT-|Gemini )/, "");
+
+  function decorateLabIcons(plot) {
+    const labels = [...plot.querySelectorAll(".name text, tspan.name")]
+      .filter(text => text.textContent.startsWith("\u2003") && text.getClientRects().length)
+      .map(text => ({ text, start: text.getStartPositionOfChar(0), anchor: getComputedStyle(text).textAnchor }));
+    for (const { text, start, anchor } of labels) {
+      const model = data.models.find(model => text.closest(".m-" + model.slug)
+        || text.parentElement.dataset.model === model.slug);
+      const lab = model.name.startsWith("GPT-") ? "openai" : model.name.startsWith("Gemini ") ? "googlegemini"
+        : "anthropic";
+      const fontSize = parseFloat(getComputedStyle(text).fontSize);
+      const icon = element(text.ownerSVGElement, "svg", { x: start.x, y: start.y - fontSize * 0.76, width: fontSize * 0.8, height: fontSize * 0.8,
+        viewBox: "0 0 24 24", class: "lab-icon", "aria-hidden": "true" }, { fill: "var(--ink-3)" });
+      if (text.tagName === "tspan") text.parentElement.before(icon);
+      else text.before(icon);
+      text.textContent = text.textContent.slice(1);
+      if (anchor !== "end") text.setAttribute("dx", Number(text.getAttribute("dx") || 0) + fontSize);
+      element(icon, "path", { d: labIcons[lab] });
+    }
+  }
+
   function filteredLabels(plot, metric, points, labelScale = 1) {
     const svg = plot.querySelector("svg");
     const group = element(svg, "g", { class: "filtered-labels" });
@@ -482,9 +506,10 @@
       element(group, "path", { d: `M${point.x + 5},${point.y} L${labelX - 4},${heights[index] + offset}` },
         { stroke: "var(--baseline)", strokeWidth: "0.6", fill: "none" });
       for (const [role, template, value] of [["end", scoreTemplate, point.score.toFixed(metric.decimals)],
-                                           ["name", nameTemplate, point.model.name]]) {
+                                           ["name", nameTemplate, compactName(point.model.name)]]) {
         const parent = element(group, "g", { class: `${role} m-${point.model.slug}`, "data-level": data.levels[point.level] });
         const label = template.cloneNode(true);
+        label.removeAttribute("dx");
         label.setAttribute("y", heights[index] + offset);
         label.setAttribute("dominant-baseline", "middle");
         label.textContent = value;
@@ -505,12 +530,12 @@
     const offset = Math.max(top - heights[0], Math.min(0, bottom - heights.at(-1)));
     ends.forEach((point, index) => {
       const label = element(group, "text", { x: point.x + 7, y: heights[index] + offset, "dominant-baseline": "middle",
-        "data-level": data.levels[point.level] },
+        "data-level": data.levels[point.level], "data-model": point.model.slug },
         { fontSize: `${9.5 * labelScale}px`, fontWeight: "500", fill: "var(--ink-1)", stroke: "var(--surface)",
           strokeWidth: "3px", paintOrder: "stroke", strokeLinejoin: "round" });
       label.textContent = point.score.toFixed(metric.decimals);
-      element(label, "tspan", { dx: "5" }, { fontFamily: "Menlo, monospace", fontSize: `${9 * labelScale}px`, fontWeight: "400",
-        fill: "var(--ink-3)" }).textContent = point.model.name;
+      element(label, "tspan", { dx: "5", class: "name" }, { fontFamily: "Menlo, monospace", fontSize: `${9 * labelScale}px`, fontWeight: "400",
+        fill: "var(--ink-3)" }).textContent = compactName(point.model.name);
       const box = label.getBBox();
       const x = clamp(point.x + 7, left, right - box.width);
       label.setAttribute("x", x);
@@ -849,6 +874,7 @@
       if (plot.dataset.mode === "cost") updateCostDominance(plot, metric, allPoints, points);
       if (redrawLabels && points.length) filteredLabels(plot, metric, points);
     }
+    decorateLabIcons(document);
   }
 
   function readViewFromUrl() {

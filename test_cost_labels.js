@@ -37,9 +37,10 @@
           .map(marker => data.levels.indexOf(marker.dataset.level));
         if (!points.length) continue;
         const costliest = points.sort((first, second) => metric.costs[model.slug][first] - metric.costs[model.slug][second]).at(-1);
-        const label = labels.find(label => label.textContent.endsWith(model.name));
+        const name = model.name.replace(/^(GPT-|Gemini )/, "");
+        const label = labels.find(label => label.textContent.endsWith(name));
         const expected = metric.scores[model.slug][costliest].toFixed(metric.decimals);
-        assert(label?.textContent === `${expected}${model.name}`,
+        assert(label?.textContent === `${expected}${name}`,
           `${plot.dataset.metric}: ${model.name} must label its costliest visible point, expected ${expected}, got ${label?.textContent}`);
       }
     }
@@ -51,7 +52,7 @@
   setModels(["gemini-4-carbon"]);
   await settle();
   const cursor = document.querySelector('.panel[data-chart="cursorbench-4-1"] > .plot');
-  assert(cursor.querySelector(".filtered-labels").textContent.includes("55.0Gemini 4 Carbon"),
+  assert(cursor.querySelector(".filtered-labels").textContent.includes("55.04 Carbon"),
     "Carbon's costliest CursorBench point is low ($8.64, 55.0), not its highest-effort high point ($8.52, 61.5)");
   document.querySelector("#models-all").click();
   await settle();

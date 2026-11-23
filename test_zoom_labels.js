@@ -31,6 +31,7 @@
   const checkLabels = (mode, expected) => {
     assert(!zoom.querySelector(".zoom-legend"), "Zoom must identify models beside their points, not reserve space for a legend");
     const group = zoom.querySelector(".filtered-labels");
+    assert(group.querySelectorAll(".lab-icon").length === expected.length, "Every zoom model needs its vector lab icon");
     const labels = [...group.querySelectorAll(mode === "cost" ? ":scope > text" : ".end text")];
     assert(labels.length === expected.length, `${mode} zoom needs ${expected.length} score labels, got ${labels.length}`);
     const names = [...group.querySelectorAll(".name text")];
@@ -52,9 +53,9 @@
       Math.min(first.right, second.right) - Math.max(first.left, second.left) > 0.5
       && Math.min(first.bottom, second.bottom) - Math.max(first.top, second.top) > 0.5)), `${mode} zoom labels must not overlap`);
   };
-  const ends = [["71.3", "Gemini 4 Neon"], ["63.8", "GPT-6 Astra"], ["72.2", "GPT-6.2 Astra"],
-    ["58.8", "GPT-6.1 Sol"], ["64.0", "GPT-6.2 Sol"], ["80.2", "Fable 5.2"], ["67.9", "Opus 5.5"],
-    ["53.3", "Sonnet 5.5"], ["69.1", "Gemini 4 Carbon"], ["58.8", "Gemini 4 Hydrogen"]];
+  const ends = [["71.3", "4 Neon"], ["63.8", "6 Astra"], ["72.2", "6.2 Astra"],
+    ["58.8", "6.1 Sol"], ["64.0", "6.2 Sol"], ["80.2", "Fable 5.2"], ["67.9", "Opus 5.5"],
+    ["53.3", "Sonnet 5.5"], ["69.1", "4 Carbon"], ["58.8", "4 Hydrogen"]];
   for (const mode of ["cost", "effort"]) {
     document.querySelector("#models-all").click();
     document.querySelector("#levels-all").click();
@@ -76,7 +77,7 @@
     drag(plot, { clientX: center.x - 6, clientY: center.y - 6 }, { clientX: center.x + 6, clientY: center.y + 6 });
     assert(zoom.querySelectorAll("circle").length === 1, `${mode} narrow selection must keep only Sol low`);
     checkRatio(1);
-    checkLabels(mode, [["34.5", "GPT-6.2 Sol"]]);
+    checkLabels(mode, [["34.5", "6.2 Sol"]]);
     const narrowBounds = zoom.querySelector("clipPath rect");
     const scoreTicks = [...zoom.querySelectorAll("text")].filter(label => Number(label.getAttribute("x")) < Number(narrowBounds.getAttribute("x"))
       && /^\d+(\.\d+)?$/.test(label.textContent)).map(label => Number(label.textContent));

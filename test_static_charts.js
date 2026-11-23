@@ -6,6 +6,10 @@
     document.querySelector(`label[for="x-${mode}"]`).click();
     const plots = [...document.querySelectorAll(".panel .plot")].filter(plot => plot.getBoundingClientRect().width);
     assert(plots.length > 80, `Without JavaScript, ${mode} must still render the benchmark collection, got ${plots.length}`);
+    const intelligence = plots.find(plot => plot.dataset.metric === "aa-intelligence-index");
+    assert(intelligence.querySelectorAll(".lab-icon path").length > 0, "No-JavaScript charts must contain real SVG lab icons");
+    assert([...intelligence.querySelectorAll(".name text")].some(text => text.textContent === "4 Hydrogen"),
+      "No-JavaScript charts must retain the compact model number and name");
     const outside = [];
     for (const plot of plots) {
       const card = plot.closest(".panel").getBoundingClientRect();

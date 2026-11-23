@@ -26,6 +26,7 @@ from matplotlib import font_manager
 from matplotlib.artist import Artist
 from matplotlib.axes import Axes
 from matplotlib.backend_bases import RendererBase
+from matplotlib.backends.backend_agg import RendererAgg
 from matplotlib.lines import Line2D
 from matplotlib.path import Path as MatplotlibPath
 from matplotlib.text import Annotation, Text
@@ -1965,8 +1966,18 @@ MARKER_RING = 1.6
 LABEL_FONT_SIZE = 9.5
 END_LABEL_MIN_GAP_POINTS = 14
 NAME_FONT_SIZE = 9
+LAB_ICONS = json.loads((Path(__file__).parent / "lab_icons.json").read_text())
 NAME_FONT_FAMILY = "Menlo"  # ships with macOS and iOS, so the SVG renders the font it was measured in
 NAME_GAP_POINTS = 5
+
+
+def icon_label_name(name: str) -> str:
+    """Reserve one em for a lab icon before the compact chart-only name.
+
+    >>> icon_label_name("GPT-6.2 Sol")
+    '\\u20036.2 Sol'
+    """
+    return name if name.startswith("MAI ") else "\u2003" + re.sub(r"^(GPT-|Gemini )", "", name)
 
 
 
@@ -2329,7 +2340,8 @@ def draw_end_labels(axes: Axes, metric: Metric) -> None:
     widest_end = max(text.get_window_extent(renderer).x1 for text in axes.texts)
     name_x = from_display((widest_end + NAME_GAP_POINTS * axes.figure.dpi / 72, 0))[0]
     for (model, _, _), label_y in zip(ends, label_ys):
-        axes.text(name_x, label_y, model.name, color=TEXT_MUTED.value, fontsize=NAME_FONT_SIZE, family=NAME_FONT_FAMILY,
+        name = icon_label_name(model.name)
+        axes.text(name_x, label_y, name, color=TEXT_MUTED.value, fontsize=NAME_FONT_SIZE, family=NAME_FONT_FAMILY,
                   va="center", ha="left", gid=element_id("name", model))
 
 
@@ -2445,9 +2457,13 @@ def draw_cost_panel(axes: Axes, metric: Metric) -> None:
     axes.figure.canvas.draw()
     for model in models:
         _, cost, score = max(cost_points(metric, model), key=lambda point: (point[1], point[0]))
-        parts = [value_part(metric, score), (model.name, DIM_LABEL_STYLE)]
+        name = icon_label_name(model.name)
+        parts = [value_part(metric, score), (name, DIM_LABEL_STYLE)]
         place_label(axes, metric, (cost, score), parts, COST_END_PLACEMENTS, element_id("end", model), model, models,
                     required=False)
+        for text in axes.texts:
+            if text.get_text() == name:
+                text.set_gid(element_id("name", model))
 
 
 def inline_svg(svg: str) -> str:
@@ -2463,9 +2479,28 @@ def inline_svg(svg: str) -> str:
     for color in COLORS:
         svg = svg.replace(color.value, f"var(--{color.variable})")
     svg = re.sub(r'__level-([a-z-]+)"', r'" data-level="\1"', svg)
-    return re.sub(r'id="([a-z-]+)((?:__[a-z0-9-]+)+)"',
+    svg = re.sub(r'id="([a-z-]+)((?:__[a-z0-9-]+)+)"',
                   lambda match: 'class="' + " ".join([match[1], *(f"m-{slug}" for slug in match[2].split("__")[1:])]) + '"',
                   svg)
+    return re.sub(r'(<g class="name m-([^"]+)">[\s\S]*?)<text([^>]*)>([^<]*)</text>', inline_label_icon, svg)
+
+
+def inline_label_icon(match: re.Match[str]) -> str:
+    """Render a compact name's lab icon into the static SVG, including the no-script chart."""
+    group, slug, attributes, name = match.groups()
+    if not name.startswith("\u2003"):
+        return match[0]
+    model = next(model for model in MODELS if model.slug == slug)
+    lab = "openai" if model.name.startswith("GPT-") else "googlegemini" if model.name.startswith("Gemini ") else "anthropic"
+    x, y = (float(re.search(fr' {axis}="([^"]+)"', attributes)[1]) for axis in ("x", "y"))
+    font = font_manager.FontProperties(family=NAME_FONT_FAMILY, size=NAME_FONT_SIZE)
+    text_width = RendererAgg(1, 1, 144).get_text_width_height_descent(name, font, False)[0] / 2
+    icon_x = x - text_width if "text-anchor: end" in attributes else x
+    offset = "" if "text-anchor: end" in attributes else f' dx="{NAME_FONT_SIZE}"'
+    icon = (f'<svg class="lab-icon" x="{icon_x}" y="{y - NAME_FONT_SIZE * 0.76}" '
+            f'width="{NAME_FONT_SIZE * 0.8}" height="{NAME_FONT_SIZE * 0.8}" viewBox="0 0 24 24" '
+            f'aria-hidden="true" style="fill:var(--ink-3)"><path d="{LAB_ICONS[lab]}"/></svg>')
+    return f'{group}{icon}<text{attributes}{offset}>{name[1:]}</text>'
 
 
 def level_column_html(axes: Axes, metric: Metric, index: int) -> str:
@@ -2511,6 +2546,16 @@ def plot_html(metric: Metric, layout: Layout, mode: Mode) -> str:
     width, height = layout.figure_size
     bottom = AXES_BOTTOM + (COST_AXIS_LABEL_HEIGHT if mode == "cost" else 0.25 if layout.name == "phone" else 0)
     right = COST_AXES_RIGHT if mode == "cost" else AXES_RIGHT
+    if mode == "effort":
+        font = font_manager.FontProperties(family=NAME_FONT_FAMILY)
+        renderer = RendererAgg(1, 1, 144)
+        font.set_size(NAME_FONT_SIZE)
+        original_width = max(renderer.get_text_width_height_descent(model.name, font, False)[0] for model in metric.models)
+        names = [icon_label_name(model.name) for model in metric.models]
+        compact_width = max(renderer.get_text_width_height_descent(name, font, False)[0] for name in names)
+        levels = [index for model in metric.models for index, _ in present_points(metric.scores[model])]
+        span = max(levels) - min(levels) + 1.75
+        right -= (original_width - compact_width) / 144 / (1 - 0.58 / span)
     plt.rcParams["svg.hashsalt"] = f"{metric.name} {layout.name} {mode}"  # keeps SVG ids unique across the page
     figure = plt.figure(figsize=(width, height), dpi=144)
     axes = figure.add_axes((AXES_LEFT / width, bottom / height,
@@ -2833,7 +2878,7 @@ figcaption p { margin: 2px 0 0; font-size: 13px; color: var(--ink-3); }
 @media (max-width: 699.98px) { .panel { padding: 12px 10px 6px; } }
 $layouts
 .chart { display: block; width: 100%; height: auto; overflow: visible; }
-.plot.phone :is(text, tspan) { font-size: 9px !important; }
+.plot :is(text, tspan) { font-size: 9px !important; }
 .meeting, .meeting-line { display: none; }
 .column { position: absolute; }
 .column::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px solid var(--baseline); opacity: 0; }
@@ -3000,6 +3045,7 @@ def chart_data() -> dict[str, object]:
                                                  for chart, runner in version.runners.items()]}
             for version in family]} for name, family in BENCHMARK_VERSIONS.items()],
         "levels": EFFORT_LEVELS,
+        "labIcons": LAB_ICONS,
         "layouts": [{"name": layout.name, "minViewport": layout.min_viewport} for layout in LAYOUTS],
         "markerRadius": MARKER_SIZE / 2,
         "endLabelGap": END_LABEL_MIN_GAP_POINTS,
