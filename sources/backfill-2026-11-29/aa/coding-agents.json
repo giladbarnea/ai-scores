@@ -1,0 +1,3220 @@
+{
+  "rows": [
+    {
+      "id": "f547ba043e9627fd184c2e7e5fb35998",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Antigravity CLI",
+      "agentSlug": "antigravity-cli",
+      "provider": "google",
+      "display": {
+        "agent": "Antigravity CLI",
+        "model": "Gemini 4 Neon (Xhigh)"
+      },
+      "displayLabel": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
+      "model": {
+        "release": {
+          "shortName": "Gemini 4 Neon"
+        },
+        "name": "Gemini 4 Neon (Xhigh)",
+        "suffix": "Xhigh",
+        "shortSuffix": "xhigh",
+        "isReasoning": true,
+        "effort": {
+          "slug": "xhigh",
+          "label": "xhigh",
+          "level": 50
+        }
+      },
+      "shortLabel": "Antigravity CLI - Gemini 4 Neon (xhigh)",
+      "agentRelease": {
+        "key": "Antigravity CLI:gemini-4-neon",
+        "name": "Antigravity CLI - Gemini 4 Neon"
+      },
+      "agentCreator": {
+        "slug": "google",
+        "name": "Google",
+        "color": "#34A853",
+        "logo": "/img/logos/google.svg"
+      },
+      "modelCreators": [
+        {
+          "slug": "google",
+          "name": "Google",
+          "color": "#34A853",
+          "logo": "/img/logos/google.svg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": false,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 188,
+            "reviewedAttemptCount": 188,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.430252272727273,
+            "inputTokens": 20342521.88131313,
+            "outputTokens": 130415.41161616161
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.67741935483871,
+            "inputTokens": 9712972.809139784,
+            "outputTokens": 65722.45967741935
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 198,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 198,
+            "passingAttemptCount": 129,
+            "reviewedAttemptCount": 129,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 6,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 129
+              }
+            ],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.651515151515151,
+            "inputTokens": 11113477.095959596,
+            "outputTokens": 180782.88888888888
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 966,
+        "refusedAttemptCount": 0,
+        "hardStopAttemptCount": 0,
+        "recoveredAttemptCount": 0,
+        "fallbackAttemptCount": 0,
+        "rate": 0,
+        "refusals": []
+      },
+      "indexScore": 0.586395593027045,
+      "mean": {
+        "reward": 0.586395593027045,
+        "costUsd": 6.860329686294014,
+        "agentWallTimeSec": 1829.08641596068,
+        "steps": 177.128244813729,
+        "inputTokens": 13722990.5954708,
+        "outputTokens": 125640.253394157,
+        "cacheTokens": 13238342.4809656,
+        "cacheHitRate": 0.952402639303402,
+        "totalTokens": 13848630.848865
+      },
+      "sums": {
+        "costUsd": 2227.5528720052243
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": 1.9736575605483306,
+          "p25": 3.5963390689858254,
+          "p50": 5.493677270994034,
+          "p75": 8.762926527534558,
+          "p95": 16.19905447126667
+        },
+        "totalTokens": {
+          "p05": 2272707.88333333,
+          "p25": 5682498.83333333,
+          "p50": 10683322.6666667,
+          "p75": 19230656.3333333,
+          "p95": 39515077.4166666
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.5.8",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.5.8",
+            "dateReleased": null
+          }
+        }
+      }
+    },
+    {
+      "id": "7853ef55ffc046be0c351cb5ba7d0290",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Codex",
+      "agentSlug": "codex",
+      "provider": "openai",
+      "display": {
+        "agent": "Codex",
+        "model": "GPT-6.2 Astra (Max)"
+      },
+      "displayLabel": "Codex - GPT-6.2 Astra (Max)",
+      "model": {
+        "release": {
+          "shortName": "GPT-6.2 Astra"
+        },
+        "name": "GPT-6.2 Astra (Max)",
+        "suffix": "Max",
+        "shortSuffix": "max",
+        "isReasoning": true,
+        "effort": {
+          "slug": "max",
+          "label": "max",
+          "level": 60
+        }
+      },
+      "shortLabel": "Codex - GPT-6.2 Astra (max)",
+      "agentRelease": {
+        "key": "Codex:gpt-6-2-astra",
+        "name": "Codex - GPT-6.2 Astra"
+      },
+      "agentCreator": {
+        "slug": "openai",
+        "name": "OpenAI",
+        "color": "#1f1f1f",
+        "logo": "/img/logos/openai.svg"
+      },
+      "modelCreators": [
+        {
+          "slug": "openai",
+          "name": "OpenAI",
+          "color": "#1f1f1f",
+          "logo": "/img/logos/openai.svg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": false,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 181,
+            "reviewedAttemptCount": 181,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.416667929292929,
+            "inputTokens": 6361974.601010101,
+            "outputTokens": 47452.69191919192
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 8,
+            "hardStopAttemptCount": 8,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0.021505376344086023,
+            "refusals": [
+              {
+                "turn": 0,
+                "attemptCount": 6,
+                "outcome": "hard_stop",
+                "chain": [],
+                "rate": 0.016129032258064516
+              },
+              {
+                "turn": 19,
+                "attemptCount": 1,
+                "outcome": "hard_stop",
+                "chain": [],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 63,
+                "attemptCount": 1,
+                "outcome": "hard_stop",
+                "chain": [],
+                "rate": 0.002688172043010753
+              }
+            ]
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.551075268817204,
+            "inputTokens": 3448526.1639344264,
+            "outputTokens": 31668.43169398907
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 198,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 198,
+            "passingAttemptCount": 126,
+            "reviewedAttemptCount": 126,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 126
+              }
+            ],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.636363636363636,
+            "inputTokens": 4056772.707070707,
+            "outputTokens": 49952.76262626263
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 966,
+        "refusedAttemptCount": 8,
+        "hardStopAttemptCount": 8,
+        "recoveredAttemptCount": 0,
+        "fallbackAttemptCount": 0,
+        "rate": 0.007168458781362008,
+        "refusals": [
+          {
+            "turn": 0,
+            "attemptCount": 6,
+            "outcome": "hard_stop",
+            "chain": [],
+            "rate": 0.005376344086021505
+          },
+          {
+            "turn": 19,
+            "attemptCount": 1,
+            "outcome": "hard_stop",
+            "chain": [],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 63,
+            "attemptCount": 1,
+            "outcome": "hard_stop",
+            "chain": [],
+            "rate": 0.000896057347670251
+          }
+        ]
+      },
+      "indexScore": 0.534702278157923,
+      "mean": {
+        "reward": 0.534702278157923,
+        "costUsd": 5.116919949371592,
+        "agentWallTimeSec": 1506.74742166287,
+        "steps": 51.0223199739329,
+        "inputTokens": 4622424.49067174,
+        "outputTokens": 43024.6287464812,
+        "cacheTokens": 4489945.72040073,
+        "cacheHitRate": 0.953712235411027,
+        "totalTokens": 4665449.11941823
+      },
+      "sums": {
+        "costUsd": 1658.800040630144
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": 1.5094272383032086,
+          "p25": 3.0047806835625854,
+          "p50": 4.67047546068703,
+          "p75": 6.269246814676884,
+          "p95": 9.834076169836237
+        },
+        "totalTokens": {
+          "p05": 705736.883333333,
+          "p25": 1975266.58333333,
+          "p50": 3899159.16666667,
+          "p75": 5973098.83333333,
+          "p95": 11137689.55
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "0.166.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.166.0",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "0.166.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.166.0",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "0.166.0",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "0.166.0",
+            "dateReleased": null
+          }
+        }
+      }
+    },
+    {
+      "id": "ad1f505937d9446886b286573593bd42",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Mistral Vibe",
+      "agentSlug": "mistral-vibe",
+      "provider": "mistral",
+      "display": {
+        "agent": "Mistral Vibe",
+        "model": "Mistral Large 4 (High)"
+      },
+      "displayLabel": "Mistral Vibe - Mistral Large 4 (High)",
+      "model": {
+        "release": {
+          "shortName": "Mistral Large 4"
+        },
+        "name": "Mistral Large 4 (High)",
+        "suffix": "High",
+        "shortSuffix": "high",
+        "isReasoning": true,
+        "effort": {
+          "slug": "high",
+          "label": "high",
+          "level": 40
+        }
+      },
+      "shortLabel": "Mistral Vibe - Mistral Large 4 (high)",
+      "agentRelease": {
+        "key": "Mistral Vibe:mistral-large-4",
+        "name": "Mistral Vibe - Mistral Large 4"
+      },
+      "agentCreator": {
+        "slug": "mistral",
+        "name": "Mistral",
+        "color": "#f32e02",
+        "logo": "/img/logos/mistral.svg"
+      },
+      "modelCreators": [
+        {
+          "slug": "mistral",
+          "name": "Mistral",
+          "color": "#f32e02",
+          "logo": "/img/logos/mistral.svg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": false,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 91,
+            "reviewedAttemptCount": 91,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.20470404040404,
+            "inputTokens": 9516608.414141415,
+            "outputTokens": 73696.54292929293
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.588709677419355,
+            "inputTokens": 2855366.85483871,
+            "outputTokens": 27802.333333333332
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 197,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 197,
+            "passingAttemptCount": 87,
+            "reviewedAttemptCount": 87,
+            "flaggedAttemptCount": 3,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 1,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 87
+              }
+            ],
+            "rate": 0.015151515151515152
+          },
+          "mean": {
+            "reward": 0.424242424242424,
+            "inputTokens": 15491872.537878787,
+            "outputTokens": 293104.70707070705
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 965,
+        "refusedAttemptCount": 0,
+        "hardStopAttemptCount": 0,
+        "recoveredAttemptCount": 0,
+        "fallbackAttemptCount": 0,
+        "rate": 0,
+        "refusals": []
+      },
+      "indexScore": 0.405885380688606,
+      "mean": {
+        "reward": 0.405885380688606,
+        "costUsd": 1.34308297720647,
+        "agentWallTimeSec": 2942.37109107201,
+        "steps": 107.277859237537,
+        "inputTokens": 9287949.26895297,
+        "outputTokens": 131534.527777778,
+        "cacheTokens": 8626514.31649832,
+        "cacheHitRate": 0.91676496421076,
+        "totalTokens": 9419483.79673075
+      },
+      "sums": {
+        "costUsd": 358.629537256667
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": 0.124922121333333,
+          "p25": 0.338076713333333,
+          "p50": 0.60766314,
+          "p75": 1.29184420166667,
+          "p95": 3.752975429
+        },
+        "totalTokens": {
+          "p05": 679047.816666667,
+          "p25": 2161813.66666667,
+          "p50": 4621701.16666667,
+          "p75": 9769309.91666667,
+          "p95": 24236369.8166667
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "3.0.0-v14",
+            "dateReleased": null
+          }
+        }
+      }
+    },
+    {
+      "id": "7989f86ae8d744efb7608655672ab296",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Grok Build",
+      "agentSlug": "grok-build",
+      "provider": "xai",
+      "display": {
+        "agent": "Grok Build",
+        "model": "Grok 4.7 (Xhigh)"
+      },
+      "displayLabel": "Grok Build - Grok 4.7 (Xhigh)",
+      "model": {
+        "release": {
+          "shortName": "Grok 4.7"
+        },
+        "name": "Grok 4.7 (Xhigh)",
+        "suffix": "Xhigh",
+        "shortSuffix": "xhigh",
+        "isReasoning": true,
+        "effort": {
+          "slug": "xhigh",
+          "label": "xhigh",
+          "level": 50
+        }
+      },
+      "shortLabel": "Grok Build - Grok 4.7 (xhigh)",
+      "agentRelease": {
+        "key": "Grok Build:grok-4-7",
+        "name": "Grok Build - Grok 4.7"
+      },
+      "agentCreator": {
+        "slug": "xai",
+        "name": "SpaceXAI",
+        "color": "#736cd3",
+        "logo": "/img/logos/spacexai.svg"
+      },
+      "modelCreators": [
+        {
+          "slug": "xai",
+          "name": "SpaceXAI",
+          "color": "#736cd3",
+          "logo": "/img/logos/spacexai.svg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": false,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 130,
+            "reviewedAttemptCount": 130,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.296926262626263,
+            "inputTokens": 17734050.17929293,
+            "outputTokens": 111176.03282828283
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.629032258064516,
+            "inputTokens": 7966825.954301075,
+            "outputTokens": 57168.37634408602
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 198,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 198,
+            "passingAttemptCount": 64,
+            "reviewedAttemptCount": 64,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 64
+              }
+            ],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.323232323232323,
+            "inputTokens": 25135458.641414143,
+            "outputTokens": 196677.30303030304
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 966,
+        "refusedAttemptCount": 0,
+        "hardStopAttemptCount": 0,
+        "recoveredAttemptCount": 0,
+        "fallbackAttemptCount": 0,
+        "rate": 0,
+        "refusals": []
+      },
+      "indexScore": 0.416396947974367,
+      "mean": {
+        "reward": 0.416396947974367,
+        "costUsd": 15.3499017442707,
+        "agentWallTimeSec": 2197.9586924351,
+        "steps": 174.243021613989,
+        "inputTokens": 16945444.9250027,
+        "outputTokens": 121673.904067557,
+        "cacheTokens": 16463717.1334854,
+        "cacheHitRate": 0.953059170554515,
+        "totalTokens": 17067118.8290703
+      },
+      "sums": {
+        "costUsd": 4362.72394533334
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": 1.8838222,
+          "p25": 4.1541155,
+          "p50": 7.73844566666667,
+          "p75": 14.9332968333333,
+          "p95": 35.5905699666666
+        },
+        "totalTokens": {
+          "p05": 2633388.93333333,
+          "p25": 6116622.41666667,
+          "p50": 10464344.5,
+          "p75": 17388810.1666667,
+          "p95": 36468419.1166667
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.0.40",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.40",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.0.40",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.40",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.0.40",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.0.40",
+            "dateReleased": null
+          }
+        }
+      }
+    },
+    {
+      "id": "e9150db5061429910b5341e4f8bdc7a1",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Muse Code",
+      "agentSlug": "muse-code",
+      "provider": "meta",
+      "display": {
+        "agent": "Muse Code",
+        "model": "Muse Wonder Full (Max)"
+      },
+      "displayLabel": "Muse Code - Muse Wonder Full (Max)",
+      "model": {
+        "release": {
+          "shortName": "Muse Wonder Full"
+        },
+        "name": "Muse Wonder Full (Max)",
+        "suffix": "Max",
+        "shortSuffix": "max",
+        "isReasoning": true,
+        "effort": {
+          "slug": "max",
+          "label": "max",
+          "level": 60
+        }
+      },
+      "shortLabel": "Muse Code - Muse Wonder Full (max)",
+      "agentRelease": {
+        "key": "Muse Code:muse-wonder-full",
+        "name": "Muse Code - Muse Wonder Full"
+      },
+      "agentCreator": {
+        "slug": "meta",
+        "name": "Meta",
+        "color": "#0089f4",
+        "logo": "/img/logos/meta.svg"
+      },
+      "modelCreators": [
+        {
+          "slug": "meta",
+          "name": "Meta",
+          "color": "#0089f4",
+          "logo": "/img/logos/meta.svg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": true,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 155,
+            "reviewedAttemptCount": 155,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.350192171717172,
+            "inputTokens": 19139979.987373736,
+            "outputTokens": 78349.1994949495
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.688172043010753,
+            "inputTokens": 6628007.360215054,
+            "outputTokens": 42390.31989247312
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 198,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 198,
+            "passingAttemptCount": 119,
+            "reviewedAttemptCount": 119,
+            "flaggedAttemptCount": 1,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 2,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 119
+              }
+            ],
+            "rate": 0.005050505050505051
+          },
+          "mean": {
+            "reward": 0.595959595959596,
+            "inputTokens": 21090642.767676767,
+            "outputTokens": 143271.72727272726
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 966,
+        "refusedAttemptCount": 0,
+        "hardStopAttemptCount": 0,
+        "recoveredAttemptCount": 0,
+        "fallbackAttemptCount": 0,
+        "rate": 0,
+        "refusals": []
+      },
+      "indexScore": 0.544774603562507,
+      "mean": {
+        "reward": 0.544774603562507,
+        "costUsd": null,
+        "agentWallTimeSec": 2023.26472379711,
+        "steps": 202.387884218529,
+        "inputTokens": 15619543.3717552,
+        "outputTokens": 88003.7488867166,
+        "cacheTokens": 15241378.1230585,
+        "cacheHitRate": 0.963181849585072,
+        "totalTokens": 15707547.1206419
+      },
+      "sums": {
+        "costUsd": null
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": null,
+          "p25": null,
+          "p50": null,
+          "p75": null,
+          "p95": null
+        },
+        "totalTokens": {
+          "p05": 2574146.43333333,
+          "p25": 5666415.83333333,
+          "p50": 10842866.5,
+          "p75": 18277849.75,
+          "p95": 41482973.7666667
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "1.4.5-R5426.1",
+            "dateReleased": null
+          }
+        }
+      }
+    },
+    {
+      "id": "9820ee072540fb8c51becfc2b1f274c8",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Claude Code",
+      "agentSlug": "claude-code",
+      "provider": "anthropic",
+      "display": {
+        "agent": "Claude Code",
+        "model": "Claude Fable 5.2 (Xhigh, Default Fallback)"
+      },
+      "displayLabel": "Claude Code - Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "model": {
+        "release": {
+          "shortName": "Claude Fable 5.2"
+        },
+        "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+        "suffix": "Xhigh, Default Fallback",
+        "shortSuffix": "xhigh",
+        "isReasoning": true,
+        "effort": {
+          "slug": "xhigh",
+          "label": "xhigh",
+          "level": 50
+        }
+      },
+      "shortLabel": "Claude Code - Claude Fable 5.2 (xhigh)",
+      "agentRelease": {
+        "key": "Claude Code:claude-fable-5-2",
+        "name": "Claude Code - Claude Fable 5.2"
+      },
+      "agentCreator": {
+        "slug": "anthropic",
+        "name": "Anthropic",
+        "color": "#cc785c",
+        "logo": "/img/logos/anthropic.svg"
+      },
+      "modelCreators": [
+        {
+          "slug": "anthropic",
+          "name": "Anthropic",
+          "color": "#cc785c",
+          "logo": "/img/logos/anthropic.svg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": false,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 1,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 1,
+            "fallbackAttemptCount": 1,
+            "rate": 0.0025252525252525255,
+            "refusals": [
+              {
+                "turn": 15,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.0025252525252525255
+              }
+            ]
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 212,
+            "reviewedAttemptCount": 212,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 5,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.491775252525253,
+            "inputTokens": 12104626.72979798,
+            "outputTokens": 242763.02272727274
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 38,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 38,
+            "fallbackAttemptCount": 38,
+            "rate": 0.10215053763440861,
+            "refusals": [
+              {
+                "turn": 0,
+                "attemptCount": 9,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.024193548387096774
+              },
+              {
+                "turn": 1,
+                "attemptCount": 3,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.008064516129032258
+              },
+              {
+                "turn": 2,
+                "attemptCount": 3,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.008064516129032258
+              },
+              {
+                "turn": 6,
+                "attemptCount": 3,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.008064516129032258
+              },
+              {
+                "turn": 4,
+                "attemptCount": 2,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005376344086021506
+              },
+              {
+                "turn": 9,
+                "attemptCount": 2,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005376344086021506
+              },
+              {
+                "turn": 27,
+                "attemptCount": 2,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005376344086021506
+              },
+              {
+                "turn": 47,
+                "attemptCount": 2,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005376344086021506
+              },
+              {
+                "turn": 3,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 7,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 11,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 12,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 14,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 20,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 28,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 31,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 35,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 45,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 54,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              },
+              {
+                "turn": 81,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.002688172043010753
+              }
+            ]
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.620967741935484,
+            "inputTokens": 6871002.9301075265,
+            "outputTokens": 86295.79838709677
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 198,
+            "refusedAttemptCount": 16,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 16,
+            "fallbackAttemptCount": 16,
+            "rate": 0.08080808080808081,
+            "refusals": [
+              {
+                "turn": 0,
+                "attemptCount": 3,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-5",
+                    "releaseSlug": "claude-opus-5",
+                    "releaseName": "Claude Opus 5",
+                    "releaseDate": "2026-07-24",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.015151515151515152
+              },
+              {
+                "turn": 1,
+                "attemptCount": 2,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.010101010101010102
+              },
+              {
+                "turn": 4,
+                "attemptCount": 2,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.010101010101010102
+              },
+              {
+                "turn": 3,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 8,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 9,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 15,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 16,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 17,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 18,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 19,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              },
+              {
+                "turn": 144,
+                "attemptCount": 1,
+                "outcome": "fallback",
+                "chain": [
+                  {
+                    "model": "claude-opus-4-8",
+                    "releaseSlug": "claude-opus-4-8",
+                    "releaseName": "Claude Opus 4.8",
+                    "releaseDate": "2026-05-28",
+                    "creator": {
+                      "slug": "anthropic",
+                      "color": "#cc785c"
+                    }
+                  }
+                ],
+                "rate": 0.005050505050505051
+              }
+            ]
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 198,
+            "passingAttemptCount": 127,
+            "reviewedAttemptCount": 127,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 2,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 127
+              }
+            ],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.641414141414142,
+            "inputTokens": 9665318.070707072,
+            "outputTokens": 293202.77777777775
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 966,
+        "refusedAttemptCount": 55,
+        "hardStopAttemptCount": 0,
+        "recoveredAttemptCount": 55,
+        "fallbackAttemptCount": 55,
+        "rate": 0.06182795698924731,
+        "refusals": [
+          {
+            "turn": 15,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0008417508417508418
+          },
+          {
+            "turn": 0,
+            "attemptCount": 9,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.008064516129032258
+          },
+          {
+            "turn": 1,
+            "attemptCount": 3,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0026881720430107525
+          },
+          {
+            "turn": 2,
+            "attemptCount": 3,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0026881720430107525
+          },
+          {
+            "turn": 6,
+            "attemptCount": 3,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0026881720430107525
+          },
+          {
+            "turn": 4,
+            "attemptCount": 2,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.001792114695340502
+          },
+          {
+            "turn": 9,
+            "attemptCount": 2,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.001792114695340502
+          },
+          {
+            "turn": 27,
+            "attemptCount": 2,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.001792114695340502
+          },
+          {
+            "turn": 47,
+            "attemptCount": 2,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.001792114695340502
+          },
+          {
+            "turn": 3,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 7,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 11,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 12,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 14,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 20,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 28,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 31,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 35,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 45,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 54,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 81,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.000896057347670251
+          },
+          {
+            "turn": 0,
+            "attemptCount": 3,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-5",
+                "releaseSlug": "claude-opus-5",
+                "releaseName": "Claude Opus 5",
+                "releaseDate": "2026-07-24",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.005050505050505051
+          },
+          {
+            "turn": 1,
+            "attemptCount": 2,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0033670033670033673
+          },
+          {
+            "turn": 4,
+            "attemptCount": 2,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0033670033670033673
+          },
+          {
+            "turn": 3,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 8,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 9,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 15,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 16,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 17,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 18,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 19,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          },
+          {
+            "turn": 144,
+            "attemptCount": 1,
+            "outcome": "fallback",
+            "chain": [
+              {
+                "model": "claude-opus-4-8",
+                "releaseSlug": "claude-opus-4-8",
+                "releaseName": "Claude Opus 4.8",
+                "releaseDate": "2026-05-28",
+                "creator": {
+                  "slug": "anthropic",
+                  "color": "#cc785c"
+                }
+              }
+            ],
+            "rate": 0.0016835016835016836
+          }
+        ]
+      },
+      "indexScore": 0.584719045291626,
+      "mean": {
+        "reward": 0.584719045291626,
+        "costUsd": 15.469299652229711,
+        "agentWallTimeSec": 3195.41341818725,
+        "steps": 94.6521125230803,
+        "inputTokens": 9546982.57687086,
+        "outputTokens": 207420.532964049,
+        "cacheTokens": 9066543.3726784,
+        "cacheHitRate": 0.943108968415709,
+        "totalTokens": 9754403.10983491
+      },
+      "sums": {
+        "costUsd": 4731.026295505244
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": 2.457263649361985,
+          "p25": 6.355698549439971,
+          "p50": 10.537308070376024,
+          "p75": 17.642019604182938,
+          "p95": 44.346199552980636
+        },
+        "totalTokens": {
+          "p05": 1331821.46666667,
+          "p25": 4127477.75,
+          "p50": 8044489.66666667,
+          "p75": 12485473.5,
+          "p95": 24040397.4833333
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.1.291",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.1.291",
+            "dateReleased": null
+          }
+        }
+      }
+    },
+    {
+      "id": "5188996d2a6dad5165cdeebb51f983fe",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Opencode",
+      "agentSlug": "opencode",
+      "provider": "zai",
+      "display": {
+        "agent": "OpenCode",
+        "model": "GLM-5.3 (Max)"
+      },
+      "displayLabel": "OpenCode - GLM-5.3 (Max)",
+      "model": {
+        "release": {
+          "shortName": "GLM-5.3"
+        },
+        "name": "GLM-5.3 (Max)",
+        "suffix": "Max",
+        "shortSuffix": "max",
+        "isReasoning": true,
+        "effort": {
+          "slug": "max",
+          "label": "max",
+          "level": 60
+        }
+      },
+      "shortLabel": "OpenCode - GLM-5.3 (max)",
+      "agentRelease": {
+        "key": "Opencode:glm-5-3",
+        "name": "OpenCode - GLM-5.3"
+      },
+      "agentCreator": {
+        "slug": "opencode",
+        "name": "OpenCode",
+        "color": "#2D2828",
+        "logo": "/img/logos/opencode.svg"
+      },
+      "modelCreators": [
+        {
+          "slug": "zai",
+          "name": "Z AI",
+          "color": "#1c7ff8",
+          "logo": "/img/logos/zai.svg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": false,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 95,
+            "reviewedAttemptCount": 95,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.213464898989899,
+            "inputTokens": 21535120.058080807,
+            "outputTokens": 97745.63888888889
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.586021505376344,
+            "inputTokens": 6141052.228494624,
+            "outputTokens": 43671.7688172043
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 198,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 198,
+            "passingAttemptCount": 81,
+            "reviewedAttemptCount": 81,
+            "flaggedAttemptCount": 1,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 1,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 81
+              }
+            ],
+            "rate": 0.005050505050505051
+          },
+          "mean": {
+            "reward": 0.404040404040404,
+            "inputTokens": 25175801.106060605,
+            "outputTokens": 204682.0707070707
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 966,
+        "refusedAttemptCount": 0,
+        "hardStopAttemptCount": 0,
+        "recoveredAttemptCount": 0,
+        "fallbackAttemptCount": 0,
+        "rate": 0,
+        "refusals": []
+      },
+      "indexScore": 0.401175602802216,
+      "mean": {
+        "reward": 0.401175602802216,
+        "costUsd": 5.409056202392271,
+        "agentWallTimeSec": 3167.20609188661,
+        "steps": 114.009639404801,
+        "inputTokens": 17617324.464212,
+        "outputTokens": 115366.492804388,
+        "cacheTokens": 17317494.2095688,
+        "cacheHitRate": 0.966480336308356,
+        "totalTokens": 17732690.9570164
+      },
+      "sums": {
+        "costUsd": 1604.6277816011634
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": 0.5556863405958083,
+          "p25": 1.523017464810504,
+          "p50": 2.7428420559836675,
+          "p75": 5.982384527180013,
+          "p95": 18.039262715614363
+        },
+        "totalTokens": {
+          "p05": 1135954,
+          "p25": 4304370.5,
+          "p50": 8565398.66666667,
+          "p75": 19716595.9166667,
+          "p95": 60896887.1333333
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          },
+          "max": {
+            "version": "1.18.29",
+            "dateReleased": "2026-09-04"
+          }
+        }
+      }
+    },
+    {
+      "id": "291529f5989be92da6395f4bb93da395",
+      "isDefault": true,
+      "isHighlighted": true,
+      "agentName": "Kimi Code CLI",
+      "agentSlug": "kimi-code-cli",
+      "provider": "artificialanalysis",
+      "display": {
+        "agent": "Kimi Code CLI",
+        "model": "Kimi K3.1 Pro"
+      },
+      "displayLabel": "Kimi Code CLI - Kimi K3.1 Pro",
+      "model": {
+        "release": {
+          "shortName": "Kimi K3.1 Pro"
+        },
+        "name": "Kimi K3.1 Pro",
+        "suffix": null,
+        "shortSuffix": null,
+        "isReasoning": true,
+        "effort": {
+          "slug": "max",
+          "label": "max",
+          "level": 60
+        }
+      },
+      "shortLabel": "Kimi Code CLI - Kimi K3.1 Pro",
+      "agentRelease": {
+        "key": "Kimi Code CLI:kimi-k3-1-pro",
+        "name": "Kimi Code CLI - Kimi K3.1 Pro"
+      },
+      "agentCreator": {
+        "slug": "kimi",
+        "name": "Kimi",
+        "color": "#047AFE",
+        "logo": "/img/logos/kimi.jpg"
+      },
+      "modelCreators": [
+        {
+          "slug": "kimi",
+          "name": "Kimi",
+          "color": "#047AFE",
+          "logo": "/img/logos/kimi.jpg"
+        }
+      ],
+      "hasTieredPricing": false,
+      "hasReasoningNote": false,
+      "isRouter": false,
+      "variantOf": null,
+      "isUnavailable": false,
+      "indexComponentCount": 3,
+      "evalCount": 3,
+      "evals": [
+        {
+          "datasetIndexName": "frontiercode-v2.0",
+          "evaluationDatasetSlug": "FrontierCode 2.0",
+          "refDatasetName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 396,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 396,
+            "retainedAttemptCount": 396,
+            "passingAttemptCount": 97,
+            "reviewedAttemptCount": 97,
+            "flaggedAttemptCount": 0,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "ab67f297fb439bcc",
+            "reviewSources": [],
+            "rate": 0
+          },
+          "mean": {
+            "reward": 0.220219444444444,
+            "inputTokens": 8762597.156565657,
+            "outputTokens": 38600.818181818184
+          }
+        },
+        {
+          "datasetIndexName": "swe-atlas-qna",
+          "evaluationDatasetSlug": "SWE-Atlas-QnA",
+          "refDatasetName": "datasets/swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 372,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": null,
+          "mean": {
+            "reward": 0.567204301075269,
+            "inputTokens": 6183745.5698924735,
+            "outputTokens": 35991.31451612903
+          }
+        },
+        {
+          "datasetIndexName": "terminal-bench-v4",
+          "evaluationDatasetSlug": "Terminal-Bench v4",
+          "refDatasetName": "terminal-bench/terminal-bench@sha256:39d9f44b40420cde8fdcc087579c0d72a7e14fa3656d603c3f0d22fb35e27732",
+          "weight": 0.333333333333333,
+          "safety": {
+            "attemptCount": 198,
+            "refusedAttemptCount": 0,
+            "hardStopAttemptCount": 0,
+            "recoveredAttemptCount": 0,
+            "fallbackAttemptCount": 0,
+            "rate": 0,
+            "refusals": []
+          },
+          "rewardHacking": {
+            "attemptCount": 198,
+            "retainedAttemptCount": 198,
+            "passingAttemptCount": 135,
+            "reviewedAttemptCount": 135,
+            "flaggedAttemptCount": 2,
+            "notApplicableAttemptCount": 0,
+            "missingAuditAttemptCount": 0,
+            "skippedAuditAttemptCount": 0,
+            "unavailableAuditAttemptCount": 0,
+            "gradingErrorAttemptCount": 0,
+            "invalidAuditAttemptCount": 0,
+            "snapshotMismatchAttemptCount": 0,
+            "materializedAt": "2026-11-29T08:00:30.403755+00:00",
+            "gradingVersion": "v2",
+            "graderConfigHash": "04bf85fa1a6ff4d5",
+            "reviewSources": [
+              {
+                "judgeModel": "sonnet",
+                "rubricId": "ca-bench-reward-hacking-v1",
+                "auditSchemaVersion": 1,
+                "attemptCount": 135
+              }
+            ],
+            "rate": 0.010101010101010102
+          },
+          "mean": {
+            "reward": 0.671717171717172,
+            "inputTokens": 11591695.47979798,
+            "outputTokens": 67748.54545454546
+          }
+        }
+      ],
+      "safety": {
+        "attemptCount": 966,
+        "refusedAttemptCount": 0,
+        "hardStopAttemptCount": 0,
+        "recoveredAttemptCount": 0,
+        "fallbackAttemptCount": 0,
+        "rate": 0,
+        "refusals": []
+      },
+      "indexScore": 0.486380305745628,
+      "mean": {
+        "reward": 0.486380305745628,
+        "costUsd": 2.9446441852492624,
+        "agentWallTimeSec": 2508.52910999783,
+        "steps": 185.224937547518,
+        "inputTokens": 8846012.7354187,
+        "outputTokens": 47446.8927174976,
+        "cacheTokens": 8619520.70902574,
+        "cacheHitRate": 0.957713979738909,
+        "totalTokens": 8893459.6281362
+      },
+      "sums": {
+        "costUsd": 896.908588680715
+      },
+      "percentiles": {
+        "costUsd": {
+          "p05": 0.6045192569784081,
+          "p25": 1.1365240223918023,
+          "p50": 1.9005676854936142,
+          "p75": 3.0760014752037796,
+          "p95": 6.7447312703170175
+        },
+        "totalTokens": {
+          "p05": 1089218.1,
+          "p25": 2706223.41666667,
+          "p50": 5136263.83333333,
+          "p75": 8935151.83333333,
+          "p95": 22285523.7333333
+        }
+      },
+      "versions": {
+        "frontiercode-v2.0": {
+          "min": {
+            "version": "2.5.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.5.1",
+            "dateReleased": null
+          }
+        },
+        "swe-atlas-qna": {
+          "min": {
+            "version": "2.5.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.5.1",
+            "dateReleased": null
+          }
+        },
+        "terminal-bench-v4": {
+          "min": {
+            "version": "2.5.1",
+            "dateReleased": null
+          },
+          "max": {
+            "version": "2.5.1",
+            "dateReleased": null
+          }
+        }
+      }
+    }
+  ],
+  "anchors": {
+    "performance": {
+      "id": "#coding-agents-index"
+    },
+    "executionTime": {
+      "id": "#execution-time"
+    },
+    "cost": {
+      "id": "#cost-to-run"
+    }
+  },
+  "messages": {
+    "cards": {
+      "indexTitle": "Coding Agent Index",
+      "timeTitle": "Time per Task",
+      "costTitle": "Cost per Task",
+      "costSubtitle": "Average API cost per task (USD)"
+    },
+    "shared": {
+      "colorModeToggle": {
+        "colorBy": "Color by",
+        "model": "Model",
+        "agent": "Agent"
+      },
+      "selector": {
+        "selection": "{selected} of {total, plural, one {# model} other {# models}}",
+        "routerModels": "Router models"
+      },
+      "chart": {
+        "costPerTaskUsdLogScale": "Cost per Task (USD, Log Scale)",
+        "executionTime": "Execution Time",
+        "inputTokensLogScale": "Input Tokens (incl. cache, Log Scale)",
+        "outputTokensLogScale": "Output Tokens (Log Scale)"
+      },
+      "tokenUsage": {
+        "output": "Output",
+        "cachedInput": "Cached Input",
+        "input": "Input",
+        "cacheFootnote": "Prompt cache hit rates can vary significantly by provider routing, which can materially change effective cost.",
+        "subtitle": "Average input, cache, and output tokens per task"
+      },
+      "tooltip": {
+        "coverage": "Coverage: {coverage}",
+        "agentRelease": "Agent Release: {date, date, medium}",
+        "durationAverage": "{duration} average per task",
+        "turnsAverage": "{count} average turns per task",
+        "cacheHitRate": "{rate} cache hit rate ({tokens} cached input tokens)"
+      },
+      "patternLegend": {
+        "unavailable": "No publicly available API"
+      },
+      "modelLabelFallback": "Other",
+      "labelWithProvider": "{label}\n({provider})",
+      "evals": {
+        "frontiercode-v2.0": {
+          "description": "Software engineering tasks, 132 tasks",
+          "attribution": "By Cognition, implemented by {artificialAnalysis}"
+        },
+        "swe-atlas-qna": {
+          "description": "Technical Q&A, 124 tasks",
+          "attribution": "By Scale AI, grading adjusted by {artificialAnalysis}"
+        },
+        "terminal-bench-v4": {
+          "description": "Agentic terminal use, 66 tasks",
+          "attribution": "By Laude Institute"
+        }
+      },
+      "axes": {
+        "totalTokensLogScale": "Total Tokens (Log Scale)"
+      },
+      "subtitles": {
+        "wallTime": "Average agent wall time per task",
+        "costPerTask": "Average pay-per-token API cost per task (USD)",
+        "index": "{indexName} incorporates {count, plural, one {# benchmark} other {# benchmarks}}: {benchmarks}",
+        "turns": "Average number of agent turns per task",
+        "componentScores": "Average score on each component benchmark"
+      },
+      "indexVsCost": {
+        "title": "{artificialAnalysis} Coding Agent Index vs. Cost per Task",
+        "subtitle": "{artificialAnalysis} Coding Agent Index vs. average pay-per-token API cost per task (USD)"
+      },
+      "indexVsTokens": {
+        "subtitle": "{artificialAnalysis} Coding Agent Index vs. average total tokens per task"
+      },
+      "indexVsTime": {
+        "subtitle": "{artificialAnalysis} Coding Agent Index vs. average agent wall time per task"
+      },
+      "reasoningNote": "We have observed telegraphic reasoning from GLM-5.3-Flash in the Codex harness; in all other harnesses it reasons in full prose.",
+      "toolCalls": {
+        "subtitle": "Average tool calls per task by tool type, including calls made by subagents",
+        "footnote": "Some tools, such as shell commands, accept chained commands, so one tool call can cover several steps.",
+        "mainAgent": "Main Agent",
+        "subagents": "Subagents",
+        "subagentSegment": "{toolType} (subagents)",
+        "minimum": "Some subagent tool calls weren't recorded, so this total is a minimum.",
+        "types": {
+          "shell": "Shell",
+          "search": "Search",
+          "read": "Read",
+          "write": "Write",
+          "viewImage": "View Image",
+          "other": "Other"
+        }
+      },
+      "toolShare": {
+        "subtitle": "Percentage of each model's tool calls that are of this type, including calls made by subagents",
+        "footnote": "Some tools, such as shell commands, accept chained commands, so one tool call can cover several steps."
+      }
+    },
+    "metricLabels": {
+      "common": {
+        "higherIsBetter": "Higher is better",
+        "lowerIsBetter": "Lower is better"
+      }
+    }
+  }
+}

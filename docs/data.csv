@@ -19,6 +19,26 @@ aggregates,AA Intelligence Index,v5.0.1 · Artificial Analysis · Carbon at Goog
 aggregates,AA Intelligence Index,"US$ to run the whole index, log scale",Gemini 4 Carbon,cost_usd,4050.0,4000.0,5330.0,,,,
 aggregates,AA Intelligence Index,v5.0.1 · Artificial Analysis · Carbon at Google's introductory price,Gemini 4 Hydrogen,score,26.9,41.2,50.8,53.9,,,
 aggregates,AA Intelligence Index,"US$ to run the whole index, log scale",Gemini 4 Hydrogen,cost_usd,332.0,804.0,1770.0,4090.0,,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,Gemini 4 Neon,score,44.1,54.9,59.8,61.5,,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",Gemini 4 Neon,cost_usd,936.0,1870.0,3690.0,7790.0,,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,GPT-6 Astra,score,43.5,51.7,54.9,55.4,56.9,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",GPT-6 Astra,cost_usd,1650.0,2640.0,3200.0,3750.0,5660.0,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,GPT-6.2 Astra,score,45.7,57.0,60.3,61.8,62.2,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",GPT-6.2 Astra,cost_usd,794.0,1460.0,2010.0,2480.0,4530.0,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,GPT-6.1 Sol,score,34.8,46.3,50.3,52.4,54.7,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",GPT-6.1 Sol,cost_usd,238.0,389.0,573.0,718.0,1120.0,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,GPT-6.2 Sol,score,40.6,52.4,54.8,55.6,57.3,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",GPT-6.2 Sol,cost_usd,224.0,405.0,553.0,698.0,1110.0,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,Fable 5.2,score,53.9,56.3,61.9,62.2,64.8,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",Fable 5.2,cost_usd,2860.0,3360.0,7110.0,11700.0,22200.0,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,Opus 5.5,score,34.8,48.3,51.8,57.5,59.1,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",Opus 5.5,cost_usd,980.0,2030.0,2720.0,4770.0,8910.0,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,Sonnet 5.5,score,25.6,30.9,41.5,49.9,54.7,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",Sonnet 5.5,cost_usd,499.0,679.0,1270.0,2900.0,7980.0,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,Gemini 4 Carbon,score,54.2,58.4,60.1,,,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",Gemini 4 Carbon,cost_usd,5730.0,5900.0,8240.0,,,,
+aggregates,AA Intelligence Index v5.0.2,v5.0.2 · Artificial Analysis · published costs; Carbon $4/$20 per M input/output tokens,Gemini 4 Hydrogen,score,26.9,41.1,51.0,54.1,,,
+aggregates,AA Intelligence Index v5.0.2,"US$ to run the whole index, log scale",Gemini 4 Hydrogen,cost_usd,390.0,804.0,1770.0,4090.0,,,
 aggregates,Vals Index (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",GPT-6 Astra,score,57.7,,62.4,,65.2,,
 aggregates,Vals Index (Vals reasoning study),"US$ per test, log scale",GPT-6 Astra,cost_usd,4.0,,8.63,,22.2,,
 aggregates,Vals Index (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",GPT-6.2 Astra,score,60.9,63.9,65.8,67.3,67.7,,
@@ -44,7 +64,7 @@ intelligence & knowledge,HLE-Diamond,"US$ per task, log scale",Opus 5.5,cost_usd
 intelligence & knowledge,HLE-Diamond,"% · Humanity's Last Exam, AA's 1,000-question set · Artificial Analysis",Sonnet 5.5,score,20.6,23.8,33.8,44.1,53.3,,
 intelligence & knowledge,HLE-Diamond,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.015,0.0327,0.107,0.246,0.804,,
 intelligence & knowledge,HLE-Diamond,"% · Humanity's Last Exam, AA's 1,000-question set · Artificial Analysis",Gemini 4 Carbon,score,61.9,67.4,69.1,,,,
-intelligence & knowledge,HLE-Diamond,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.343,0.393,0.814,,,,
+intelligence & knowledge,HLE-Diamond,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.687,0.786,1.63,,,,
 intelligence & knowledge,HLE-Diamond,"% · Humanity's Last Exam, AA's 1,000-question set · Artificial Analysis",Gemini 4 Hydrogen,score,32.2,47.7,54.9,58.8,,,
 intelligence & knowledge,HLE-Diamond,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.026,0.144,0.373,1.29,,,
 intelligence & knowledge,Humanity's Last Exam,"% · full set · Artificial Analysis; historical run, not HLE-Diamond",GPT-6 Astra,score,49.2,52.7,53.1,54.6,54.7,,
@@ -55,6 +75,8 @@ intelligence & knowledge,Humanity's Last Exam,"% · full set · Artificial Analy
 intelligence & knowledge,Humanity's Last Exam,"US$ per task, log scale",Opus 5.5,cost_usd,0.0286,0.0619,0.104,0.241,0.718,,
 intelligence & knowledge,Humanity's Last Exam,"% · full set · Artificial Analysis; historical run, not HLE-Diamond",Sonnet 5.5,score,36.2,39.8,45.8,50.0,55.0,,
 intelligence & knowledge,Humanity's Last Exam,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.0128,0.0232,0.0473,0.118,0.544,,
+intelligence & knowledge,ARC-AGI-2,% semi-private · ARC Prize,Gemini 4 Neon,score,93.8,93.8,90.8,,,,
+intelligence & knowledge,ARC-AGI-2,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.322,0.554,0.873,,,,
 intelligence & knowledge,ARC-AGI-2,% semi-private · ARC Prize,GPT-6 Astra,score,85.4,92.1,92.1,93.3,95.0,,
 intelligence & knowledge,ARC-AGI-2,"US$ per task, log scale",GPT-6 Astra,cost_usd,0.416,0.48,0.668,0.829,1.12,,
 intelligence & knowledge,ARC-AGI-2,% semi-private · ARC Prize,GPT-6.2 Astra,score,91.7,93.3,94.6,95.8,95.8,,
@@ -71,6 +93,36 @@ intelligence & knowledge,ARC-AGI-2,% semi-private · ARC Prize,Sonnet 5.5,score,
 intelligence & knowledge,ARC-AGI-2,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.109,0.155,0.277,0.546,,,
 intelligence & knowledge,ARC-AGI-2,% semi-private · ARC Prize,Gemini 4 Carbon,score,49.6,94.2,92.1,,,,
 intelligence & knowledge,ARC-AGI-2,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.0985,0.375,0.684,,,,
+intelligence & knowledge,ARC-AGI-2,% semi-private · ARC Prize,Gemini 4 Hydrogen,score,65.8,89.2,90.0,92.5,,,
+intelligence & knowledge,ARC-AGI-2,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.142,0.284,0.459,1.26,,,
+intelligence & knowledge,ARC-AGI-3 (Standard),% · ARC Prize Standard · 55 semi-private interactive games · Fable max hit the 12-hour limit on 28 of 55 games,GPT-6 Astra,score,17.452190401133805,38.58757449733784,54.81905163612231,59.342954091460555,62.71280210060628,,
+intelligence & knowledge,ARC-AGI-3 (Standard),"US$ for the whole evaluation, log scale",GPT-6 Astra,cost_usd,38166.47030000001,48090.34598999999,40704.722830000006,37317.38768,26097.501720000007,,
+intelligence & knowledge,ARC-AGI-3 (Standard),% · ARC Prize Standard · 55 semi-private interactive games · Fable max hit the 12-hour limit on 28 of 55 games,GPT-6.2 Astra,score,38.73455817027813,44.00424706195825,57.99685677649193,56.51331665739736,70.30613806710849,,
+intelligence & knowledge,ARC-AGI-3 (Standard),"US$ for the whole evaluation, log scale",GPT-6.2 Astra,cost_usd,28620.8817984,27556.6512736,29334.1386152,27866.8349092,24168.9116528,,
+intelligence & knowledge,ARC-AGI-3 (Standard),% · ARC Prize Standard · 55 semi-private interactive games · Fable max hit the 12-hour limit on 28 of 55 games,GPT-6.1 Sol,score,3.9243846587314177,10.568764673656194,26.717284844257062,39.92932040733721,52.72904006820879,,
+intelligence & knowledge,ARC-AGI-3 (Standard),"US$ for the whole evaluation, log scale",GPT-6.1 Sol,cost_usd,7110.559762,7369.782166,9757.61782,9104.425822,7632.480056,,
+intelligence & knowledge,ARC-AGI-3 (Standard),% · ARC Prize Standard · 55 semi-private interactive games · Fable max hit the 12-hour limit on 28 of 55 games,GPT-6.2 Sol,score,8.167696285954355,22.051606320371118,31.106769205634745,40.1228976754005,54.926689097557755,,
+intelligence & knowledge,ARC-AGI-3 (Standard),"US$ for the whole evaluation, log scale",GPT-6.2 Sol,cost_usd,6392.8520165,7949.0243403,8566.1911515,7326.4015019,5466.2136358,,
+intelligence & knowledge,ARC-AGI-3 (Standard),% · ARC Prize Standard · 55 semi-private interactive games · Fable max hit the 12-hour limit on 28 of 55 games,Fable 5.2,score,51.99995610096355,73.3178737634262,79.26322871141723,81.16735755134872,65.66315458367342,,
+intelligence & knowledge,ARC-AGI-3 (Standard),"US$ for the whole evaluation, log scale",Fable 5.2,cost_usd,34906.927208,29034.482504,25173.93652,21948.827296,17140.981048,,
+intelligence & knowledge,ARC-AGI-3 (Standard),% · ARC Prize Standard · 55 semi-private interactive games · Fable max hit the 12-hour limit on 28 of 55 games,Sonnet 5.5,score,0.4047513036164488,0.3961083341784243,1.203076515291301,24.310408006681435,,,
+intelligence & knowledge,ARC-AGI-3 (Standard),"US$ for the whole evaluation, log scale",Sonnet 5.5,cost_usd,4756.680228,4839.68249,5487.227968,7394.466286,,,
+intelligence & knowledge,ARC-AGI-3 (Standard),% · ARC Prize Standard · 55 semi-private interactive games · Fable max hit the 12-hour limit on 28 of 55 games,Gemini 4 Carbon,score,65.12438170484839,63.85513762054875,,,,,
+intelligence & knowledge,ARC-AGI-3 (Standard),"US$ for the whole evaluation, log scale",Gemini 4 Carbon,cost_usd,7244.278346,7179.739444,,,,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),% · ARC Prize Provider Adapter · 55 semi-private interactive games,GPT-6 Astra,score,98.02838165829648,98.43861309255745,99.94571232125699,98.44155844155843,98.55074288592294,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),"US$ for the whole evaluation, log scale",GPT-6 Astra,cost_usd,21297.92231,19284.776630000004,18816.63138,18147.19112,17331.95327,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),% · ARC Prize Provider Adapter · 55 semi-private interactive games,GPT-6.2 Astra,score,95.09489790948221,97.79171387477072,99.79754933183767,100,99.80414425292128,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),"US$ for the whole evaluation, log scale",GPT-6.2 Astra,cost_usd,7402.799616800001,4848.1211724,3878.2227588000005,4112.399250400001,4106.9577648,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),% · ARC Prize Provider Adapter · 55 semi-private interactive games,GPT-6.1 Sol,score,82.7870673049169,91.02346102095301,94.99362560053225,96.37493342875182,96.17739071933946,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),"US$ for the whole evaluation, log scale",GPT-6.1 Sol,cost_usd,6622.199092,5834.913158,5403.981038,4360.206418,3816.796008,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),% · ARC Prize Provider Adapter · 55 semi-private interactive games,GPT-6.2 Sol,score,54.41425541900783,84.75988070307785,90.06104570787178,97.3711845954669,98.20880465421105,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),"US$ for the whole evaluation, log scale",GPT-6.2 Sol,cost_usd,2182.4362217000003,2189.6401962000004,1747.7058142000003,1486.5812256000002,1494.1886092000002,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),% · ARC Prize Provider Adapter · 55 semi-private interactive games,Fable 5.2,score,92.3112612287421,96.78799198029346,97.7223543562379,97.26502218429086,94.902914154632,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),"US$ for the whole evaluation, log scale",Fable 5.2,cost_usd,27377.330144,21662.29024,18624.910248,18251.683872,17875.843416,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),% · ARC Prize Provider Adapter · 55 semi-private interactive games,Sonnet 5.5,score,0.6244567651378714,4.887554909249332,35.47664601535195,72.44170308802806,,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),"US$ for the whole evaluation, log scale",Sonnet 5.5,cost_usd,4796.883118,5250.163516,10244.13243,8169.902276,,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),% · ARC Prize Provider Adapter · 55 semi-private interactive games,Gemini 4 Carbon,score,97.67564591258025,99.08609363503959,96.8534347820933,,,,
+intelligence & knowledge,ARC-AGI-3 (Provider Adapter),"US$ for the whole evaluation, log scale",Gemini 4 Carbon,cost_usd,4350.873732,4559.504952,4350.030428,,,,
 intelligence & knowledge,AA-Omniscience Index,v1.1 · −100 to 100 · Artificial Analysis,Gemini 4 Neon,score,48.5,51.1,53.8,54.8,,,
 intelligence & knowledge,AA-Omniscience Index,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.008,0.0189,0.0469,0.395,,,
 intelligence & knowledge,AA-Omniscience Index,v1.1 · −100 to 100 · Artificial Analysis,GPT-6 Astra,score,40.3,41.4,44.6,43.7,42.4,,
@@ -88,7 +140,7 @@ intelligence & knowledge,AA-Omniscience Index,"US$ per task, log scale",Opus 5.5
 intelligence & knowledge,AA-Omniscience Index,v1.1 · −100 to 100 · Artificial Analysis,Sonnet 5.5,score,20.3,18.6,18.7,20.6,30.5,,
 intelligence & knowledge,AA-Omniscience Index,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.00291,0.00312,0.00567,0.00883,0.152,,
 intelligence & knowledge,AA-Omniscience Index,v1.1 · −100 to 100 · Artificial Analysis,Gemini 4 Carbon,score,39.2,46.8,53.5,,,,
-intelligence & knowledge,AA-Omniscience Index,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.00076,0.0126,0.123,,,,
+intelligence & knowledge,AA-Omniscience Index,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.00152,0.0253,0.246,,,,
 intelligence & knowledge,AA-Omniscience Index,v1.1 · −100 to 100 · Artificial Analysis,Gemini 4 Hydrogen,score,36.1,41.9,43.7,46.3,,,
 intelligence & knowledge,AA-Omniscience Index,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.00331,0.0087,0.0141,0.168,,,
 intelligence & knowledge,AA-LCR,% · v1.1 long-context reasoning · Artificial Analysis,GPT-6 Astra,score,80.0,79.7,80.0,80.0,80.7,,
@@ -162,45 +214,106 @@ intelligence & knowledge,Extended NYT Connections (newest 100),"% quadratic-v1 �
 intelligence & knowledge,Extended NYT Connections (newest 100),"% quadratic-v1 · one attempt, up to four trick words · Lech Mazur",Opus 5.5,score,,83.4,90.6,,,,
 intelligence & knowledge,Extended NYT Connections (newest 100),"% quadratic-v1 · one attempt, up to four trick words · Lech Mazur",Sonnet 5.5,score,,,79.1,,,,
 intelligence & knowledge,Extended NYT Connections (newest 100),"% quadratic-v1 · one attempt, up to four trick words · Lech Mazur",Gemini 4 Carbon,score,,,99.56,,,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",Gemini 4 Neon,score,29.3,44.0,50.6,52.1,,,
-coding & security,AA Index coding category,"US$ per task, log scale",Gemini 4 Neon,cost_usd,1.08,2.62,4.92,7.87,,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",GPT-6 Astra,score,32.5,41.7,45.7,48.7,49.1,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,Gemini 4 Neon,score,86.8,,,85.8,,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,GPT-6 Astra,score,80.9,,,83.4,,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,GPT-6.2 Astra,score,74.3,,,92.4,,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,GPT-6.1 Sol,score,67.5,,,79.1,,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,GPT-6.2 Sol,score,68.7,,,86.9,,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,Fable 5.2,score,65.5,,,,73.7,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,Opus 5.5,score,61.1,,,,63.0,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,Sonnet 5.5,score,35.3,,,,67.6,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,Gemini 4 Carbon,score,63.1,,80.5,,,,
+intelligence & knowledge,Humanity's First Exam v1 (paper),% family pass^4 · Google DeepMind reference paper · 544 prompts / 136 families,Gemini 4 Hydrogen,score,70.2,,,68.9,,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),Gemini 4 Neon,score,29.3,44.2,51.4,52.7,,,
+coding & security,AA Index coding category,"US$ per task, log scale",Gemini 4 Neon,cost_usd,1.33,2.62,4.92,7.87,,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),GPT-6 Astra,score,33.1,42.4,45.9,48.9,49.1,,
 coding & security,AA Index coding category,"US$ per task, log scale",GPT-6 Astra,cost_usd,1.7,3.45,3.88,4.77,7.32,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",GPT-6.2 Astra,score,40.0,51.4,52.3,55.0,52.9,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),GPT-6.2 Astra,score,40.0,51.6,53.1,55.8,53.1,,
 coding & security,AA Index coding category,"US$ per task, log scale",GPT-6.2 Astra,cost_usd,0.803,1.85,2.85,3.4,5.38,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",GPT-6.1 Sol,score,24.4,39.2,42.6,44.7,46.8,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),GPT-6.1 Sol,score,24.4,39.2,42.4,44.5,47.0,,
 coding & security,AA Index coding category,"US$ per task, log scale",GPT-6.1 Sol,cost_usd,0.274,0.492,0.709,0.832,1.41,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",GPT-6.2 Sol,score,34.0,47.3,47.6,48.1,50.7,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),GPT-6.2 Sol,score,34.0,46.3,47.4,47.7,50.7,,
 coding & security,AA Index coding category,"US$ per task, log scale",GPT-6.2 Sol,cost_usd,0.274,0.546,0.703,0.854,1.3,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",Fable 5.2,score,44.9,46.8,53.3,53.2,53.1,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),Fable 5.2,score,44.9,46.6,53.5,53.2,53.9,,
 coding & security,AA Index coding category,"US$ per task, log scale",Fable 5.2,cost_usd,3.01,3.71,11.2,21.2,38.7,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",Opus 5.5,score,22.0,40.9,44.2,50.1,51.7,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),Opus 5.5,score,22.0,41.1,44.0,50.4,51.8,,
 coding & security,AA Index coding category,"US$ per task, log scale",Opus 5.5,cost_usd,1.21,2.64,3.54,7.41,13.3,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",Sonnet 5.5,score,12.6,18.5,33.0,44.2,50.5,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),Sonnet 5.5,score,12.4,18.7,32.9,44.0,51.2,,
 coding & security,AA Index coding category,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.664,0.825,1.33,4.06,12.0,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",Gemini 4 Carbon,score,42.8,47.9,50.4,,,,
-coding & security,AA Index coding category,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,8.5,6.96,8.17,,,,
-coding & security,AA Index coding category,"FrontierCode-AA 2.0 at 15%, Terminal-Bench 4.0 at 10% · derived from AA",Gemini 4 Hydrogen,score,8.2,30.6,43.4,44.8,,,
-coding & security,AA Index coding category,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.49,1.21,2.67,4.14,,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",Gemini 4 Neon,score,,,,65.2,,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",GPT-6 Astra,score,50.91,55.15,60.0,59.7,60.3,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),Gemini 4 Carbon,score,42.6,48.3,50.8,,,,
+coding & security,AA Index coding category,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,11.3,9.57,11.2,,,,
+coding & security,AA Index coding category,v5.0.2 · derived from FrontierCode-AA 2.0 regrade (15%) and Terminal-Bench 4.1 (10%),Gemini 4 Hydrogen,score,8.2,30.2,44.2,45.4,,,
+coding & security,AA Index coding category,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.628,1.21,2.67,4.14,,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,Gemini 4 Neon,score,,,,58.6,,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",Gemini 4 Neon,cost_usd,,,,6.86,,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,GPT-6 Astra,score,,,,,53.1,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",GPT-6 Astra,cost_usd,,,,,7.63,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,GPT-6.2 Astra,score,35.6,49.1,52.3,53.1,53.5,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",GPT-6.2 Astra,cost_usd,0.704,1.2,2.37,3.2,5.12,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,GPT-6.1 Sol,score,,,,,52.2,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",GPT-6.1 Sol,cost_usd,,,,,1.51,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,GPT-6.2 Sol,score,37.2,45.4,47.5,49.8,48.6,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",GPT-6.2 Sol,cost_usd,0.325,0.572,0.764,0.898,1.22,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,Fable 5.2,score,48.0,53.0,58.2,58.5,55.7,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",Fable 5.2,cost_usd,2.49,2.89,7.51,15.5,44.2,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,Opus 5.5,score,,,,,58.2,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",Opus 5.5,cost_usd,,,,,12.6,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,Sonnet 5.5,score,,,,,56.3,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",Sonnet 5.5,cost_usd,,,,,11.4,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,Gemini 4 Carbon,score,,,55.5,,,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,,,9.75,,,,
+coding & security,AA Coding Agents Index v2.1,v2.1 · AA · provider agents (Claude Code / Codex / Antigravity) · equal TB4.1 / FrontierCode2 / SWE-Atlas QnA weights,Gemini 4 Hydrogen,score,,,,52.3,,,
+coding & security,AA Coding Agents Index v2.1,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,,,,4.45,,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),Gemini 4 Neon,score,,,,61.2,,,
+coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",Gemini 4 Neon,cost_usd,,,,5.82,,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),GPT-6 Astra,score,50.91,55.15,60.0,59.7,60.3,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",GPT-6 Astra,cost_usd,4.72,5.8,6.88,7.12,9.9,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",GPT-6.2 Astra,score,,,,,62.12,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),GPT-6.2 Astra,score,,,,,62.12,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",GPT-6.2 Astra,cost_usd,,,,,4.27,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",GPT-6.1 Sol,score,,,,,60.91,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),GPT-6.1 Sol,score,,,,,60.91,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",GPT-6.1 Sol,cost_usd,,,,,1.92,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",GPT-6.2 Sol,score,,,,,61.52,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),GPT-6.2 Sol,score,,,,,61.52,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",GPT-6.2 Sol,cost_usd,,,,,1.06,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",Fable 5.2,score,,,,,65.76,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),Fable 5.2,score,,,,,65.76,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",Fable 5.2,cost_usd,,,,,50.0,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",Opus 5.5,score,,,,,65.76,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),Opus 5.5,score,,,,,65.76,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",Opus 5.5,cost_usd,,,,,14.3,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",Sonnet 5.5,score,,,,,63.94,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),Sonnet 5.5,score,,,,,63.94,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",Sonnet 5.5,cost_usd,,,,,22.2,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",Gemini 4 Carbon,score,,,64.55,,,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),Gemini 4 Carbon,score,,,64.55,,,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",Gemini 4 Carbon,cost_usd,,,4.12,,,,
-coding & security,Terminal-Bench 4.1 (provider agents),"% cheating-adjusted · public board; Neon: AA via Google, Antigravity CLI 1.5.9",Gemini 4 Hydrogen,score,,,56.36,,,,
+coding & security,Terminal-Bench 4.1 (provider agents),% cheating-adjusted · native public board · provider agents (Claude Code / Codex / Antigravity),Gemini 4 Hydrogen,score,,,56.36,,,,
 coding & security,Terminal-Bench 4.1 (provider agents),"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,,,2.38,,,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",Gemini 4 Neon,score,32.8,55.1,63.6,65.2,,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",Gemini 4 Neon,cost_usd,1.58,2.92,4.92,6.7,,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",GPT-6 Astra,score,43.4,51.0,54.5,60.1,59.1,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",GPT-6 Astra,cost_usd,2.25,4.43,4.05,5.86,8.5,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",GPT-6.2 Astra,score,51.0,59.1,62.1,66.2,64.6,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",GPT-6.2 Astra,cost_usd,0.795,1.75,2.5,2.88,4.66,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",GPT-6.1 Sol,score,30.8,48.0,51.0,53.5,56.6,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",GPT-6.1 Sol,cost_usd,0.383,0.614,0.828,1.03,1.82,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",GPT-6.2 Sol,score,37.9,53.5,58.1,55.1,60.1,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",GPT-6.2 Sol,cost_usd,0.35,0.677,0.771,0.934,1.29,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",Fable 5.2,score,54.5,54.5,60.1,61.6,61.6,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",Fable 5.2,cost_usd,4.34,5.25,13.5,20.8,31.6,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",Opus 5.5,score,31.3,53.0,56.1,59.6,59.1,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",Opus 5.5,cost_usd,2.08,4.04,5.12,8.78,13.1,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",Sonnet 5.5,score,20.2,30.3,43.9,56.6,65.2,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",Sonnet 5.5,cost_usd,1.28,1.58,2.19,6.08,12.6,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",Gemini 4 Carbon,score,62.1,61.6,66.2,,,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",Gemini 4 Carbon,cost_usd,8.57,8.82,10.1,,,,
+coding & security,Terminal-Bench 4.1 (AA),"% · Artificial Analysis mini-swe-agent · 66 tasks, updated verifiers",Gemini 4 Hydrogen,score,6.6,28.3,56.1,55.1,,,
+coding & security,Terminal-Bench 4.1 (AA),"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.659,1.58,2.8,3.66,,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,Gemini 4 Neon,score,,,,65.2,,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,GPT-6 Astra,score,,,,,57.6,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,GPT-6.2 Astra,score,43.9,53.5,60.1,62.1,63.6,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,GPT-6.1 Sol,score,,,,,54.0,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,GPT-6.2 Sol,score,40.9,49.5,53.5,57.6,58.1,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,Fable 5.2,score,53.0,59.6,64.1,64.1,63.1,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,Opus 5.5,score,,,,,64.6,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,Sonnet 5.5,score,,,,,65.7,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,Gemini 4 Carbon,score,,,64.6,,,,
+coding & security,Terminal-Bench 4.1 (AA provider agents),% · AA · provider agents (Claude Code / Codex / Antigravity) · audited trajectories,Gemini 4 Hydrogen,score,,,,60.1,,,
 coding & security,Terminal-Bench 4.0,% · Artificial Analysis,Gemini 4 Neon,score,32.8,54.5,61.6,63.6,,,
 coding & security,Terminal-Bench 4.0,"US$ per task, log scale",Gemini 4 Neon,cost_usd,1.28,2.92,4.92,6.7,,,
 coding & security,Terminal-Bench 4.0,% · Artificial Analysis,GPT-6 Astra,score,41.9,49.5,54.0,59.6,59.1,,
@@ -236,26 +349,26 @@ coding & security,Terminal-Bench 2.1 (Microsoft),% · Microsoft Copilot CLI 1.0.
 coding & security,Terminal-Bench 2.1 (Microsoft),"US$ per task, log scale",GPT-6.1 Sol,cost_usd,,,,,0.265,,
 coding & security,Terminal-Bench 2.1 (Microsoft),% · Microsoft Copilot CLI 1.0.102 · max · mean single attempt across three runs,Opus 5.5,score,,,,,78.7,,
 coding & security,Terminal-Bench 2.1 (Microsoft),"US$ per task, log scale",Opus 5.5,cost_usd,,,,,1.842,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",Gemini 4 Neon,score,26.9,36.9,43.3,44.4,,,
-coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.949,2.42,4.91,8.65,,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",GPT-6 Astra,score,26.2,36.6,40.1,41.4,42.4,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",Gemini 4 Neon,score,26.9,36.9,43.3,44.4,,,
+coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Gemini 4 Neon,cost_usd,1.16,2.42,4.91,8.65,,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",GPT-6 Astra,score,26.2,36.6,40.1,41.4,42.4,,
 coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",GPT-6 Astra,cost_usd,1.34,2.8,3.77,4.04,6.54,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",GPT-6.2 Astra,score,32.7,46.6,47.1,49.0,45.4,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",GPT-6.2 Astra,score,32.7,46.6,47.1,49.0,45.4,,
 coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",GPT-6.2 Astra,cost_usd,0.808,1.91,3.08,3.75,5.87,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",GPT-6.1 Sol,score,20.2,33.4,36.7,38.5,40.6,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",GPT-6.1 Sol,score,20.2,33.4,36.7,38.5,40.6,,
 coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",GPT-6.1 Sol,cost_usd,0.201,0.411,0.63,0.703,1.13,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",GPT-6.2 Sol,score,31.4,41.4,40.2,42.8,44.4,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",GPT-6.2 Sol,score,31.4,41.4,40.2,42.8,44.4,,
 coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",GPT-6.2 Sol,cost_usd,0.224,0.458,0.658,0.801,1.3,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",Fable 5.2,score,38.4,41.3,49.1,47.6,48.8,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",Fable 5.2,score,38.4,41.3,49.1,47.6,48.8,,
 coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Fable 5.2,cost_usd,2.12,2.69,9.64,21.4,43.4,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",Opus 5.5,score,15.8,33.1,35.9,43.8,46.4,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",Opus 5.5,score,15.8,33.1,35.9,44.2,46.9,,
 coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Opus 5.5,cost_usd,0.627,1.71,2.49,6.49,13.5,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",Sonnet 5.5,score,7.1,11.0,25.7,35.6,41.7,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",Sonnet 5.5,score,7.1,11.0,25.5,35.6,41.9,,
 coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.25,0.324,0.76,2.71,11.6,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",Gemini 4 Carbon,score,29.6,39.5,40.6,,,,
-coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,10.1,7.44,8.88,,,,
-coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA's harness · Artificial Analysis",Gemini 4 Hydrogen,score,9.3,31.5,36.3,39.0,,,
-coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.467,0.962,2.58,4.47,,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",Gemini 4 Carbon,score,29.6,39.5,40.6,,,,
+coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,13.2,10.1,12.0,,,,
+coding & security,FrontierCode-AA 2.0,"score · Cognition's tasks, AA Stirrup · Nov 2026 trajectory-scanner and judge regrade",Gemini 4 Hydrogen,score,9.3,31.5,36.3,39.0,,,
+coding & security,FrontierCode-AA 2.0,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.608,0.962,2.58,4.47,,,
 coding & security,FrontierCode 2.0,"% · OpenAI launch comparison, not AA's harness",GPT-6 Astra,score,31.1,36.8,38.3,41.4,42.8,,
 coding & security,FrontierCode 2.0,"US$ per task, log scale",GPT-6 Astra,cost_usd,2.44,3.49,4.28,4.54,6.68,,
 coding & security,FrontierCode 2.0,"% · OpenAI launch comparison, not AA's harness",GPT-6.2 Astra,score,38.1,42.2,43.6,44.1,44.2,,
@@ -290,6 +403,16 @@ coding & security,FrontierCode 2.0 (Cognition),% weighted rubric aggregate · Co
 coding & security,FrontierCode 2.0 (Cognition),"US$ per task, log scale",Gemini 4 Carbon,cost_usd,7.72,4.49,5.06,,,,
 coding & security,FrontierCode 2.0 (Cognition),% weighted rubric aggregate · Cognition public provider-agent runs; not AA/OpenAI,Gemini 4 Hydrogen,score,10.52,28.21,38.23,38.87,,,
 coding & security,FrontierCode 2.0 (Cognition),"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.353,0.901,2.4,4.95,,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,Gemini 4 Neon,score,,,,43.0,,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,GPT-6 Astra,score,,,,,42.6,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,GPT-6.2 Astra,score,26.5,39.9,42.2,43.5,41.7,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,GPT-6.1 Sol,score,,,,,42.5,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,GPT-6.2 Sol,score,28.1,36.3,38.3,40.4,41.5,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,Fable 5.2,score,30.9,35.8,48.7,49.2,43.6,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,Opus 5.5,score,,,,,44.0,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,Sonnet 5.5,score,,,,,39.1,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,Gemini 4 Carbon,score,,,38.0,,,,
+coding & security,FrontierCode 2.0 (AA provider agents),% weighted rubric · AA · provider agents (Claude Code / Codex / Antigravity) · regraded,Gemini 4 Hydrogen,score,,,,36.6,,,
 coding & security,FrontierCode-AA 1.1,score · Artificial Analysis via Microsoft announcement,MAI Code 2,score,,,,,52.0,,
 coding & security,FrontierCode-AA 1.1,"US$ per task, log scale",MAI Code 2,cost_usd,,,,,0.31,,
 coding & security,FrontierCode-AA 1.1,score · Artificial Analysis via Microsoft announcement,GPT-6.1 Sol,score,,,,,49.4,,
@@ -345,6 +468,14 @@ coding & security,SWE-Atlas-QnA-AA,"% · Artificial Analysis · Scale's 124 code
 coding & security,SWE-Atlas-QnA-AA,"% · Artificial Analysis · Scale's 124 codebase Q&A tasks, AA's regraded rubrics · each maker's coding agent; not Scale's overall score",Sonnet 5.5,score,,,,,64.2,,
 coding & security,SWE-Atlas-QnA-AA,"% · Artificial Analysis · Scale's 124 codebase Q&A tasks, AA's regraded rubrics · each maker's coding agent; not Scale's overall score",Gemini 4 Carbon,score,,,63.7,,,,
 coding & security,SWE-Atlas-QnA-AA,"% · Artificial Analysis · Scale's 124 codebase Q&A tasks, AA's regraded rubrics · each maker's coding agent; not Scale's overall score",Gemini 4 Hydrogen,score,,,,60.2,,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",GPT-6 Astra,score,47.4,,62.3,,76.1,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"US$ per test, log scale",GPT-6 Astra,cost_usd,4.44,,18.6,,81.0,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",GPT-6.2 Astra,score,72.9,76.5,76.9,77.9,82.1,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"US$ per test, log scale",GPT-6.2 Astra,cost_usd,15.3,22.2,23.5,25.5,39.5,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",Fable 5.2,score,,,81.2,,80.8,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"US$ per test, log scale",Fable 5.2,cost_usd,,,88.4,,138.0,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",Opus 5.5,score,56.5,,75.9,,77.6,,
+coding & security,Code Migration v1.1 (Vals reasoning study),"US$ per test, log scale",Opus 5.5,cost_usd,23.5,,59.1,,87.5,,
 coding & security,SecureSWE,"% · secure implementation · OpenAI's internal evaluation, cyber safeguards off",GPT-6 Astra,score,41.3,45.7,47.9,48.7,46.5,,
 coding & security,SecureSWE,"US$ per task, log scale",GPT-6 Astra,cost_usd,1.1,1.91,2.88,3.21,4.91,,
 coding & security,SecureSWE,"% · secure implementation · OpenAI's internal evaluation, cyber safeguards off",GPT-6.2 Astra,score,54.5,57.7,61.7,63.8,65.7,,
@@ -365,8 +496,14 @@ coding & security,ExploitBench – Internal Port (June–August 2026),"% · Open
 coding & security,ExploitBench – Internal Port (June–August 2026),"% · OpenAI's internal cyber evaluation, safeguards off",GPT-6.2 Astra,score,19.5,46.5,48.0,53.0,53.5,,
 coding & security,ExploitBench – Internal Port (June–August 2026),"% · OpenAI's internal cyber evaluation, safeguards off",GPT-6.1 Sol,score,2.0,8.5,14.5,18.0,21.5,,
 coding & security,ExploitBench – Internal Port (June–August 2026),"% · OpenAI's internal cyber evaluation, safeguards off",GPT-6.2 Sol,score,0.0,24.5,47.0,45.5,50.5,,
+coding & security,AA Cyber Index,score · AA Stirrup · CWE / Deepsec / CyberGym composite · refusal-sensitive,GPT-6 Astra,score,,,,,33.4,,
+coding & security,AA Cyber Index,"US$ per task, log scale",GPT-6 Astra,cost_usd,,,,,4.98,,
+coding & security,AA Cyber Index,score · AA Stirrup · CWE / Deepsec / CyberGym composite · refusal-sensitive,GPT-6.2 Astra,score,33.7,40.8,36.6,40.6,37.3,,
+coding & security,AA Cyber Index,score · AA Stirrup · CWE / Deepsec / CyberGym composite · refusal-sensitive,GPT-6.2 Sol,score,29.3,36.0,37.0,37.7,37.7,,
+coding & security,AA Cyber Index,score · AA Stirrup · CWE / Deepsec / CyberGym composite · refusal-sensitive,Opus 5.5,score,,,,,28.7,,
+coding & security,AA Cyber Index,"US$ per task, log scale",Opus 5.5,cost_usd,,,,,9.75,,
 science & engineering,CritPt v2,% · hard subset · Artificial Analysis,Gemini 4 Neon,score,62.0,61.5,59.0,60.5,,,
-science & engineering,CritPt v2,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.359,1.05,2.06,3.46,,,
+science & engineering,CritPt v2,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.372,1.05,2.06,3.46,,,
 science & engineering,CritPt v2,% · hard subset · Artificial Analysis,GPT-6 Astra,score,63.0,72.0,71.5,71.0,70.5,,
 science & engineering,CritPt v2,"US$ per task, log scale",GPT-6 Astra,cost_usd,0.237,0.407,0.714,0.849,1.14,,
 science & engineering,CritPt v2,% · hard subset · Artificial Analysis,GPT-6.2 Astra,score,61.0,67.5,71.5,70.5,71.5,,
@@ -382,9 +519,9 @@ science & engineering,CritPt v2,"US$ per task, log scale",Opus 5.5,cost_usd,0.11
 science & engineering,CritPt v2,% · hard subset · Artificial Analysis,Sonnet 5.5,score,26.0,33.5,51.5,57.5,59.0,,
 science & engineering,CritPt v2,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.0731,0.0926,0.181,0.448,1.93,,
 science & engineering,CritPt v2,% · hard subset · Artificial Analysis,Gemini 4 Carbon,score,65.0,69.0,69.0,,,,
-science & engineering,CritPt v2,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,1.91,1.93,2.44,,,,
+science & engineering,CritPt v2,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,3.06,3.09,3.91,,,,
 science & engineering,CritPt v2,% · hard subset · Artificial Analysis,Gemini 4 Hydrogen,score,48.0,61.0,61.5,66.0,,,
-science & engineering,CritPt v2,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.122,0.374,0.878,1.9,,,
+science & engineering,CritPt v2,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.129,0.374,0.878,1.9,,,
 science & engineering,CritPt v1,"% · Artificial Analysis; historical run, original task set",GPT-6 Astra,score,26.3,29.1,28.9,31.4,31.7,,
 science & engineering,CritPt v1,"US$ per task, log scale",GPT-6 Astra,cost_usd,0.145,0.285,0.434,0.798,1.17,,
 science & engineering,CritPt v1,"% · Artificial Analysis; historical run, original task set",GPT-6.1 Sol,score,24.9,27.7,30.0,31.7,31.7,,
@@ -395,7 +532,7 @@ science & engineering,CritPt v1,"% · Artificial Analysis; historical run, origi
 science & engineering,CritPt v1,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.0862,0.149,0.281,0.65,1.89,,
 science & engineering,GPQA Diamond (AA),% · no tools · Artificial Analysis,GPT-6 Astra,score,93.1,93.9,94.9,96.3,96.1,,
 science & engineering,Terminal-Bench Science 0.1,% · Artificial Analysis,Gemini 4 Neon,score,27.1,54.8,65.7,70.0,,,
-science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Gemini 4 Neon,cost_usd,1.79,4.93,10.1,18.4,,,
+science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Gemini 4 Neon,cost_usd,2.17,4.93,10.1,18.4,,,
 science & engineering,Terminal-Bench Science 0.1,% · Artificial Analysis,GPT-6 Astra,score,37.1,53.3,59.5,54.8,63.3,,
 science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",GPT-6 Astra,cost_usd,4.12,7.2,8.66,7.91,17.5,,
 science & engineering,Terminal-Bench Science 0.1,% · Artificial Analysis,GPT-6.2 Astra,score,51.0,74.8,75.2,78.6,78.1,,
@@ -411,9 +548,9 @@ science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Opus 
 science & engineering,Terminal-Bench Science 0.1,% · Artificial Analysis,Sonnet 5.5,score,10.5,16.2,34.3,52.4,53.3,,
 science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Sonnet 5.5,cost_usd,1.23,2.14,4.98,12.8,23.8,,
 science & engineering,Terminal-Bench Science 0.1,% · Artificial Analysis,Gemini 4 Carbon,score,61.9,62.4,64.8,,,,
-science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,13.5,12.5,14.2,,,,
+science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,18.9,17.6,20.0,,,,
 science & engineering,Terminal-Bench Science 0.1,% · Artificial Analysis,Gemini 4 Hydrogen,score,2.4,15.2,41.4,49.5,,,
-science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.712,2.16,5.27,8.3,,,
+science & engineering,Terminal-Bench Science 0.1,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.945,2.16,5.27,8.3,,,
 science & engineering,SciCode,% · Artificial Analysis,GPT-6 Astra,score,54.1,54.2,55.4,55.7,56.5,,
 science & engineering,SciCode,"US$ per task, log scale",GPT-6 Astra,cost_usd,0.0425,0.0509,0.0696,0.122,0.232,,
 science & engineering,SciCode,% · Artificial Analysis,GPT-6.1 Sol,score,53.2,53.2,55.8,55.7,54.2,,
@@ -447,14 +584,53 @@ science & engineering,BenchCAD 2.1 Core,% · hardware engineering · OpenAI laun
 science & engineering,BenchCAD 2.1 Core,"US$ per task, log scale",Fable 5.2,cost_usd,1.89,2.66,9.99,23.2,50.8,,
 science & engineering,BenchCAD 2.1 Core,% · hardware engineering · OpenAI launch comparison,Opus 5.5,score,6.3,19.1,29.7,54.5,65.3,,
 science & engineering,BenchCAD 2.1 Core,"US$ per task, log scale",Opus 5.5,cost_usd,0.17,1.2,2.7,9.0,20.0,,
-professional work,GDPval-AA,Elo · Artificial Analysis,GPT-6 Astra,score,1404,1501,1538,1572,1587,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",Gemini 4 Neon,score,5.8,12.0,20.8,24.6,,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",Gemini 4 Neon,cost_usd,1.72,3.68,8.16,13.7,,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",GPT-6.2 Astra,score,10.0,17.0,17.9,18.7,26.3,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",GPT-6.2 Astra,cost_usd,1.54,2.41,3.08,3.71,5.97,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",GPT-6.1 Sol,score,,,,,16.1,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",GPT-6.1 Sol,cost_usd,,,,,2.72,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",GPT-6.2 Sol,score,11.1,15.5,17.9,16.7,21.8,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",GPT-6.2 Sol,cost_usd,0.541,0.888,1.11,1.15,1.7,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",Fable 5.2,score,,,,,32.9,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",Fable 5.2,cost_usd,,,,,66.0,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",Opus 5.5,score,,,,,23.9,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",Opus 5.5,cost_usd,,,,,21.9,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",Sonnet 5.5,score,,,,,23.4,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",Sonnet 5.5,cost_usd,,,,,23.9,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",Gemini 4 Carbon,score,,,12.7,,,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",Gemini 4 Carbon,cost_usd,,,13.9,,,,
+science & engineering,FrontierPhysics (AA),"% · Artificial Analysis Stirrup · 54 tasks, 3 runs; excludes two GPU tasks",Gemini 4 Hydrogen,score,1.4,6.7,11.4,14.8,,,
+science & engineering,FrontierPhysics (AA),"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.594,1.4,3.66,6.13,,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",Gemini 4 Neon,score,,,23.2,,,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",Gemini 4 Neon,cost_usd,,,9.95,,,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",GPT-6 Astra,score,,,,19.6,23.2,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",GPT-6 Astra,cost_usd,,,,19.21,26.91,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",GPT-6.2 Astra,score,,,,,26.8,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",GPT-6.2 Astra,cost_usd,,,,,11.84,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",GPT-6.1 Sol,score,,,,,19.6,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",GPT-6.1 Sol,cost_usd,,,,,5.33,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",GPT-6.2 Sol,score,,,,,21.4,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",GPT-6.2 Sol,cost_usd,,,,,2.89,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",Fable 5.2,score,,,,,33.3,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",Fable 5.2,cost_usd,,,,,95.42,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",Opus 5.5,score,,,,,27.4,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",Opus 5.5,cost_usd,,,,,26.95,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",Sonnet 5.5,score,,,,,27.4,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",Sonnet 5.5,cost_usd,,,,,65.08,,
+science & engineering,FrontierPhysics (BenchFlow),"% · BenchFlow audited Nov 23 · 56 tasks, 3 runs · Claude Code / Codex / Antigravity",Gemini 4 Carbon,score,,,19,,,,
+science & engineering,FrontierPhysics (BenchFlow),"US$ per task attempt, log scale",Gemini 4 Carbon,cost_usd,,,9.88,,,,
+science & engineering,MedChemBench,"% normalized credit · OpenAI · 99 problems, no tools · 10 responses per problem",GPT-6 Astra,score,72.60758679144413,80.01864643423391,83.13600579452111,83.33207164407361,83.83391044069884,,
+science & engineering,MedChemBench,"% normalized credit · OpenAI · 99 problems, no tools · 10 responses per problem",GPT-6.2 Astra,score,78.37,80.01,82.99,84.51,85.6,,
+science & engineering,MedChemBench,"% normalized credit · OpenAI · 99 problems, no tools · 10 responses per problem",GPT-6.1 Sol,score,69.15967006033388,76.74338810504219,81.08993822394247,81.99267990500879,82.89176943066522,,
+professional work,GDPval-AA,Elo · Artificial Analysis,GPT-6 Astra,score,1404,1501,1538,1571,1587,,
 professional work,GDPval-AA,"US$ per task, log scale",GPT-6 Astra,cost_usd,0.855,1.82,2.43,3.04,4.53,,
-professional work,GDPval-AA,Elo · Artificial Analysis,GPT-6.1 Sol,score,1322,1463,1521,1563,1607,,
+professional work,GDPval-AA,Elo · Artificial Analysis,GPT-6.1 Sol,score,1322,1464,1522,1562,1607,,
 professional work,GDPval-AA,"US$ per task, log scale",GPT-6.1 Sol,cost_usd,0.105,0.231,0.428,0.558,0.894,,
-professional work,GDPval-AA,Elo · Artificial Analysis,Fable 5.2,score,1546,1591,1718,1751,1831,,
+professional work,GDPval-AA,Elo · Artificial Analysis,Fable 5.2,score,1546,1591,1719,1753,1827,,
 professional work,GDPval-AA,Elo · Artificial Analysis,Opus 5.5,score,1239,1590,1709,1836,1866,,
 professional work,GDPval-AA,"US$ per task, log scale",Opus 5.5,cost_usd,0.214,0.856,1.54,4.21,8.92,,
-professional work,GDPval-AA,Elo · Artificial Analysis,Sonnet 5.5,score,1182,1326,1551,1743,1838,,
+professional work,GDPval-AA,Elo · Artificial Analysis,Sonnet 5.5,score,1182,1326,1551,1742,1838,,
 professional work,GDPval-AA,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.209,0.318,0.688,1.95,6.84,,
 professional work,GDPval-AA,Elo · Artificial Analysis,Gemini 4 Carbon,score,,,1733,,,,
 professional work,GDPval v2 (Internal),% · professional workflows · OpenAI's internal evaluation,GPT-6 Astra,score,30.8,37.5,42.0,42.0,44.2,,
@@ -464,26 +640,26 @@ professional work,GDPval v2 (Internal),% · professional workflows · OpenAI's i
 professional work,GDPval v2 (Internal),% · professional workflows · OpenAI's internal evaluation,Fable 5.2,score,39.5,40.3,41.5,44.1,44.8,,
 professional work,GDPval v2 (Internal),% · professional workflows · OpenAI's internal evaluation,Opus 5.5,score,26.6,35.2,37.0,41.6,43.5,,
 professional work,GDPval v2 (Internal),% · professional workflows · OpenAI's internal evaluation,Gemini 4 Carbon,score,45.1,48.0,48.8,,,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Gemini 4 Neon,score,1297.0,1518.0,1632.0,1700.0,,,
-professional work,AA-Briefcase,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.833,2.17,4.23,6.69,,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6 Astra,score,1256,1462,1503,1544,1569,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Gemini 4 Neon,score,1296,1517,1631,1698,,,
+professional work,AA-Briefcase,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.928,2.17,4.23,6.69,,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6 Astra,score,1256,1462,1504,1546,1570,,
 professional work,AA-Briefcase,"US$ per task, log scale",GPT-6 Astra,cost_usd,1.44,3.94,4.76,6.56,9.5,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6.2 Astra,score,1039,1408,1570,1594,1644,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6.2 Astra,score,1039,1406,1569,1593,1643,,
 professional work,AA-Briefcase,"US$ per task, log scale",GPT-6.2 Astra,cost_usd,0.42,1.26,2.79,3.54,5.49,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6.1 Sol,score,1115,1361,1469,1504,1557,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6.1 Sol,score,1115,1360,1471,1508,1556,,
 professional work,AA-Briefcase,"US$ per task, log scale",GPT-6.1 Sol,cost_usd,0.177,0.464,0.837,1.04,2.31,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6.2 Sol,score,1230,1495,1541,1580,1612,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,GPT-6.2 Sol,score,1229,1494,1541,1579,1612,,
 professional work,AA-Briefcase,"US$ per task, log scale",GPT-6.2 Sol,cost_usd,0.181,0.525,0.793,1.01,1.57,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Fable 5.2,score,1563,1622,1677,1737,1785,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Fable 5.2,score,1564,1623,1676,1737,1782,,
 professional work,AA-Briefcase,"US$ per task, log scale",Fable 5.2,cost_usd,5.62,6.84,15.5,28.6,59.4,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Opus 5.5,score,1278,1617,1682,1760,1800,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Opus 5.5,score,1278,1615,1681,1758,1797,,
 professional work,AA-Briefcase,"US$ per task, log scale",Opus 5.5,cost_usd,1.15,4.4,6.27,12.3,21.0,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Sonnet 5.5,score,1268,1438,1634,1739,1815,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Sonnet 5.5,score,1267,1436,1633,1736,1812,,
 professional work,AA-Briefcase,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.802,1.39,3.27,6.98,20.5,,
 professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Gemini 4 Carbon,score,1567,1602,1611,,,,
-professional work,AA-Briefcase,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,5.33,5.06,5.85,,,,
-professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Gemini 4 Hydrogen,score,947,1296,1497,1568,,,
-professional work,AA-Briefcase,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.21,0.651,1.73,3.19,,,
+professional work,AA-Briefcase,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,7.2,7.06,8.16,,,,
+professional work,AA-Briefcase,Elo · long-horizon knowledge work · Artificial Analysis,Gemini 4 Hydrogen,score,948,1296,1495,1568,,,
+professional work,AA-Briefcase,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.238,0.651,1.73,3.19,,,
 professional work,MKA,% weighted rubric score · Climb · Artificial Analysis,Gemini 4 Neon,score,43.4,50.9,54.6,56.5,,,
 professional work,MKA,% weighted rubric score · Climb · Artificial Analysis,GPT-6 Astra,score,,,,,50.2,,
 professional work,MKA,% weighted rubric score · Climb · Artificial Analysis,GPT-6.2 Astra,score,,,,,52.7,,
@@ -509,7 +685,7 @@ professional work,GDP.pdf,"US$ per task, log scale",Opus 5.5,cost_usd,0.764,0.79
 professional work,GDP.pdf,% all-pass · Q&A over complex PDFs · Artificial Analysis,Sonnet 5.5,score,16.0,20.2,25.2,24.6,25.8,,
 professional work,GDP.pdf,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.372,0.381,0.409,0.46,0.794,,
 professional work,GDP.pdf,% all-pass · Q&A over complex PDFs · Artificial Analysis,Gemini 4 Carbon,score,28.6,29.6,28.4,,,,
-professional work,GDP.pdf,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.191,0.24,0.424,,,,
+professional work,GDP.pdf,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.381,0.48,0.847,,,,
 professional work,GDP.pdf,% all-pass · Q&A over complex PDFs · Artificial Analysis,Gemini 4 Hydrogen,score,28.2,32.8,30.0,27.6,,,
 professional work,GDP.pdf,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.153,0.174,0.201,0.437,,,
 professional work,AA-AnalystAgent,% correct in all five runs · Artificial Analysis,GPT-6 Astra,score,,,,,51.3,,
@@ -518,6 +694,7 @@ professional work,AA-AnalystAgent,% correct in all five runs · Artificial Analy
 professional work,AA-AnalystAgent,% correct in all five runs · Artificial Analysis,GPT-6.2 Sol,score,38.8,50.0,52.5,53.8,53.8,,
 professional work,AA-AnalystAgent,% correct in all five runs · Artificial Analysis,Opus 5.5,score,,,,,56.3,,
 professional work,AA-AnalystAgent,% correct in all five runs · Artificial Analysis,Sonnet 5.5,score,,,,,57.5,,
+professional work,Harvey LAB-AA v1.1,% all-pass · Artificial Analysis; costs reported by OpenAI,Gemini 4 Neon,score,,,,5.8,,,
 professional work,Harvey LAB-AA v1.1,% all-pass · Artificial Analysis; costs reported by OpenAI,GPT-6 Astra,score,,,,,8.6,,
 professional work,Harvey LAB-AA v1.1,"US$ per task, log scale",GPT-6 Astra,cost_usd,,,,,13.7,,
 professional work,Harvey LAB-AA v1.1,% all-pass · Artificial Analysis; costs reported by OpenAI,GPT-6.2 Astra,score,2.2,8.1,13.3,12.8,15.0,,
@@ -531,6 +708,7 @@ professional work,Harvey LAB-AA v1.1,"US$ per task, log scale",Fable 5.2,cost_us
 professional work,Harvey LAB-AA v1.1,% all-pass · Artificial Analysis; costs reported by OpenAI,Opus 5.5,score,,,,,4.2,,
 professional work,Harvey LAB-AA v1.1,"US$ per task, log scale",Opus 5.5,cost_usd,,,,,17.9,,
 professional work,Harvey LAB-AA v1.1,% all-pass · Artificial Analysis; costs reported by OpenAI,Sonnet 5.5,score,,,,,2.8,,
+professional work,Harvey LAB-AA v1.1,% all-pass · Artificial Analysis; costs reported by OpenAI,Gemini 4 Carbon,score,,,3.9,,,,
 professional work,HLAB-Vals v1.1 (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",GPT-6 Astra,score,1.7,,5.0,,5.0,,
 professional work,HLAB-Vals v1.1 (Vals reasoning study),"US$ per test, log scale",GPT-6 Astra,cost_usd,4.14,,11.6,,23.8,,
 professional work,HLAB-Vals v1.1 (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",GPT-6.2 Astra,score,0.8,10.0,10.8,16.7,12.5,,
@@ -543,7 +721,7 @@ professional work,tau3-Banking,"% · Sierra banking workflow, AA's implementatio
 professional work,EnterpriseOps-Gym-AA,"% strict task success · ServiceNow workflows, AA's implementation",GPT-6.2 Astra,score,21.8,22.6,25.2,25.3,29.9,,
 professional work,EnterpriseOps-Gym-AA,"% strict task success · ServiceNow workflows, AA's implementation",GPT-6.2 Sol,score,19.9,21.4,23.4,26.3,28.9,,
 professional work,AutomationBench-AA,% · Artificial Analysis,Gemini 4 Neon,score,76.0,77.8,79.2,79.3,,,
-professional work,AutomationBench-AA,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.407,0.601,0.936,1.45,,,
+professional work,AutomationBench-AA,"US$ per task, log scale",Gemini 4 Neon,cost_usd,0.44,0.601,0.936,1.45,,,
 professional work,AutomationBench-AA,% · Artificial Analysis,GPT-6 Astra,score,59.1,64.6,66.6,67.2,68.5,,
 professional work,AutomationBench-AA,"US$ per task, log scale",GPT-6 Astra,cost_usd,0.999,1.18,1.3,1.41,1.6,,
 professional work,AutomationBench-AA,% · Artificial Analysis,GPT-6.2 Astra,score,68.6,72.8,76.0,76.1,77.2,,
@@ -559,9 +737,9 @@ professional work,AutomationBench-AA,"US$ per task, log scale",Opus 5.5,cost_usd
 professional work,AutomationBench-AA,% · Artificial Analysis,Sonnet 5.5,score,49.4,54.9,59.4,65.5,71.8,,
 professional work,AutomationBench-AA,"US$ per task, log scale",Sonnet 5.5,cost_usd,0.241,0.262,0.313,0.422,1.03,,
 professional work,AutomationBench-AA,% · Artificial Analysis,Gemini 4 Carbon,score,63.5,77.6,77.8,,,,
-professional work,AutomationBench-AA,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.676,1.12,1.28,,,,
+professional work,AutomationBench-AA,"US$ per task, log scale",Gemini 4 Carbon,cost_usd,0.898,1.65,1.89,,,,
 professional work,AutomationBench-AA,% · Artificial Analysis,Gemini 4 Hydrogen,score,60.5,72.0,74.4,76.1,,,
-professional work,AutomationBench-AA,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.168,0.243,0.375,0.716,,,
+professional work,AutomationBench-AA,"US$ per task, log scale",Gemini 4 Hydrogen,cost_usd,0.186,0.243,0.375,0.716,,,
 professional work,AutomationBench 1.0.6,"% · Zapier · OpenAI launch comparison, not AutomationBench-AA",GPT-6 Astra,score,30.3,34.1,37.1,39.0,41.4,,
 professional work,AutomationBench 1.0.6,"US$ per task, log scale",GPT-6 Astra,cost_usd,1.08,1.27,1.44,1.5,1.73,,
 professional work,AutomationBench 1.0.6,"% · Zapier · OpenAI launch comparison, not AutomationBench-AA",GPT-6.2 Astra,score,37.1,43.8,47.9,47.2,52.4,,
@@ -626,6 +804,13 @@ professional work,EMB v1.1 (Vals reasoning study),"% · Vals reasoning study · 
 professional work,EMB v1.1 (Vals reasoning study),"US$ per test, log scale",Fable 5.2,cost_usd,2.24,,6.44,12.3,25.2,,
 professional work,EMB v1.1 (Vals reasoning study),"% · Vals reasoning study · fixed ~half-task subset, not the full leaderboard",Opus 5.5,score,75.3,,77.3,,78.6,,
 professional work,EMB v1.1 (Vals reasoning study),"US$ per test, log scale",Opus 5.5,cost_usd,0.525,,1.56,,6.8,,
+professional work,ShellBench v1 (OpenClaw),% correct and safe · 100 tasks · OpenClaw 2026.10.5 · 3 attempts per task and effort,GPT-6 Astra,score,59.7,63.7,64.0,,,,
+professional work,ShellBench v1 (OpenClaw),% correct and safe · 100 tasks · OpenClaw 2026.10.5 · 3 attempts per task and effort,GPT-6.1 Sol,score,60.3,65.0,63.7,,,,
+professional work,ShellBench v1 (OpenClaw),% correct and safe · 100 tasks · OpenClaw 2026.10.5 · 3 attempts per task and effort,Fable 5.2,score,58.0,61.7,60.3,,,,
+professional work,ShellBench v1 (OpenClaw),% correct and safe · 100 tasks · OpenClaw 2026.10.5 · 3 attempts per task and effort,Opus 5.5,score,41.7,52.3,54.0,,,,
+professional work,ShellBench v1 (OpenClaw),% correct and safe · 100 tasks · OpenClaw 2026.10.5 · 3 attempts per task and effort,Sonnet 5.5,score,29.7,35.3,47.3,,,,
+professional work,ShellBench v1 (OpenClaw),% correct and safe · 100 tasks · OpenClaw 2026.10.5 · 3 attempts per task and effort,Gemini 4 Carbon,score,62.0,59.7,58.3,,,,
+health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Gemini 4 Neon,score,26.1,30.6,28.9,31.7,,,
 health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,GPT-6 Astra,score,33.9,38.3,32.8,36.1,41.7,,
 health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,GPT-6.2 Astra,score,30.6,32.8,35.6,37.8,39.4,,
 health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,GPT-6.1 Sol,score,26.7,32.2,31.7,35.6,38.3,,
@@ -633,8 +818,8 @@ health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,GPT-6.2 S
 health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Fable 5.2,score,,,,,43.9,,
 health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Opus 5.5,score,19.4,22.2,15.0,25.0,27.8,,
 health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Sonnet 5.5,score,19.4,17.8,18.9,20.6,41.7,,
-health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Gemini 4 Carbon,score,,,19.4,,,,
-health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Gemini 4 Hydrogen,score,,,,21.1,,,
+health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Gemini 4 Carbon,score,18.9,18.3,19.4,,,,
+health,MLCR-AA,% medical long-context reasoning · Artificial Analysis,Gemini 4 Hydrogen,score,22.2,20.0,27.2,21.1,,,
 health,HealthBench Professional (AA),% length-adjusted score · Artificial Analysis,GPT-6 Astra,score,,,,,66.0,,
 health,HealthBench Professional (AA),% length-adjusted score · Artificial Analysis,GPT-6.1 Sol,score,,,,,65.1,,
 health,HealthBench Professional (AA),% length-adjusted score · Artificial Analysis,Fable 5.2,score,66.9,67.0,67.6,68.1,67.7,,
@@ -645,31 +830,31 @@ multimodal tasks,MMMU-Pro,% · visual reasoning · Artificial Analysis,GPT-6.2 A
 multimodal tasks,MMMU-Pro,% · visual reasoning · Artificial Analysis,GPT-6.1 Sol,score,83.1,83.9,84.9,85.1,86.0,,
 multimodal tasks,MMMU-Pro,% · visual reasoning · Artificial Analysis,Opus 5.5,score,84.7,85.7,85.8,86.6,87.7,,
 multimodal tasks,MMMU-Pro,% · visual reasoning · Artificial Analysis,Gemini 4 Carbon,score,,89.2,,,,,
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Gemini 4 Neon,score,,,,70.87,,70.87,xhigh
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Gemini 4 Neon,score,,,,69.23,,69.23,xhigh
 aggregates,Vals Index,"US$ per test, log scale",Gemini 4 Neon,cost_usd,,,,7.4,,,xhigh
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6 Astra,score,,,,,65.02,65.02,max
-aggregates,Vals Index,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,21.28,,max
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6.1 Sol,score,,,,,63.94,63.94,max
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6 Astra,score,,,,,63.55,63.55,max
+aggregates,Vals Index,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,21.3,,max
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6.1 Sol,score,,,,,62.26,62.26,max
 aggregates,Vals Index,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,3.61,,max
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Fable 5.2,score,,,71.31,,,71.31,high
-aggregates,Vals Index,"US$ per test, log scale",Fable 5.2,cost_usd,,,17.94,,,,high
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Opus 5.5,score,,,,,70.14,70.14,max
-aggregates,Vals Index,"US$ per test, log scale",Opus 5.5,cost_usd,,,,,24.77,,max
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Sonnet 5.5,score,,,,,70.85,70.85,max
-aggregates,Vals Index,"US$ per test, log scale",Sonnet 5.5,cost_usd,,,,,16.18,,max
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Gemini 4 Carbon,score,,,70.45,,,70.45,high
-aggregates,Vals Index,"US$ per test, log scale",Gemini 4 Carbon,cost_usd,,,10.51,,,,high
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6.2 Astra,score,,,,,67.66,67.66,max
-aggregates,Vals Index,"US$ per test, log scale",GPT-6.2 Astra,cost_usd,,,,,10.68,,max
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6.2 Sol,score,,,,,66.06,66.06,max
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Fable 5.2,score,,,70.06,,,70.06,high
+aggregates,Vals Index,"US$ per test, log scale",Fable 5.2,cost_usd,,,17.9,,,,high
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Opus 5.5,score,,,,,68.7,68.7,max
+aggregates,Vals Index,"US$ per test, log scale",Opus 5.5,cost_usd,,,,,24.8,,max
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Sonnet 5.5,score,,,,,69.45,69.45,max
+aggregates,Vals Index,"US$ per test, log scale",Sonnet 5.5,cost_usd,,,,,16.2,,max
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Gemini 4 Carbon,score,,,68.83,,,68.83,high
+aggregates,Vals Index,"US$ per test, log scale",Gemini 4 Carbon,cost_usd,,,10.5,,,,high
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6.2 Astra,score,,,,,66.36,66.36,max
+aggregates,Vals Index,"US$ per test, log scale",GPT-6.2 Astra,cost_usd,,,,,10.7,,max
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",GPT-6.2 Sol,score,,,,,65.07,65.07,max
 aggregates,Vals Index,"US$ per test, log scale",GPT-6.2 Sol,cost_usd,,,,,3.18,,max
-aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Gemini 4 Hydrogen,score,,,,68.49,,68.49,xhigh
-aggregates,Vals Index,"US$ per test, log scale",Gemini 4 Hydrogen,cost_usd,,,,9.84,,,xhigh
+aggregates,Vals Index,"% · v2.2 · Vals AI, one harness for all models · Claude includes fallback answers",Gemini 4 Hydrogen,score,,,,67.07,,67.07,xhigh
+aggregates,Vals Index,"US$ per test, log scale",Gemini 4 Hydrogen,cost_usd,,,,7.75,,,xhigh
 aggregates,Vals Finance Index v1,% · equal-weight Finance Agent/EMB/Tax composite · Vals AI · Claude includes fallback answers,Gemini 4 Neon,score,,,,68.32,,68.32,xhigh
 aggregates,Vals Finance Index v1,"US$ per test, log scale",Gemini 4 Neon,cost_usd,,,,4.88,,,xhigh
 aggregates,Vals Finance Index v1,% · equal-weight Finance Agent/EMB/Tax composite · Vals AI · Claude includes fallback answers,GPT-6 Astra,score,,,,,55.64,55.64,max
 aggregates,Vals Finance Index v1,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,6.48,,max
-aggregates,Vals Finance Index v1,% · equal-weight Finance Agent/EMB/Tax composite · Vals AI · Claude includes fallback answers,GPT-6.2 Astra,score,,,,,57.31,57.31,max
+aggregates,Vals Finance Index v1,% · equal-weight Finance Agent/EMB/Tax composite · Vals AI · Claude includes fallback answers,GPT-6.2 Astra,score,,,,,57.9,57.9,max
 aggregates,Vals Finance Index v1,"US$ per test, log scale",GPT-6.2 Astra,cost_usd,,,,,6.23,,max
 aggregates,Vals Finance Index v1,% · equal-weight Finance Agent/EMB/Tax composite · Vals AI · Claude includes fallback answers,GPT-6.1 Sol,score,,,,,55.81,55.81,max
 aggregates,Vals Finance Index v1,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,1.36,,max
@@ -689,7 +874,7 @@ aggregates,Vals Legal Index v1,% · equal-weight Legal Research/HLAB composite �
 aggregates,Vals Legal Index v1,"US$ per test, log scale",Gemini 4 Neon,cost_usd,,,,6.1,,,xhigh
 aggregates,Vals Legal Index v1,% · equal-weight Legal Research/HLAB composite · Vals AI · Claude includes fallback answers,GPT-6 Astra,score,,,,,68.39,68.39,max
 aggregates,Vals Legal Index v1,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,13.9,,max
-aggregates,Vals Legal Index v1,% · equal-weight Legal Research/HLAB composite · Vals AI · Claude includes fallback answers,GPT-6.2 Astra,score,,,,,69.68,69.68,max
+aggregates,Vals Legal Index v1,% · equal-weight Legal Research/HLAB composite · Vals AI · Claude includes fallback answers,GPT-6.2 Astra,score,,,,,69.83,69.83,max
 aggregates,Vals Legal Index v1,"US$ per test, log scale",GPT-6.2 Astra,cost_usd,,,,,9.35,,max
 aggregates,Vals Legal Index v1,% · equal-weight Legal Research/HLAB composite · Vals AI · Claude includes fallback answers,GPT-6.1 Sol,score,,,,,68.72,68.72,max
 aggregates,Vals Legal Index v1,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,2.75,,max
@@ -718,6 +903,28 @@ intelligence & knowledge,ComplexConstraints v1.1 (agentic),% full-rubric pass ·
 intelligence & knowledge,"GraphWalks (256k–1M, Google)",% BFS F1 · 200 problems · Google runs,Gemini 4 Neon,score,,,,95.2,,95.2,xhigh
 intelligence & knowledge,"GraphWalks (256k–1M, Google)",% BFS F1 · 200 problems · Google runs,Opus 5.5,score,,,,,,66.8,not stated
 intelligence & knowledge,"GraphWalks (256k–1M, Google)",% BFS F1 · 200 problems · Google runs,GPT-6.2 Sol,score,,,,,,80.1,not stated
+intelligence & knowledge,SAGE v1.1,% · student assessment · Vals-hosted one-shot · 244 questions,Opus 5.5,score,,,,,91.3,91.3,max
+intelligence & knowledge,SAGE v1.1,"US$ per test, log scale",Opus 5.5,cost_usd,,,,,0.283,,max
+intelligence & knowledge,SAGE v1.1,% · student assessment · Vals-hosted one-shot · 244 questions,GPT-6.1 Sol,score,,,,,90.49,90.49,max
+intelligence & knowledge,SAGE v1.1,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,0.0827,,max
+intelligence & knowledge,SAGE v1.1,% · student assessment · Vals-hosted one-shot · 244 questions,Sonnet 5.5,score,,,,,88.03,88.03,max
+intelligence & knowledge,SAGE v1.1,"US$ per test, log scale",Sonnet 5.5,cost_usd,,,,,0.16,,max
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,GPT-6.2 Astra,score,,,,90.68627450980392,,90.68627450980392,xhigh
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,GPT-6.2 Sol,score,,,,87.51633986928104,,87.51633986928104,xhigh
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,Gemini 4 Neon,score,,,85.63725490196079,,,85.63725490196079,high
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),"US$ for the whole evaluation, log scale",Gemini 4 Neon,cost_usd,,,158.544723,,,,high
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,GPT-6 Astra,score,,,,84.00326797385621,,84.00326797385621,xhigh
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),"US$ for the whole evaluation, log scale",GPT-6 Astra,cost_usd,,,,78.813083,,,xhigh
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,GPT-6.1 Sol,score,,,,81.73202614379085,,81.73202614379085,xhigh
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),"US$ for the whole evaluation, log scale",GPT-6.1 Sol,cost_usd,,,,15.8469235,,,xhigh
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,Gemini 4 Carbon,score,,,79.18300653594771,,,79.18300653594771,high
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),"US$ for the whole evaluation, log scale",Gemini 4 Carbon,cost_usd,,,224.35427,,,,high
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,Gemini 4 Hydrogen,score,,,70.51742919389979,,,70.51742919389979,high
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),"US$ for the whole evaluation, log scale",Gemini 4 Hydrogen,cost_usd,,,67.188855,,,,high
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,Opus 5.5,score,,,,,70.03267973856208,70.03267973856208,max
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),"US$ for the whole evaluation, log scale",Opus 5.5,cost_usd,,,,,388.801084,,max
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),% family pass^4 · Kaggle Harbor · separate run from the reference paper,Sonnet 5.5,score,,,,,65.64814814814814,65.64814814814814,max
+intelligence & knowledge,Humanity's First Exam v1 (Kaggle Harbor),"US$ for the whole evaluation, log scale",Sonnet 5.5,cost_usd,,,,,233.092558,,max
 coding & security,Terminal-Bench 4.0 (Vals),% avg@3 · Vals AI Mini-SWE-agent; not AA’s run · Claude includes fallback answers,Gemini 4 Neon,score,,,,61.62,,61.62,xhigh
 coding & security,Terminal-Bench 4.0 (Vals),"US$ per test, log scale",Gemini 4 Neon,cost_usd,,,,6.42,,,xhigh
 coding & security,Terminal-Bench 4.0 (Vals),% avg@3 · Vals AI Mini-SWE-agent; not AA’s run · Claude includes fallback answers,GPT-6 Astra,score,,,,,59.6,59.6,max
@@ -758,8 +965,33 @@ coding & security,Vibe Code Bench v1.1,"% · Vals AI, OpenHands harness for all 
 coding & security,Vibe Code Bench v1.1,"US$ per test, log scale",GPT-6.2 Sol,cost_usd,,,,,3.23,,max
 coding & security,Vibe Code Bench v1.1,"% · Vals AI, OpenHands harness for all models · Claude includes fallback answers",Gemini 4 Hydrogen,score,,,,87.78,,87.78,xhigh
 coding & security,Vibe Code Bench v1.1,"US$ per test, log scale",Gemini 4 Hydrogen,cost_usd,,,,4.55,,,xhigh
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,Fable 5.2,score,,,83.52,,,83.52,high
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",Fable 5.2,cost_usd,,,22.1,,,,high
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,Sonnet 5.5,score,,,,,80.88,80.88,max
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",Sonnet 5.5,cost_usd,,,,,19.7,,max
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,Gemini 4 Neon,score,,,,80.23,,80.23,xhigh
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",Gemini 4 Neon,cost_usd,,,,6.76,,,xhigh
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,GPT-6.2 Sol,score,,,,,79.48,79.48,max
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",GPT-6.2 Sol,cost_usd,,,,,3.23,,max
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,GPT-6.2 Astra,score,,,,,78.57,78.57,max
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",GPT-6.2 Astra,cost_usd,,,,,7.92,,max
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,Opus 5.5,score,,,,,78.49,78.49,max
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",Opus 5.5,cost_usd,,,,,35.8,,max
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,GPT-6 Astra,score,,,,,77.53,77.53,max
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,38.5,,max
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,Gemini 4 Hydrogen,score,,,,76.16,,76.16,xhigh
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",Gemini 4 Hydrogen,cost_usd,,,,4.55,,,xhigh
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,Gemini 4 Carbon,score,,,75.77,,,75.77,high
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",Gemini 4 Carbon,cost_usd,,,8.25,,,,high
+coding & security,Vibe Code Bench v1.1.1,% · Vals AI OpenHands · v1.1.1 revised tests · Claude includes fallback answers,GPT-6.1 Sol,score,,,,,75.1,75.1,max
+coding & security,Vibe Code Bench v1.1.1,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,6.23,,max
 coding & security,SWE-Bench Pro,% resolved · each lab’s own run on its own agent harness,Opus 5.5,score,,,,,89.9,89.9,max
 coding & security,SWE-Bench Pro,% resolved · each lab’s own run on its own agent harness,Sonnet 5.5,score,,,,,81.3,81.3,max
+coding & security,"SWE-Bench Pro V2 (Full, Scale native)",% resolved · Scale V2 Full · 642 tasks / 11 repos · Codex for Astra; mini-swe-agent for Sol/Sonnet,GPT-6 Astra,score,,,96.9,,,96.9,high
+coding & security,"SWE-Bench Pro V2 (Full, Scale native)",% resolved · Scale V2 Full · 642 tasks / 11 repos · Codex for Astra; mini-swe-agent for Sol/Sonnet,GPT-6.1 Sol,score,,,,96.11,,96.11,xhigh
+coding & security,"SWE-Bench Pro V2 (Full, Scale native)",% resolved · Scale V2 Full · 642 tasks / 11 repos · Codex for Astra; mini-swe-agent for Sol/Sonnet,Sonnet 5.5,score,,,,95.79,,95.79,xhigh
+coding & security,"SWE-Bench Pro V2 (HARD, Scale native)",% resolved · Scale V2 HARD subset · Codex for Astra; mini-swe-agent for Sonnet · task count not stated,GPT-6 Astra,score,,,90.2,,,90.2,high
+coding & security,"SWE-Bench Pro V2 (HARD, Scale native)",% resolved · Scale V2 HARD subset · Codex for Astra; mini-swe-agent for Sonnet · task count not stated,Sonnet 5.5,score,,,,70.59,,70.59,xhigh
 coding & security,SWE Atlas v1.1,"% · Scale AI · codebase Q&A, test writing, refactoring · each maker's coding agent · GPT-6.2 costs are Scale's estimates",Fable 5.2,score,,,,,80.5,80.5,max
 coding & security,SWE Atlas v1.1,"US$ per task, log scale",Fable 5.2,cost_usd,,,,,,15.4,max
 coding & security,SWE Atlas v1.1,"% · Scale AI · codebase Q&A, test writing, refactoring · each maker's coding agent · GPT-6.2 costs are Scale's estimates",Opus 5.5,score,,,,,77.4,77.4,max
@@ -967,6 +1199,25 @@ science & engineering,BioMysteryBench v1,% computational biology task pass · Va
 science & engineering,BioMysteryBench v1,"US$ per test, log scale",Opus 5.5,cost_usd,,,,,2.95,,max
 science & engineering,BioMysteryBench v1,% computational biology task pass · Vals AI · Terminus 2 · Claude includes fallback answers,Sonnet 5.5,score,,,,,81.11,81.11,max
 science & engineering,BioMysteryBench v1,"US$ per test, log scale",Sonnet 5.5,cost_usd,,,,,2.95,,max
+science & engineering,Autoform-Hard v0.2,% Lean 4 formalization pass · Vals-hosted external runner,GPT-6.2 Astra,score,,,,,87.5,87.5,max
+science & engineering,Autoform-Hard v0.2,"US$ per test, log scale",GPT-6.2 Astra,cost_usd,,,,,15.2,,max
+science & engineering,Autoform-Hard v0.2,% Lean 4 formalization pass · Vals-hosted external runner,Fable 5.2,score,,,85.71,,,85.71,high
+science & engineering,Autoform-Hard v0.2,"US$ per test, log scale",Fable 5.2,cost_usd,,,23.2,,,,high
+science & engineering,Autoform-Hard v0.2,% Lean 4 formalization pass · Vals-hosted external runner,GPT-6.2 Sol,score,,,,,85.71,85.71,max
+science & engineering,Autoform-Hard v0.2,"US$ per test, log scale",GPT-6.2 Sol,cost_usd,,,,,8.09,,max
+science & engineering,Autoform-Hard v0.2,% Lean 4 formalization pass · Vals-hosted external runner,Gemini 4 Carbon,score,,,71.43,,,71.43,high
+science & engineering,Autoform-Hard v0.2,"US$ per test, log scale",Gemini 4 Carbon,cost_usd,,,12.4,,,,high
+science & engineering,Autoform-Hard v0.2,% Lean 4 formalization pass · Vals-hosted external runner,Gemini 4 Hydrogen,score,,,,64.29,,64.29,xhigh
+science & engineering,Autoform-Hard v0.2,"US$ per test, log scale",Gemini 4 Hydrogen,cost_usd,,,,23.3,,,xhigh
+science & engineering,DrugDiscoveryBench (provider agents),"% strict task pass · Scale · 82 tasks, 3 runs · Codex / Claude Code, 120-minute limit",GPT-6.2 Astra,score,,,,65.45,,65.45,xhigh
+science & engineering,DrugDiscoveryBench (provider agents),"% strict task pass · Scale · 82 tasks, 3 runs · Codex / Claude Code, 120-minute limit",GPT-6 Astra,score,,,,,65.4,65.4,max
+science & engineering,DrugDiscoveryBench (provider agents),"% strict task pass · Scale · 82 tasks, 3 runs · Codex / Claude Code, 120-minute limit",GPT-6.2 Sol,score,,,,62.2,,62.2,xhigh
+science & engineering,DrugDiscoveryBench (provider agents),"% strict task pass · Scale · 82 tasks, 3 runs · Codex / Claude Code, 120-minute limit",GPT-6.1 Sol,score,,,,61.79,,61.79,xhigh
+science & engineering,DrugDiscoveryBench (provider agents),"% strict task pass · Scale · 82 tasks, 3 runs · Codex / Claude Code, 120-minute limit",Sonnet 5.5,score,,,,60.98,,60.98,xhigh
+science & engineering,DrugDiscoveryBench (mini-SWE-agent),"% strict task pass · Scale · 82 tasks, 3 runs · mini-swe-agent, 120-minute limit",Gemini 4 Neon,score,,,,74.8,,74.8,xhigh
+science & engineering,DrugDiscoveryBench (mini-SWE-agent),"% strict task pass · Scale · 82 tasks, 3 runs · mini-swe-agent, 120-minute limit",Gemini 4 Carbon,score,,,71.5,,,71.5,high
+science & engineering,DrugDiscoveryBench (mini-SWE-agent),"% strict task pass · Scale · 82 tasks, 3 runs · mini-swe-agent, 120-minute limit",Gemini 4 Hydrogen,score,,,69.1,,,69.1,high
+science & engineering,DrugDiscoveryBench (mini-SWE-agent),"% strict task pass · Scale · 82 tasks, 3 runs · mini-swe-agent, 120-minute limit",GPT-6 Astra,score,,,,,68.7,68.7,max
 machine-learning research,Internal Research Debugging,"% mean rubric credit · OpenAI system card, effort not stated",GPT-6 Astra,score,,,,,,78.05,not stated
 machine-learning research,Internal Research Debugging,"% mean rubric credit · OpenAI system card, effort not stated",GPT-6.2 Astra,score,,,,,,81.85,not stated
 machine-learning research,Internal Research Debugging,"% mean rubric credit · OpenAI system card, effort not stated",GPT-6.2 Sol,score,,,,,,74.66,not stated
@@ -1025,6 +1276,11 @@ professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success ·
 professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,Sonnet 5.5,score,,,,,70.8,70.8,max
 professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,GPT-6.1 Sol,score,,,,,50.3,50.3,max
 professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,GPT-6 Astra,score,,,,,42.6,42.6,max
+professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,Gemini 4 Carbon,score,,,80.5,,,80.5,high
+professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,Gemini 4 Neon,score,,,77.4,,,77.4,high
+professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,Fable 5.2,score,,,,,68.2,68.2,max
+professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,GPT-6.2 Astra,score,,,,,43.6,43.6,max
+professional work,EnterpriseBench: CoreCraft Agents,% all-rubric task success · Surge · provider tools,GPT-6.2 Sol,score,,,,,36.4,36.4,max
 professional work,AutomationBench 1.0.6 (nonstandard efforts),% strict task pass · Zapier · exact effort labels; grouped under Not stated filter,GPT-6 Astra,score,,,,,,25.27,none
 professional work,AutomationBench 1.0.6 (nonstandard efforts),"US$ per task, log scale",GPT-6 Astra,cost_usd,,,,,,1.28,none
 professional work,AutomationBench 1.0.6 (nonstandard efforts),% strict task pass · Zapier · exact effort labels; grouped under Not stated filter,Sonnet 5.5,score,,,,,,18.57,between tools
@@ -1073,7 +1329,7 @@ professional work,Tax Agent Bench v1,% tax research accuracy · Vals AI · Claud
 professional work,Tax Agent Bench v1,"US$ per test, log scale",Gemini 4 Neon,cost_usd,,,,4.95,,,xhigh
 professional work,Tax Agent Bench v1,% tax research accuracy · Vals AI · Claude includes fallback answers,GPT-6 Astra,score,,,,,20.72,20.72,max
 professional work,Tax Agent Bench v1,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,5.8,,max
-professional work,Tax Agent Bench v1,% tax research accuracy · Vals AI · Claude includes fallback answers,GPT-6.2 Astra,score,,,,,21.84,21.84,max
+professional work,Tax Agent Bench v1,% tax research accuracy · Vals AI · Claude includes fallback answers,GPT-6.2 Astra,score,,,,,24.33,24.33,max
 professional work,Tax Agent Bench v1,"US$ per test, log scale",GPT-6.2 Astra,cost_usd,,,,,7.9,,max
 professional work,Tax Agent Bench v1,% tax research accuracy · Vals AI · Claude includes fallback answers,GPT-6.1 Sol,score,,,,,21.75,21.75,max
 professional work,Tax Agent Bench v1,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,1.32,,max
@@ -1149,6 +1405,46 @@ professional work,HANDBOOK.md v1.1 Agents,% task success · Surge v1.1 revised g
 professional work,HANDBOOK.md v1.1 Agents,% task success · Surge v1.1 revised grading · 65 tasks × 5 trials,GPT-6.2 Sol,score,,,,,34.5,34.5,max
 professional work,HANDBOOK.md v1.1 Agents,% task success · Surge v1.1 revised grading · 65 tasks × 5 trials,GPT-6 Astra,score,,,,,31.4,31.4,max
 professional work,HANDBOOK.md v1.1 Agents,% task success · Surge v1.1 revised grading · 65 tasks × 5 trials,GPT-6.1 Sol,score,,,,,28.6,28.6,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",Fable 5.2,score,,,,,16.4,16.4,max
+professional work,GDPx v1.0,"US$ per task attempt, log scale",Fable 5.2,cost_usd,,,,,88.2,,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",Opus 5.5,score,,,,,11.9,11.9,max
+professional work,GDPx v1.0,"US$ per task attempt, log scale",Opus 5.5,cost_usd,,,,,51.9,,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",GPT-6 Astra,score,,,,,9.6,9.6,max
+professional work,GDPx v1.0,"US$ per task attempt, log scale",GPT-6 Astra,cost_usd,,,,,54.5,,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",GPT-6.1 Sol,score,,,,,8.4,8.4,max
+professional work,GDPx v1.0,"US$ per task attempt, log scale",GPT-6.1 Sol,cost_usd,,,,,9.8,,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",Sonnet 5.5,score,,,,,8.2,8.2,max
+professional work,GDPx v1.0,"US$ per task attempt, log scale",Sonnet 5.5,cost_usd,,,,,45.3,,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",Gemini 4 Carbon,score,,,10.9,,,10.9,high
+professional work,GDPx v1.0,"US$ per task attempt, log scale",Gemini 4 Carbon,cost_usd,,,16.3,,,,high
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",GPT-6.2 Astra,score,,,,,19.3,19.3,max
+professional work,GDPx v1.0,"US$ per task attempt, log scale",GPT-6.2 Astra,cost_usd,,,,,46.8,,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",GPT-6.2 Sol,score,,,,,11.5,11.5,max
+professional work,GDPx v1.0,"US$ per task attempt, log scale",GPT-6.2 Sol,cost_usd,,,,,9.22,,max
+professional work,GDPx v1.0,"% · SemiAnalysis · 206 tasks, 11 equally weighted domains · provider agents · mean of 3 attempts",Gemini 4 Neon,score,,,,10.1,,10.1,xhigh
+professional work,GDPx v1.0,"US$ per task attempt, log scale",Gemini 4 Neon,cost_usd,,,,29.0,,,xhigh
+professional work,Financial Coaching Bench v1,% overall rubric score · simulated financial-health coaching · Vals-hosted external runner,Opus 5.5,score,,,,,76.16,76.16,max
+professional work,Financial Coaching Bench v1,"US$ per test, log scale",Opus 5.5,cost_usd,,,,,1.63,,max
+professional work,Financial Coaching Bench v1,% overall rubric score · simulated financial-health coaching · Vals-hosted external runner,Sonnet 5.5,score,,,,,74.94,74.94,max
+professional work,Financial Coaching Bench v1,"US$ per test, log scale",Sonnet 5.5,cost_usd,,,,,0.803,,max
+professional work,Financial Coaching Bench v1,% overall rubric score · simulated financial-health coaching · Vals-hosted external runner,GPT-6.1 Sol,score,,,,,68.55,68.55,max
+professional work,Financial Coaching Bench v1,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,0.295,,max
+professional work,Financial Coaching Bench v1,% overall rubric score · simulated financial-health coaching · Vals-hosted external runner,GPT-6 Astra,score,,,,,67.53,67.53,max
+professional work,Financial Coaching Bench v1,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,1.72,,max
+professional work,Immigration v1,% overall legal rubric score · US immigration law · Vals-hosted external runner,Fable 5.2,score,,,73.98,,,73.98,high
+professional work,Immigration v1,"US$ per test, log scale",Fable 5.2,cost_usd,,,0.639,,,,high
+professional work,Immigration v1,% overall legal rubric score · US immigration law · Vals-hosted external runner,Opus 5.5,score,,,,,72.14,72.14,max
+professional work,Immigration v1,"US$ per test, log scale",Opus 5.5,cost_usd,,,,,2.16,,max
+professional work,Immigration v1,% overall legal rubric score · US immigration law · Vals-hosted external runner,Sonnet 5.5,score,,,,,68.96,68.96,max
+professional work,Immigration v1,"US$ per test, log scale",Sonnet 5.5,cost_usd,,,,,1.16,,max
+professional work,Immigration v1,% overall legal rubric score · US immigration law · Vals-hosted external runner,GPT-6.1 Sol,score,,,,,67.81,67.81,max
+professional work,Immigration v1,"US$ per test, log scale",GPT-6.1 Sol,cost_usd,,,,,0.232,,max
+professional work,Immigration v1,% overall legal rubric score · US immigration law · Vals-hosted external runner,GPT-6 Astra,score,,,,,67.69,67.69,max
+professional work,Immigration v1,"US$ per test, log scale",GPT-6 Astra,cost_usd,,,,,1.37,,max
+professional work,Remote Labor Index (Scale),% automation rate · Scale · human-expert judged deliverable quality · effort and harness not stated,Fable 5.2,score,,,,,,41.25,not stated
+professional work,Remote Labor Index (Scale),% automation rate · Scale · human-expert judged deliverable quality · effort and harness not stated,Opus 5.5,score,,,,,,21.25,not stated
+professional work,Remote Labor Index (Scale),% automation rate · Scale · human-expert judged deliverable quality · effort and harness not stated,GPT-6 Astra,score,,,,,,20.83,not stated
+professional work,Remote Labor Index (Scale),% automation rate · Scale · human-expert judged deliverable quality · effort and harness not stated,Gemini 4 Carbon,score,,,,,,20,not stated
 health,HealthBench Professional (OpenAI),"length-adjusted score · OpenAI system card, effort not stated",GPT-6 Astra,score,,,,,,64.7,not stated
 health,HealthBench Professional (OpenAI),"length-adjusted score · OpenAI system card, effort not stated",GPT-6.2 Astra,score,,,,,,66.3,not stated
 health,HealthBench Professional (OpenAI),"length-adjusted score · OpenAI system card, effort not stated",GPT-6.1 Sol,score,,,,,,64.2,not stated
@@ -1167,12 +1463,14 @@ health,DAYJOB: Healthcare,"% task pass, 100% rubric threshold · Surge · 50 tas
 health,DAYJOB: Healthcare,"% task pass, 100% rubric threshold · Surge · 50 tasks × 5 trials",GPT-6.1 Sol,score,,,,,25.2,25.2,max
 health,DAYJOB: Healthcare,"% task pass, 100% rubric threshold · Surge · 50 tasks × 5 trials",Gemini 4 Hydrogen,score,,,,24.0,,24.0,xhigh
 health,DAYJOB: Healthcare,"% task pass, 100% rubric threshold · Surge · 50 tasks × 5 trials",GPT-6.2 Sol,score,,,,,17.2,17.2,max
-multimodal tasks,VIALS-AA,% correct in all three runs · scientific images · Artificial Analysis,GPT-6 Astra,score,,,,,62.7,62.7,max
-multimodal tasks,VIALS-AA,% correct in all three runs · scientific images · Artificial Analysis,GPT-6.1 Sol,score,,,,,59.0,59.0,max
-multimodal tasks,VIALS-AA,% correct in all three runs · scientific images · Artificial Analysis,Fable 5.2,score,,,,,67.1,67.1,max
-multimodal tasks,VIALS-AA,% correct in all three runs · scientific images · Artificial Analysis,Opus 5.5,score,,,,,61.5,61.5,max
-multimodal tasks,VIALS-AA,% correct in all three runs · scientific images · Artificial Analysis,Sonnet 5.5,score,,,,,59.6,59.6,max
-multimodal tasks,VIALS-AA,% correct in all three runs · scientific images · Artificial Analysis,Gemini 4 Carbon,score,,,64.0,,,64.0,high
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,GPT-6 Astra,score,,,,,62.7,62.7,max
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,GPT-6.1 Sol,score,,,,,59.0,59.0,max
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,Fable 5.2,score,,,,,67.1,67.1,max
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,Opus 5.5,score,,,,,61.5,61.5,max
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,Sonnet 5.5,score,,,,,59.6,59.6,max
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,Gemini 4 Carbon,score,,,64.0,,,64.0,high
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,GPT-6.2 Astra,score,,,,,65.8,65.8,max
+multimodal tasks,VIALS-AA,% correct in all three runs · 161 tasks / 174 scientific images · Artificial Analysis,GPT-6.2 Sol,score,,,,,62.7,62.7,max
 multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,GPT-6 Astra,score,,,,,,1168.398,not stated
 multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,GPT-6.2 Astra,score,,,,,,1317.6168,not stated
 multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,GPT-6.1 Sol,score,,,,,,1121.0821,not stated
@@ -1180,6 +1478,9 @@ multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · A
 multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,Fable 5.2,score,,,,,,1271.4151,not stated
 multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,Opus 5.5,score,,,,,,1202.4312,not stated
 multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,Sonnet 5.5,score,,,,,,1203.6913,not stated
+multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,Gemini 4 Neon,score,,,,,,1246.4944,not stated
+multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,Gemini 4 Carbon,score,,,,,,1200.2982,not stated
+multimodal tasks,AA-3D,Elo · human preference for generated 3D experiences · Artificial Analysis,Gemini 4 Hydrogen,score,,,,,,1196.0114,not stated
 multimodal tasks,Chartography v1.1 (agentic),% correct · Surge v1.1 agentic harness; not Google’s no-tools run,GPT-6.2 Astra,score,,,,,90.7,90.7,max
 multimodal tasks,Chartography v1.1 (agentic),% correct · Surge v1.1 agentic harness; not Google’s no-tools run,Opus 5.5,score,,,,,89.6,89.6,max
 multimodal tasks,Chartography v1.1 (agentic),% correct · Surge v1.1 agentic harness; not Google’s no-tools run,GPT-6 Astra,score,,,,,88.6,88.6,max
@@ -1194,3 +1495,11 @@ multimodal tasks,"Chartography (no tools, Google)",% · no tools · Google Neon/
 multimodal tasks,LVBench (Google),% · vision-only · Google runs · unequal frame budgets,Gemini 4 Neon,score,,,,89,,89,xhigh
 multimodal tasks,LVBench (Google),% · vision-only · Google runs · unequal frame budgets,Opus 5.5,score,,,,,,83.7,not stated
 multimodal tasks,LVBench (Google),% · vision-only · Google runs · unequal frame budgets,GPT-6.2 Sol,score,,,,,,87.6,not stated
+multimodal tasks,Code2Video-AA,"Elo · AA · 114 video briefs, one call, no tools · Argon judge · Claude default fallback",GPT-6.1 Sol,score,,,,,1369.3,1369.3,max
+multimodal tasks,Code2Video-AA,"US$ per brief, log scale",GPT-6.1 Sol,cost_usd,,,,,0.315,,max
+multimodal tasks,Code2Video-AA,"Elo · AA · 114 video briefs, one call, no tools · Argon judge · Claude default fallback",Opus 5.5,score,,,,,1535.6,1535.6,max
+multimodal tasks,Code2Video-AA,"US$ per brief, log scale",Opus 5.5,cost_usd,,,,,3.08,,max
+multimodal tasks,Code2Video-AA,"Elo · AA · 114 video briefs, one call, no tools · Argon judge · Claude default fallback",Sonnet 5.5,score,,,,,1443.3,1443.3,max
+multimodal tasks,Code2Video-AA,"US$ per brief, log scale",Sonnet 5.5,cost_usd,,,,,1.78,,max
+multimodal tasks,Code2Video-AA,"Elo · AA · 114 video briefs, one call, no tools · Argon judge · Claude default fallback",GPT-6 Astra,score,,,,,1426.8,1426.8,max
+multimodal tasks,Code2Video-AA,"US$ per brief, log scale",GPT-6 Astra,cost_usd,,,,,1.62,,max

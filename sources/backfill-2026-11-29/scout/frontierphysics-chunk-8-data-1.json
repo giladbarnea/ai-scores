@@ -1,0 +1,3061 @@
+{
+  "asOf": "2026-11-23",
+  "generatedAt": "2026-11-23T00:00:00+00:00",
+  "audit": "benchflow-ai/lab fp/audits/leaderboard-1118 (EN-791)",
+  "paperCommit": "f1bb465f5654fc090ad85d5325ebbe5e30d3bcbf",
+  "registry": "0570a4dd0838c8b51688b9317e2ef44c5a059dc5",
+  "tasks": 56,
+  "trialsPerTask": 3,
+  "configurationCount": 33,
+  "modelCount": 29,
+  "observedRuns": 5540,
+  "scoredRuns": 5540,
+  "unsolvedTasks": 16,
+  "usedPassesDiscounted": 0,
+  "agents": [
+    {
+      "rank": 1,
+      "id": "claude-fable-5.2-max-claude-code",
+      "model": "Claude Fable 5.2",
+      "baseModel": "Claude Fable 5.2",
+      "featured": true,
+      "provider": "anthropic",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 33.3,
+        "ci": 7.1,
+        "pass3": 51.8
+      },
+      "verifier": {
+        "avg3": 52.4,
+        "ci": 7.6,
+        "pass3": 69.6
+      },
+      "score": {
+        "mean": 31.9,
+        "ci": 6.8
+      },
+      "passes": 56,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 29,
+      "cost": {
+        "perRollout": 95.42,
+        "rollouts": 163,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 295.1,
+        "rollouts": 164,
+        "tasks": 55
+      },
+      "steps": {
+        "perRollout": 418.7,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 644956.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 33.3,
+        "ci": 7.1,
+        "pass3": 51.8,
+        "passes": 56
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 4,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          23.8,
+          43.5
+        ],
+        "inPaper": false,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 2,
+      "id": "opus-5.5-max-claude-code-benchflow-0.7.8",
+      "model": "Claude Opus 5.5",
+      "baseModel": "Claude Opus 5.5",
+      "featured": true,
+      "provider": "anthropic",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 27.4,
+        "ci": 6.7,
+        "pass3": 44.6
+      },
+      "verifier": {
+        "avg3": 45.8,
+        "ci": 7.5,
+        "pass3": 62.5
+      },
+      "score": {
+        "mean": 26,
+        "ci": 6.4
+      },
+      "passes": 46,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 25,
+      "cost": {
+        "perRollout": 26.95,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 146.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 219.3,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 381550.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 27.4,
+        "ci": 6.7,
+        "pass3": 44.6,
+        "passes": 46
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          18.5,
+          36.9
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 3,
+      "id": "claude-sonnet-5.5-max-claude-code",
+      "model": "Claude Sonnet 5.5",
+      "baseModel": "Claude Sonnet 5.5",
+      "featured": true,
+      "provider": "anthropic",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 27.4,
+        "ci": 6.7,
+        "pass3": 42.9
+      },
+      "verifier": {
+        "avg3": 41.1,
+        "ci": 7.4,
+        "pass3": 55.4
+      },
+      "score": {
+        "mean": 26.3,
+        "ci": 6.5
+      },
+      "passes": 46,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 24,
+      "cost": {
+        "perRollout": 65.08,
+        "rollouts": 152,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 304.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 631.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 787822,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 27.4,
+        "ci": 6.7,
+        "pass3": 42.9,
+        "passes": 46
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          18.5,
+          36.9
+        ],
+        "inPaper": false,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 4,
+      "id": "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt",
+      "model": "GPT-6.2 Astra",
+      "baseModel": "GPT-6.2 Astra",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 26.8,
+        "ci": 6.7,
+        "pass3": 39.3
+      },
+      "verifier": {
+        "avg3": 42.9,
+        "ci": 7.5,
+        "pass3": 60.7
+      },
+      "score": {
+        "mean": 24.5,
+        "ci": 6.2
+      },
+      "passes": 45,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 22,
+      "cost": {
+        "perRollout": 11.84,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": true
+      },
+      "minutes": {
+        "perRollout": 81.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 144.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 91337.5,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 26.8,
+        "ci": 6.7,
+        "pass3": 39.3,
+        "passes": 45
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 8,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          17.3,
+          36.9
+        ],
+        "inPaper": false,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 5,
+      "id": "gemini-4-neon-high-antigravity",
+      "model": "Gemini 4 Neon",
+      "baseModel": "Gemini 4 Neon",
+      "featured": true,
+      "provider": "google",
+      "harness": "Antigravity",
+      "effort": "high",
+      "overall": {
+        "avg3": 23.2,
+        "ci": 6.4,
+        "pass3": 39.3
+      },
+      "verifier": {
+        "avg3": 45.8,
+        "ci": 7.5,
+        "pass3": 66.1
+      },
+      "score": {
+        "mean": 20,
+        "ci": 5.5
+      },
+      "passes": 39,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 22,
+      "cost": {
+        "perRollout": 9.95,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": true
+      },
+      "minutes": {
+        "perRollout": 119.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 99.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 251439.3,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 23.2,
+        "ci": 6.4,
+        "pass3": 39.3,
+        "passes": 39
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 8,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          14.9,
+          32.1
+        ],
+        "inPaper": false,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 6,
+      "id": "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt",
+      "model": "GPT-6 Astra (max)",
+      "baseModel": "GPT-6 Astra",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 23.2,
+        "ci": 6.4,
+        "pass3": 30.4
+      },
+      "verifier": {
+        "avg3": 39.3,
+        "ci": 7.4,
+        "pass3": 51.8
+      },
+      "score": {
+        "mean": 21.8,
+        "ci": 6
+      },
+      "passes": 39,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 17,
+      "cost": {
+        "perRollout": 26.91,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 103.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 193.7,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 180063.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 23.2,
+        "ci": 6.4,
+        "pass3": 30.4,
+        "passes": 39
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          13.7,
+          33.3
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 7,
+      "id": "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt",
+      "model": "GPT-6.2 Sol",
+      "baseModel": "GPT-6.2 Sol",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 21.4,
+        "ci": 6.2,
+        "pass3": 32.1
+      },
+      "verifier": {
+        "avg3": 32.1,
+        "ci": 7.1,
+        "pass3": 46.4
+      },
+      "score": {
+        "mean": 19.9,
+        "ci": 5.8
+      },
+      "passes": 36,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 18,
+      "cost": {
+        "perRollout": 2.89,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": true
+      },
+      "minutes": {
+        "perRollout": 65,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 117.1,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 102354,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 21.4,
+        "ci": 6.2,
+        "pass3": 32.1,
+        "passes": 36
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 5,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          12.5,
+          31
+        ],
+        "inPaper": false,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 8,
+      "id": "gpt-6-astra-xhigh-codex-benchflow-0.7.8",
+      "model": "GPT-6 Astra (xhigh)",
+      "baseModel": "GPT-6 Astra",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "xhigh",
+      "overall": {
+        "avg3": 19.6,
+        "ci": 6,
+        "pass3": 30.4
+      },
+      "verifier": {
+        "avg3": 38.7,
+        "ci": 7.4,
+        "pass3": 51.8
+      },
+      "score": {
+        "mean": 18,
+        "ci": 5.5
+      },
+      "passes": 33,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 17,
+      "cost": {
+        "perRollout": 19.21,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 74.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 77.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 110731.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 19.6,
+        "ci": 6,
+        "pass3": 30.4,
+        "passes": 33
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          11.3,
+          28
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 9,
+      "id": "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt",
+      "model": "GPT-6.1 Sol",
+      "baseModel": "GPT-6.1 Sol",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 19.6,
+        "ci": 6,
+        "pass3": 30.4
+      },
+      "verifier": {
+        "avg3": 33.3,
+        "ci": 7.1,
+        "pass3": 50
+      },
+      "score": {
+        "mean": 18.4,
+        "ci": 5.7
+      },
+      "passes": 33,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 17,
+      "cost": {
+        "perRollout": 5.33,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 107.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 281.3,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 206427,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 19.6,
+        "ci": 6,
+        "pass3": 30.4,
+        "passes": 33
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 1,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          11.3,
+          28.6
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 10,
+      "id": "gemini-4-carbon-high-antigravity",
+      "model": "Gemini 4 Carbon",
+      "baseModel": "Gemini 4 Carbon",
+      "featured": true,
+      "provider": "google",
+      "harness": "Antigravity",
+      "effort": "high",
+      "overall": {
+        "avg3": 19,
+        "ci": 5.9,
+        "pass3": 33.9
+      },
+      "verifier": {
+        "avg3": 39.3,
+        "ci": 7.4,
+        "pass3": 57.1
+      },
+      "score": {
+        "mean": 16.7,
+        "ci": 5.2
+      },
+      "passes": 32,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 19,
+      "cost": {
+        "perRollout": 9.88,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": true
+      },
+      "minutes": {
+        "perRollout": 135,
+        "rollouts": 167,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 131.1,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 281970.7,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 19,
+        "ci": 5.9,
+        "pass3": 33.9,
+        "passes": 32
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 11,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          11.3,
+          27.4
+        ],
+        "inPaper": false,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 11,
+      "id": "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt",
+      "model": "GPT-6.1 Terra",
+      "baseModel": "GPT-6.1 Terra",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 14.3,
+        "ci": 5.3,
+        "pass3": 21.4
+      },
+      "verifier": {
+        "avg3": 28.6,
+        "ci": 6.8,
+        "pass3": 39.3
+      },
+      "score": {
+        "mean": 12.6,
+        "ci": 4.7
+      },
+      "passes": 24,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 12,
+      "cost": {
+        "perRollout": 3.46,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 68.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 202.5,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 123213.4,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 14.3,
+        "ci": 5.3,
+        "pass3": 21.4,
+        "passes": 24
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 1,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          7.1,
+          22.6
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 12,
+      "id": "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt",
+      "model": "GPT-6 Sol",
+      "baseModel": "GPT-6 Sol",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 14.3,
+        "ci": 5.3,
+        "pass3": 28.6
+      },
+      "verifier": {
+        "avg3": 27.4,
+        "ci": 6.7,
+        "pass3": 44.6
+      },
+      "score": {
+        "mean": 12.5,
+        "ci": 4.7
+      },
+      "passes": 24,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 16,
+      "cost": {
+        "perRollout": 6.38,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 64.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 179.4,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 111605.1,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 14.3,
+        "ci": 5.3,
+        "pass3": 28.6,
+        "passes": 24
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          7.7,
+          21.4
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 13,
+      "id": "fable-5.1-max-claude-code-benchflow-0.7.8",
+      "model": "Claude Fable 5.1",
+      "baseModel": "Claude Fable 5.1",
+      "featured": true,
+      "provider": "anthropic",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 11.3,
+        "ci": 4.8,
+        "pass3": 21.4
+      },
+      "verifier": {
+        "avg3": 31,
+        "ci": 7,
+        "pass3": 44.6
+      },
+      "score": {
+        "mean": 10.2,
+        "ci": 4.3
+      },
+      "passes": 19,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 12,
+      "cost": {
+        "perRollout": 32.63,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 111.5,
+        "rollouts": 166,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 132.2,
+        "rollouts": 166,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 266418,
+        "rollouts": 166,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 11.3,
+        "ci": 4.8,
+        "pass3": 21.4,
+        "passes": 19
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 3,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          5.4,
+          18.5
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 14,
+      "id": "opus-5-max-claude-code-benchflow-0.7.7",
+      "model": "Claude Opus 5",
+      "baseModel": "Claude Opus 5",
+      "featured": true,
+      "provider": "anthropic",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 9.5,
+        "ci": 4.4,
+        "pass3": 17.9
+      },
+      "verifier": {
+        "avg3": 20.2,
+        "ci": 6.1,
+        "pass3": 30.4
+      },
+      "score": {
+        "mean": 8.6,
+        "ci": 4
+      },
+      "passes": 16,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 10,
+      "cost": {
+        "perRollout": 56.77,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 144.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 162.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 304798.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 9.5,
+        "ci": 4.4,
+        "pass3": 17.9,
+        "passes": 16
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          4.2,
+          15.5
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 15,
+      "id": "gemini-4-argon-high-antigravity",
+      "model": "Gemini 4 Argon",
+      "baseModel": "Gemini 4 Argon",
+      "featured": true,
+      "provider": "google",
+      "harness": "Antigravity",
+      "effort": "high",
+      "overall": {
+        "avg3": 8.3,
+        "ci": 4.2,
+        "pass3": 17.9
+      },
+      "verifier": {
+        "avg3": 31.5,
+        "ci": 7,
+        "pass3": 46.4
+      },
+      "score": {
+        "mean": 6.5,
+        "ci": 3.3
+      },
+      "passes": 14,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 10,
+      "cost": {
+        "perRollout": 8.87,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": true
+      },
+      "minutes": {
+        "perRollout": 96.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 132.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 311442.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 8.3,
+        "ci": 4.2,
+        "pass3": 17.9,
+        "passes": 14
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          3.6,
+          13.7
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 16,
+      "id": "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt",
+      "model": "GPT-5.6 Sol (max)",
+      "baseModel": "GPT-5.6 Sol",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 7.1,
+        "ci": 3.9,
+        "pass3": 12.5
+      },
+      "verifier": {
+        "avg3": 19.6,
+        "ci": 6,
+        "pass3": 28.6
+      },
+      "score": {
+        "mean": 6.2,
+        "ci": 3.4
+      },
+      "passes": 12,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 7,
+      "cost": {
+        "perRollout": 10.35,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 58.3,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 117.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 94758.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 7.1,
+        "ci": 3.9,
+        "pass3": 12.5,
+        "passes": 12
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          2.4,
+          13.1
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 17,
+      "id": "kimi-k3.1-pro-highspeed-max-claude-code",
+      "model": "Kimi K3.1 Pro",
+      "baseModel": "Kimi K3.1 Pro",
+      "featured": true,
+      "provider": "moonshot",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 6.5,
+        "ci": 3.7,
+        "pass3": 12.5
+      },
+      "verifier": {
+        "avg3": 15.5,
+        "ci": 5.5,
+        "pass3": 30.4
+      },
+      "score": {
+        "mean": 6.1,
+        "ci": 3.5
+      },
+      "passes": 11,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 7,
+      "cost": {
+        "perRollout": 9.6,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 90.4,
+        "rollouts": 165,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 236.6,
+        "rollouts": 165,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 165685.4,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 6.5,
+        "ci": 3.7,
+        "pass3": 12.5,
+        "passes": 11
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 9,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          1.8,
+          11.9
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 18,
+      "id": "grok-4.7-xhigh-grok-build-benchflow-0.7.8",
+      "model": "Grok 4.7",
+      "baseModel": "Grok 4.7",
+      "featured": true,
+      "provider": "xai",
+      "harness": "Grok Build",
+      "effort": "xhigh",
+      "overall": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 10.7
+      },
+      "verifier": {
+        "avg3": 16.7,
+        "ci": 5.6,
+        "pass3": 35.7
+      },
+      "score": {
+        "mean": 3.8,
+        "ci": 2.8
+      },
+      "passes": 7,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 6,
+      "cost": {
+        "perRollout": 12.19,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 164.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 238.7,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 171761.3,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 10.7,
+        "passes": 7
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          1.2,
+          7.7
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 19,
+      "id": "haiku-5.5-max-claude-code-benchflow-0.7.8",
+      "model": "Claude Haiku 5.5",
+      "baseModel": "Claude Haiku 5.5",
+      "featured": true,
+      "provider": "anthropic",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 10.7
+      },
+      "verifier": {
+        "avg3": 15.5,
+        "ci": 5.5,
+        "pass3": 30.4
+      },
+      "score": {
+        "mean": 3.6,
+        "ci": 2.6
+      },
+      "passes": 7,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 6,
+      "cost": {
+        "perRollout": 6.66,
+        "rollouts": 167,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 149.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 224,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 561768.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 10.7,
+        "passes": 7
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          1.2,
+          7.7
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 20,
+      "id": "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8",
+      "model": "GPT-5.6 Sol (xhigh)",
+      "baseModel": "GPT-5.6 Sol",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "xhigh",
+      "overall": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 8.9
+      },
+      "verifier": {
+        "avg3": 15.5,
+        "ci": 5.5,
+        "pass3": 26.8
+      },
+      "score": {
+        "mean": 3.5,
+        "ci": 2.6
+      },
+      "passes": 7,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 5,
+      "cost": {
+        "perRollout": 2.79,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 25,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 44.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 37448.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 8.9,
+        "passes": 7
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 1,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          1.2,
+          8.3
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 21,
+      "id": "GLM-5.3-max-claude-code-benchflow-0.7.8",
+      "model": "GLM-5.3",
+      "baseModel": "GLM-5.3",
+      "featured": true,
+      "provider": "zai",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 8.9
+      },
+      "verifier": {
+        "avg3": 7.1,
+        "ci": 3.9,
+        "pass3": 14.3
+      },
+      "score": {
+        "mean": 3.6,
+        "ci": 2.6
+      },
+      "passes": 7,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 5,
+      "cost": {
+        "perRollout": 12.81,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": true
+      },
+      "minutes": {
+        "perRollout": 194.3,
+        "rollouts": 160,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 348.7,
+        "rollouts": 160,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 578378.9,
+        "rollouts": 159,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 4.2,
+        "ci": 3,
+        "pass3": 8.9,
+        "passes": 7
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 50,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          1.2,
+          8.3
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 22,
+      "id": "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt",
+      "model": "GPT-5.6 Terra (max)",
+      "baseModel": "GPT-5.6 Terra",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 3.6,
+        "ci": 2.8,
+        "pass3": 7.1
+      },
+      "verifier": {
+        "avg3": 16.1,
+        "ci": 5.6,
+        "pass3": 25
+      },
+      "score": {
+        "mean": 2.9,
+        "ci": 2.3
+      },
+      "passes": 6,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 4,
+      "cost": {
+        "perRollout": 5.8,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 69,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 139,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 100090.4,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 3.6,
+        "ci": 2.8,
+        "pass3": 7.1,
+        "passes": 6
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0.6,
+          7.7
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 23,
+      "id": "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt",
+      "model": "GPT-5.6 Luna (max)",
+      "baseModel": "GPT-5.6 Luna",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "max",
+      "overall": {
+        "avg3": 3.6,
+        "ci": 2.8,
+        "pass3": 3.6
+      },
+      "verifier": {
+        "avg3": 12.5,
+        "ci": 5,
+        "pass3": 21.4
+      },
+      "score": {
+        "mean": 2.9,
+        "ci": 2.3
+      },
+      "passes": 6,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 2,
+      "cost": {
+        "perRollout": 0.68,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 62.5,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 149.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 107830.6,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 3.6,
+        "ci": 2.8,
+        "pass3": 3.6,
+        "passes": 6
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 2,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          8.9
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 24,
+      "id": "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11",
+      "model": "DeepSeek V4.1 Flash",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "featured": true,
+      "provider": "deepseek",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 3.6,
+        "ci": 2.8,
+        "pass3": 5.4
+      },
+      "verifier": {
+        "avg3": 10.7,
+        "ci": 4.7,
+        "pass3": 14.3
+      },
+      "score": {
+        "mean": 3.3,
+        "ci": 2.6
+      },
+      "passes": 6,
+      "rollouts": 168,
+      "evaluatedRollouts": 164,
+      "scoredRollouts": 164,
+      "tasksSolved": 3,
+      "cost": {
+        "perRollout": 0.67,
+        "rollouts": 164,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 73,
+        "rollouts": 162,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 197.4,
+        "rollouts": 162,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 268849.5,
+        "rollouts": 162,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 3.6,
+        "ci": 2.8,
+        "pass3": 5.4,
+        "passes": 6
+      },
+      "audit": {
+        "scored": 164,
+        "slots": 168,
+        "complete": false,
+        "usedPasses": 0,
+        "modelOwnZeros": 4,
+        "infraExcluded": 4,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          8.3
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 25,
+      "id": "inkling-2-small-max-claude-code",
+      "model": "Inkling 2 Small",
+      "baseModel": "Inkling 2 Small",
+      "featured": true,
+      "provider": "thinkingmachines",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 3,
+        "ci": 2.6,
+        "pass3": 7.1
+      },
+      "verifier": {
+        "avg3": 7.7,
+        "ci": 4,
+        "pass3": 17.9
+      },
+      "score": {
+        "mean": 2.5,
+        "ci": 2.1
+      },
+      "passes": 5,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 4,
+      "cost": {
+        "perRollout": 1.71,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 154.8,
+        "rollouts": 165,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 317.7,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 436672.7,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 3,
+        "ci": 2.6,
+        "pass3": 7.1,
+        "passes": 5
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 6,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0.6,
+          6
+        ],
+        "inPaper": false,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 26,
+      "id": "kimi-k3-max-claude-code-benchflow-0.7.8",
+      "model": "Kimi K3",
+      "baseModel": "Kimi K3",
+      "featured": true,
+      "provider": "moonshot",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 2.4,
+        "ci": 2.3,
+        "pass3": 5.4
+      },
+      "verifier": {
+        "avg3": 11.3,
+        "ci": 4.8,
+        "pass3": 21.4
+      },
+      "score": {
+        "mean": 1.8,
+        "ci": 1.7
+      },
+      "passes": 4,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 3,
+      "cost": {
+        "perRollout": 9.33,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 117.1,
+        "rollouts": 165,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 160.1,
+        "rollouts": 165,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 209061.5,
+        "rollouts": 165,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 2.4,
+        "ci": 2.3,
+        "pass3": 5.4,
+        "passes": 4
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 9,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          5.4
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 27,
+      "id": "grok-4.6-grok-build-benchflow-0.7.8",
+      "model": "Grok 4.6",
+      "baseModel": "Grok 4.6",
+      "featured": true,
+      "provider": "xai",
+      "harness": "Grok Build",
+      "effort": null,
+      "overall": {
+        "avg3": 2.4,
+        "ci": 2.3,
+        "pass3": 3.6
+      },
+      "verifier": {
+        "avg3": 10.7,
+        "ci": 4.7,
+        "pass3": 21.4
+      },
+      "score": {
+        "mean": 2.2,
+        "ci": 2.1
+      },
+      "passes": 4,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 2,
+      "cost": {
+        "perRollout": 9.36,
+        "rollouts": 144,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 97.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 140.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 78678.7,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 2.4,
+        "ci": 2.3,
+        "pass3": 3.6,
+        "passes": 4
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 5,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          6.5
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 28,
+      "id": "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8",
+      "model": "GPT-5.6 Luna (xhigh)",
+      "baseModel": "GPT-5.6 Luna",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "xhigh",
+      "overall": {
+        "avg3": 1.8,
+        "ci": 2,
+        "pass3": 3.6
+      },
+      "verifier": {
+        "avg3": 8.9,
+        "ci": 4.3,
+        "pass3": 16.1
+      },
+      "score": {
+        "mean": 1.4,
+        "ci": 1.5
+      },
+      "passes": 3,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 2,
+      "cost": {
+        "perRollout": 0.41,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 45.1,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 97.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 74489.2,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": true,
+      "raw": {
+        "avg3": 1.8,
+        "ci": 2,
+        "pass3": 3.6,
+        "passes": 3
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 1,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          4.8
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 29,
+      "id": "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8",
+      "model": "MiMo V2.6 Pro",
+      "baseModel": "MiMo V2.6 Pro",
+      "featured": true,
+      "provider": "xiaomi",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 1.2,
+        "ci": 1.6,
+        "pass3": 3.6
+      },
+      "verifier": {
+        "avg3": 10.1,
+        "ci": 4.6,
+        "pass3": 19.6
+      },
+      "score": {
+        "mean": 1,
+        "ci": 1.4
+      },
+      "passes": 2,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 2,
+      "cost": {
+        "perRollout": 0.66,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 180.4,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 202.1,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 283495.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 1.2,
+        "ci": 1.6,
+        "pass3": 3.6,
+        "passes": 2
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          3
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 30,
+      "id": "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8",
+      "model": "GPT-5.6 Terra (xhigh)",
+      "baseModel": "GPT-5.6 Terra",
+      "featured": true,
+      "provider": "openai",
+      "harness": "Codex",
+      "effort": "xhigh",
+      "overall": {
+        "avg3": 1.2,
+        "ci": 1.6,
+        "pass3": 1.8
+      },
+      "verifier": {
+        "avg3": 9.5,
+        "ci": 4.4,
+        "pass3": 16.1
+      },
+      "score": {
+        "mean": 0.9,
+        "ci": 1.3
+      },
+      "passes": 2,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 1,
+      "cost": {
+        "perRollout": 2.22,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 34.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 48.3,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 60024.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 1.2,
+        "ci": 1.6,
+        "pass3": 1.8,
+        "passes": 2
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          3.6
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 31,
+      "id": "deepseek-v4-pro-max-claude-code-benchflow-0.7.8",
+      "model": "DeepSeek V4 Pro",
+      "baseModel": "DeepSeek V4 Pro",
+      "featured": true,
+      "provider": "deepseek",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 0.6,
+        "ci": 1.2,
+        "pass3": 1.8
+      },
+      "verifier": {
+        "avg3": 3,
+        "ci": 2.6,
+        "pass3": 5.4
+      },
+      "score": {
+        "mean": 0.3,
+        "ci": 0.6
+      },
+      "passes": 1,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 1,
+      "cost": {
+        "perRollout": 7.82,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 125.8,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 96.9,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 234162,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 0.6,
+        "ci": 1.2,
+        "pass3": 1.8,
+        "passes": 1
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 3,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          1.8
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 32,
+      "id": "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0",
+      "model": "Gemini 3.8 Flash",
+      "baseModel": "Gemini 3.8 Flash",
+      "featured": true,
+      "provider": "google",
+      "harness": "Antigravity",
+      "effort": "high",
+      "overall": {
+        "avg3": 0,
+        "ci": 0,
+        "pass3": 0
+      },
+      "verifier": {
+        "avg3": 7.7,
+        "ci": 4,
+        "pass3": 14.3
+      },
+      "score": {
+        "mean": 0,
+        "ci": 0
+      },
+      "passes": 0,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 0,
+      "cost": {
+        "perRollout": 3.69,
+        "rollouts": 135,
+        "tasks": 45,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 27,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 197.1,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 197339.3,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 0,
+        "ci": 0,
+        "pass3": 0,
+        "passes": 0
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 0,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          0
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    },
+    {
+      "rank": 33,
+      "id": "mistral-large-4-max-claude-code",
+      "model": "Mistral Large 4",
+      "baseModel": "Mistral Large 4",
+      "featured": true,
+      "provider": "mistral",
+      "harness": "Claude Code",
+      "effort": "max",
+      "overall": {
+        "avg3": 0,
+        "ci": 0,
+        "pass3": 0
+      },
+      "verifier": {
+        "avg3": 5.4,
+        "ci": 3.4,
+        "pass3": 12.5
+      },
+      "score": {
+        "mean": 0,
+        "ci": 0
+      },
+      "passes": 0,
+      "rollouts": 168,
+      "evaluatedRollouts": 168,
+      "scoredRollouts": 168,
+      "tasksSolved": 0,
+      "cost": {
+        "perRollout": 10.67,
+        "rollouts": 168,
+        "tasks": 56,
+        "estimated": false
+      },
+      "minutes": {
+        "perRollout": 288.2,
+        "rollouts": 164,
+        "tasks": 56
+      },
+      "steps": {
+        "perRollout": 242.1,
+        "rollouts": 164,
+        "tasks": 56
+      },
+      "outputTokens": {
+        "perRollout": 880353.4,
+        "rollouts": 168,
+        "tasks": 56
+      },
+      "paretoOptimal": false,
+      "raw": {
+        "avg3": 0,
+        "ci": 0,
+        "pass3": 0,
+        "passes": 0
+      },
+      "audit": {
+        "scored": 168,
+        "slots": 168,
+        "complete": true,
+        "usedPasses": 0,
+        "modelOwnZeros": 7,
+        "infraExcluded": 0,
+        "pending": 0,
+        "bootstrap95": [
+          0,
+          0
+        ],
+        "inPaper": true,
+        "contaminationScanned": true
+      }
+    }
+  ],
+  "domains": [
+    {
+      "name": "Condensed Matter Physics",
+      "tasks": 12,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 33.3,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 33.3,
+        "claude-sonnet-5.5-max-claude-code": 25,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 25,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 19.4,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 27.8,
+        "gemini-4-carbon-high-antigravity": 22.2,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 16.7,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 22.2,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 2.8,
+        "opus-5-max-claude-code-benchflow-0.7.7": 13.9,
+        "gemini-4-argon-high-antigravity": 13.9,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 8.3,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 8.3,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 5.6,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 5.6,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 8.3,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 8.3,
+        "inkling-2-small-max-claude-code": 5.6,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 0,
+        "grok-4.6-grok-build-benchflow-0.7.8": 2.8,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 2.8,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 2.8,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 19.4,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 33.3,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 30.6
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 47.2,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 44.4,
+        "claude-sonnet-5.5-max-claude-code": 38.9,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 30.6,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 33.3,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 27.8,
+        "gemini-4-carbon-high-antigravity": 41.7,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 19.4,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 27.8,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 19.4,
+        "opus-5-max-claude-code-benchflow-0.7.7": 22.2,
+        "gemini-4-argon-high-antigravity": 47.2,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 22.2,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 13.9,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 19.4,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 11.1,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 13.9,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 2.8,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 22.2,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 11.1,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 13.9,
+        "inkling-2-small-max-claude-code": 16.7,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 5.6,
+        "grok-4.6-grok-build-benchflow-0.7.8": 8.3,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 8.3,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 13.9,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 8.3,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 2.8,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 38.9,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 33.3,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 36.1
+      }
+    },
+    {
+      "name": "AMO Physics",
+      "tasks": 7,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 4.8,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 9.5,
+        "claude-sonnet-5.5-max-claude-code": 9.5,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 14.3,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 9.5,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 14.3,
+        "gemini-4-carbon-high-antigravity": 19,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 14.3,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 9.5,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 4.8,
+        "opus-5-max-claude-code-benchflow-0.7.7": 4.8,
+        "gemini-4-argon-high-antigravity": 0,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 14.3,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 0,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 4.8,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 0,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 9.5,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 0,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 19,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 14.3,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 14.3
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 14.3,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 28.6,
+        "claude-sonnet-5.5-max-claude-code": 19,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 28.6,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 38.1,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 28.6,
+        "gemini-4-carbon-high-antigravity": 61.9,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 23.8,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 28.6,
+        "opus-5-max-claude-code-benchflow-0.7.7": 4.8,
+        "gemini-4-argon-high-antigravity": 19,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 19,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 4.8,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 23.8,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 14.3,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 0,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 9.5,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 14.3,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 9.5,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 4.8,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 9.5,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 9.5,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 9.5,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 4.8,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 4.8,
+        "gemini-4-neon-high-antigravity": 52.4,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 42.9,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 23.8
+      }
+    },
+    {
+      "name": "Quantum Information",
+      "tasks": 5,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 26.7,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 26.7,
+        "claude-sonnet-5.5-max-claude-code": 53.3,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 0,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gemini-4-carbon-high-antigravity": 40,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 13.3,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 20,
+        "opus-5-max-claude-code-benchflow-0.7.7": 20,
+        "gemini-4-argon-high-antigravity": 20,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 13.3,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 6.7,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 13.3,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 0,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 6.7,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 6.7,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 6.7,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 40,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 6.7,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 0
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 40,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 46.7,
+        "claude-sonnet-5.5-max-claude-code": 80,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 40,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 33.3,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 26.7,
+        "gemini-4-carbon-high-antigravity": 60,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 40,
+        "opus-5-max-claude-code-benchflow-0.7.7": 33.3,
+        "gemini-4-argon-high-antigravity": 53.3,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 26.7,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 33.3,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 20,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 20,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 6.7,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 20,
+        "inkling-2-small-max-claude-code": 13.3,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 20,
+        "grok-4.6-grok-build-benchflow-0.7.8": 6.7,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 20,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 20,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 20,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 20,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 66.7,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 46.7,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 40
+      }
+    },
+    {
+      "name": "Astrophysics",
+      "tasks": 6,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 38.9,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 22.2,
+        "claude-sonnet-5.5-max-claude-code": 27.8,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 38.9,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gemini-4-carbon-high-antigravity": 16.7,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 16.7,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 16.7,
+        "opus-5-max-claude-code-benchflow-0.7.7": 5.6,
+        "gemini-4-argon-high-antigravity": 5.6,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 11.1,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 5.6,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 5.6,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 5.6,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 5.6,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 5.6,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 5.6,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 38.9,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 38.9,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 55.6
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 44.4,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 27.8,
+        "claude-sonnet-5.5-max-claude-code": 27.8,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 38.9,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 38.9,
+        "gemini-4-carbon-high-antigravity": 27.8,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 16.7,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 16.7,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 22.2,
+        "opus-5-max-claude-code-benchflow-0.7.7": 5.6,
+        "gemini-4-argon-high-antigravity": 16.7,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 11.1,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 5.6,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 5.6,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 5.6,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 11.1,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 5.6,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 5.6,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 11.1,
+        "grok-4.6-grok-build-benchflow-0.7.8": 5.6,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 44.4,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 38.9,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 55.6
+      }
+    },
+    {
+      "name": "Fluid Dynamics",
+      "tasks": 6,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 66.7,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 50,
+        "claude-sonnet-5.5-max-claude-code": 44.4,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 61.1,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 50,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gemini-4-carbon-high-antigravity": 16.7,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 22.2,
+        "opus-5-max-claude-code-benchflow-0.7.7": 11.1,
+        "gemini-4-argon-high-antigravity": 16.7,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 0,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 0,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 5.6,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 5.6,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 5.6,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 0,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 22.2,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 44.4,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 33.3
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 88.9,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 83.3,
+        "claude-sonnet-5.5-max-claude-code": 66.7,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 77.8,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 66.7,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 61.1,
+        "gemini-4-carbon-high-antigravity": 38.9,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 66.7,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 66.7,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 72.2,
+        "opus-5-max-claude-code-benchflow-0.7.7": 61.1,
+        "gemini-4-argon-high-antigravity": 44.4,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 38.9,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 22.2,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 27.8,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 33.3,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 38.9,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 16.7,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 27.8,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 27.8,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 27.8,
+        "inkling-2-small-max-claude-code": 11.1,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 33.3,
+        "grok-4.6-grok-build-benchflow-0.7.8": 22.2,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 16.7,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 22.2,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 22.2,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 16.7,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 16.7,
+        "mistral-large-4-max-claude-code": 11.1,
+        "gemini-4-neon-high-antigravity": 55.6,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 66.7,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 55.6
+      }
+    },
+    {
+      "name": "Statistical Physics",
+      "tasks": 6,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 44.4,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 11.1,
+        "claude-sonnet-5.5-max-claude-code": 11.1,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 5.6,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "gemini-4-carbon-high-antigravity": 16.7,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 5.6,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 0,
+        "opus-5-max-claude-code-benchflow-0.7.7": 0,
+        "gemini-4-argon-high-antigravity": 0,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 0,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 0,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 0,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 0,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 11.1,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 5.6,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 0
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 72.2,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 44.4,
+        "claude-sonnet-5.5-max-claude-code": 38.9,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 66.7,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 44.4,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 44.4,
+        "gemini-4-carbon-high-antigravity": 50,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 22.2,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 27.8,
+        "opus-5-max-claude-code-benchflow-0.7.7": 16.7,
+        "gemini-4-argon-high-antigravity": 44.4,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 16.7,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 22.2,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 11.1,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 22.2,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 27.8,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 11.1,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 22.2,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 11.1,
+        "inkling-2-small-max-claude-code": 5.6,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 5.6,
+        "grok-4.6-grok-build-benchflow-0.7.8": 27.8,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 11.1,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 22.2,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 11.1,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 22.2,
+        "mistral-large-4-max-claude-code": 16.7,
+        "gemini-4-neon-high-antigravity": 44.4,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 22.2,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 22.2
+      }
+    },
+    {
+      "name": "Photonics & Imaging",
+      "tasks": 5,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 40,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 53.3,
+        "claude-sonnet-5.5-max-claude-code": 53.3,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 40,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "gemini-4-carbon-high-antigravity": 20,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 13.3,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 6.7,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 26.7,
+        "opus-5-max-claude-code-benchflow-0.7.7": 13.3,
+        "gemini-4-argon-high-antigravity": 0,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 13.3,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 0,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 6.7,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 0,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 6.7,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 0,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 46.7,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 40,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 13.3
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 80,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 73.3,
+        "claude-sonnet-5.5-max-claude-code": 66.7,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 40,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 53.3,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gemini-4-carbon-high-antigravity": 20,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 33.3,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 6.7,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 33.3,
+        "opus-5-max-claude-code-benchflow-0.7.7": 20,
+        "gemini-4-argon-high-antigravity": 20,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 20,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 6.7,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 6.7,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 0,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 6.7,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 6.7,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 6.7,
+        "mistral-large-4-max-claude-code": 6.7,
+        "gemini-4-neon-high-antigravity": 60,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 80,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 13.3
+      }
+    },
+    {
+      "name": "High Energy Physics",
+      "tasks": 5,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 20,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 33.3,
+        "claude-sonnet-5.5-max-claude-code": 13.3,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 6.7,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 6.7,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 6.7,
+        "gemini-4-carbon-high-antigravity": 0,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 26.7,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 20,
+        "opus-5-max-claude-code-benchflow-0.7.7": 13.3,
+        "gemini-4-argon-high-antigravity": 13.3,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 20,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 13.3,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 13.3,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 13.3,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 13.3,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 13.3,
+        "inkling-2-small-max-claude-code": 6.7,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 13.3,
+        "grok-4.6-grok-build-benchflow-0.7.8": 20,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 13.3,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 13.3,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 6.7,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 6.7,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 20,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 20
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 40,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 40,
+        "claude-sonnet-5.5-max-claude-code": 20,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 13.3,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 20,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 13.3,
+        "gemini-4-carbon-high-antigravity": 0,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 26.7,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 26.7,
+        "opus-5-max-claude-code-benchflow-0.7.7": 13.3,
+        "gemini-4-argon-high-antigravity": 13.3,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 20,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 13.3,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 20,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 13.3,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 13.3,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 20,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 13.3,
+        "inkling-2-small-max-claude-code": 6.7,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 13.3,
+        "grok-4.6-grok-build-benchflow-0.7.8": 20,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 13.3,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 6.7,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 13.3,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 6.7,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 6.7,
+        "mistral-large-4-max-claude-code": 13.3,
+        "gemini-4-neon-high-antigravity": 13.3,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 33.3,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 20
+      }
+    },
+    {
+      "name": "Chemical Physics",
+      "tasks": 4,
+      "overall": {
+        "claude-fable-5.2-max-claude-code": 25,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 0,
+        "claude-sonnet-5.5-max-claude-code": 16.7,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 25,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 0,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 25,
+        "gemini-4-carbon-high-antigravity": 16.7,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 0,
+        "opus-5-max-claude-code-benchflow-0.7.7": 0,
+        "gemini-4-argon-high-antigravity": 0,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 0,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 0,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 8.3,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 8.3,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 8.3,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 0,
+        "grok-4.6-grok-build-benchflow-0.7.8": 0,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 8.3,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 33.3,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 8.3
+      },
+      "verifier": {
+        "claude-fable-5.2-max-claude-code": 58.3,
+        "opus-5.5-max-claude-code-benchflow-0.7.8": 25,
+        "claude-sonnet-5.5-max-claude-code": 16.7,
+        "gpt-6-astra-max-codex-benchflow-0.7.8-chatgpt": 25,
+        "gpt-6-astra-xhigh-codex-benchflow-0.7.8": 16.7,
+        "gpt-6.1-sol-max-codex-benchflow-0.7.8-chatgpt": 25,
+        "gemini-4-carbon-high-antigravity": 41.7,
+        "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-6-sol-max-codex-benchflow-0.7.8-chatgpt": 16.7,
+        "fable-5.1-max-claude-code-benchflow-0.7.8": 16.7,
+        "opus-5-max-claude-code-benchflow-0.7.7": 0,
+        "gemini-4-argon-high-antigravity": 0,
+        "gpt-5.6-sol-max-codex-benchflow-0.7.8-chatgpt": 8.3,
+        "kimi-k3.1-pro-highspeed-max-claude-code": 8.3,
+        "grok-4.7-xhigh-grok-build-benchflow-0.7.8": 0,
+        "haiku-5.5-max-claude-code-benchflow-0.7.8": 8.3,
+        "gpt-5.6-sol-xhigh-codex-benchflow-0.7.8": 16.7,
+        "GLM-5.3-max-claude-code-benchflow-0.7.8": 8.3,
+        "gpt-5.6-terra-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "gpt-5.6-luna-max-codex-benchflow-0.7.8-chatgpt": 0,
+        "deepseek-v4.1-flash-1017-max-claude-code-benchflow-0.7.11": 0,
+        "inkling-2-small-max-claude-code": 0,
+        "kimi-k3-max-claude-code-benchflow-0.7.8": 0,
+        "grok-4.6-grok-build-benchflow-0.7.8": 8.3,
+        "gpt-5.6-luna-xhigh-codex-benchflow-0.7.8": 0,
+        "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gpt-5.6-terra-xhigh-codex-benchflow-0.7.8": 0,
+        "deepseek-v4-pro-max-claude-code-benchflow-0.7.8": 0,
+        "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0": 0,
+        "mistral-large-4-max-claude-code": 0,
+        "gemini-4-neon-high-antigravity": 41.7,
+        "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt": 33.3,
+        "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt": 8.3
+      }
+    }
+  ]
+}

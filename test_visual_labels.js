@@ -11,8 +11,8 @@
   const plot = name => document.querySelector(`.panel > .plot[data-metric="${name}"]`);
   const count = (chart, score) => [...chart.querySelectorAll(".start text, .end text, .meeting text, .filtered-labels text")]
     .filter(visible).filter(node => node.textContent === score).length;
-  assert(count(plot("aa-intelligence-index"), "34.8") === 1,
-    `A shared start point must print 34.8 once, got ${count(plot("aa-intelligence-index"), "34.8")}`);
+  assert(count(plot("aa-intelligence-index-v5-0-2"), "34.8") === 1,
+    `A shared start point must print 34.8 once, got ${count(plot("aa-intelligence-index-v5-0-2"), "34.8")}`);
   for (const input of document.querySelectorAll('input[id^="show-"]')) {
     if (input.checked !== ["opus-5-5", "sonnet-5-5"].includes(input.value)) click(input.id);
   }
@@ -30,7 +30,7 @@
     if (input.checked !== (input.value === "opus-5-5")) click(input.id);
   }
   await settle();
-  assert(count(plot("aa-intelligence-index"), "34.8") === 1,
+  assert(count(plot("aa-intelligence-index-v5-0-2"), "34.8") === 1,
     "Hiding the other model at a shared start must retain the remaining model's start score");
   document.querySelector("#models-all").click();
   await settle();

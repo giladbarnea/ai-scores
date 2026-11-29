@@ -61,16 +61,16 @@
   document.querySelector("#levels-none").click();
   document.querySelector('label[for="level-low"]').click();
   await settle();
-  assert(visible(panel("terminal-bench-4-0")) && !visible(microsoft) && !visible(latest),
-    "A low-only filter must clear the temporary visit and fall back to Astra's AA TB4.0 low point");
+  assert(visible(panel("terminal-bench-4-1-aa")) && !visible(panel("terminal-bench-4-0")) && !visible(microsoft) && !visible(latest),
+    "A low-only filter must clear the temporary visit and show Astra’s current AA TB4.1 low point");
 
   setModels(["fable-5-2"]);
   document.querySelector("#levels-none").click();
   document.querySelector('label[for="level-high"]').click();
   await settle();
-  assert(!visible(latest) && visible(panel("terminal-bench-4-0")) && visible(panel("terminal-bench-4-0-vals")),
-    "When TB4.1 has no high point, both populated TB4.0 runner charts must show without mixing their points");
-  assert(panel("terminal-bench-4-0").textContent.includes("Older version"), "A fallback from 4.1 to 4.0 must be marked old");
+  assert(!visible(latest) && visible(panel("terminal-bench-4-1-aa")) && visible(panel("terminal-bench-4-1-aa-provider-agents")),
+    "Fable high must show both populated AA TB4.1 runner lanes without mixing their points");
+  assert(!visible(panel("terminal-bench-4-0")), "Current high-effort coverage must not fall back to older verifiers");
   document.querySelector("#models-all").click();
   document.querySelector("#levels-all").click();
   await settle();
@@ -78,8 +78,8 @@
   setModels(["gemini-4-neon"]);
   document.querySelector('label[for="x-cost"]').click();
   await settle();
-  assert(!visible(latest) && visible(panel("terminal-bench-4-0")),
-    "Cost mode must fall back when the newest version has no price for the selected model");
+  assert(visible(latest) && visible(panel("terminal-bench-4-1-aa")) && !visible(panel("terminal-bench-4-0")),
+    "Neon’s new native and AA TB4.1 costs must keep current runner lanes visible");
   setModels(["mai-code-2"]);
   await settle();
   assert(visible(microsoft), "MAI's old cost point must remain available in Cost mode");

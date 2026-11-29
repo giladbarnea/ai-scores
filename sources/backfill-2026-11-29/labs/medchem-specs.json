@@ -1,0 +1,2848 @@
+[
+  {
+    "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+    "title": {
+      "text": "MedChemBench"
+    },
+    "data": {
+      "values": [
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "none",
+          "tokens": 1836.2777777777778,
+          "score": 23.41789831949358,
+          "lower": 20.996882572285145,
+          "upper": 25.92936356071866
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "low",
+          "tokens": 2572.2747474747475,
+          "score": 26.245381700032993,
+          "lower": 23.91394755573494,
+          "upper": 28.633104145677358
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "medium",
+          "tokens": 4385.821212121212,
+          "score": 29.098221780295052,
+          "lower": 26.661747271202753,
+          "upper": 31.719288017414005
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "high",
+          "tokens": 14079.226262626262,
+          "score": 35.8046218144582,
+          "lower": 32.830075800769066,
+          "upper": 39.04441291577337
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "xhigh",
+          "tokens": 28923.45656565657,
+          "score": 38.419874913804485,
+          "lower": 35.069436611111556,
+          "upper": 41.84275204266567
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "max",
+          "tokens": 53134.82828282828,
+          "score": 40.57059135218032,
+          "lower": 37.122457672243236,
+          "upper": 44.109543828190354
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "none",
+          "tokens": 2174.360606060606,
+          "score": 29.24680469481622,
+          "lower": 26.849011730229456,
+          "upper": 31.743908274258853
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "low",
+          "tokens": 4148.80101010101,
+          "score": 33.250159845747035,
+          "lower": 30.464993748038516,
+          "upper": 36.223908964019245
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "medium",
+          "tokens": 5396.251515151515,
+          "score": 33.98987543972441,
+          "lower": 31.075846227752418,
+          "upper": 36.89308773773475
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "high",
+          "tokens": 11268.549494949493,
+          "score": 37.00694260373159,
+          "lower": 33.9980746318965,
+          "upper": 40.10470095385294
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "xhigh",
+          "tokens": 26725.33131313131,
+          "score": 41.194059094779604,
+          "lower": 37.84109946093992,
+          "upper": 44.50703478002478
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "max",
+          "tokens": 63434.17272727272,
+          "score": 43.26099737859834,
+          "lower": 39.88546346723327,
+          "upper": 46.690742133922065
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "none",
+          "tokens": 2038.861616161616,
+          "score": 37.366774398530325,
+          "lower": 34.52602095550378,
+          "upper": 40.312256727545595
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "low",
+          "tokens": 3322.8949494949493,
+          "score": 45.398991535580095,
+          "lower": 41.80846689698367,
+          "upper": 49.07207904650892
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "medium",
+          "tokens": 6635.078787878789,
+          "score": 50.95718955766573,
+          "lower": 47.237882001766636,
+          "upper": 54.66349094857299
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "high",
+          "tokens": 13061.332323232322,
+          "score": 55.957546882451915,
+          "lower": 52.26673047163687,
+          "upper": 59.57464568513272
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "xhigh",
+          "tokens": 23508.516161616164,
+          "score": 58.23414193661824,
+          "lower": 54.40478741027939,
+          "upper": 61.934379326203256
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "max",
+          "tokens": 40968.819191919196,
+          "score": 59.76534437867317,
+          "lower": 56.08942319233362,
+          "upper": 63.51617801974674
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "none",
+          "tokens": 2420.2232323232324,
+          "score": 20.637421137897345,
+          "lower": 18.308608299928814,
+          "upper": 23.10741295058435
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "low",
+          "tokens": 2547.110101010101,
+          "score": 21.163344844962577,
+          "lower": 18.565318286175227,
+          "upper": 23.8580871473108
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "medium",
+          "tokens": 7368.39797979798,
+          "score": 27.640452886687605,
+          "lower": 24.74466956288257,
+          "upper": 30.544973212555092
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "high",
+          "tokens": 15292.69696969697,
+          "score": 32.52620837111056,
+          "lower": 29.41161884559749,
+          "upper": 35.86435114798053
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "xhigh",
+          "tokens": 24294.2898989899,
+          "score": 35.01563735753086,
+          "lower": 31.637523364542936,
+          "upper": 38.52609709484261
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "max",
+          "tokens": 62094.24343434343,
+          "score": 40.09689988799741,
+          "lower": 36.35488690250386,
+          "upper": 43.87770816813812
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "none",
+          "tokens": 1565.6858585858586,
+          "score": 35.80641488687975,
+          "lower": 32.474984207337954,
+          "upper": 39.16295332680982
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "low",
+          "tokens": 2552.0929292929295,
+          "score": 46.186663587143435,
+          "lower": 42.41060781748582,
+          "upper": 49.93030285906661
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "medium",
+          "tokens": 4907.530303030303,
+          "score": 55.1321846866123,
+          "lower": 51.44022882896464,
+          "upper": 58.794966615350916
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "high",
+          "tokens": 9159.574747474748,
+          "score": 60.91596235312659,
+          "lower": 57.28812041517526,
+          "upper": 64.51462833048755
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "xhigh",
+          "tokens": 15281.38383838384,
+          "score": 64.4441354686436,
+          "lower": 60.72267164800711,
+          "upper": 67.9447089186231
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "max",
+          "tokens": 29893.57777777778,
+          "score": 69.06680221735161,
+          "lower": 65.52189153369974,
+          "upper": 72.38333427819813
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "low",
+          "tokens": 2717.1171717171715,
+          "score": 72.60758679144413,
+          "lower": 69.28189199116781,
+          "upper": 75.91245728597804
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "medium",
+          "tokens": 4684.991919191919,
+          "score": 80.01864643423391,
+          "lower": 77.28699713896124,
+          "upper": 82.69193337319443
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "high",
+          "tokens": 10136.8,
+          "score": 83.13600579452111,
+          "lower": 80.65145980030022,
+          "upper": 85.48671841694832
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "xhigh",
+          "tokens": 13985.960606060607,
+          "score": 83.33207164407361,
+          "lower": 80.71325060809137,
+          "upper": 85.71434659820919
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "max",
+          "tokens": 22904.651515151516,
+          "score": 83.83391044069884,
+          "lower": 81.26991616937441,
+          "upper": 86.19938683791601
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "xhigh",
+          "tokens": 13705.48585858586,
+          "score": 81.99267990500879,
+          "lower": 79.4666651765745,
+          "upper": 84.36855133186022
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "xhigh",
+          "tokens": 11355.09898989899,
+          "score": 75.0982802774729,
+          "lower": 72.3908726489266,
+          "upper": 77.74140122308104
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "low",
+          "tokens": 2726.1353535353537,
+          "score": 69.15967006033388,
+          "lower": 65.6187551689443,
+          "upper": 72.63818308992876
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "medium",
+          "tokens": 4601.146464646465,
+          "score": 76.74338810504219,
+          "lower": 73.68628717067158,
+          "upper": 79.74741594956768
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "high",
+          "tokens": 9886.332323232324,
+          "score": 81.08993822394247,
+          "lower": 78.41190676439794,
+          "upper": 83.58469106485865
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "max",
+          "tokens": 20596.90404040404,
+          "score": 82.89176943066522,
+          "lower": 80.51803788391507,
+          "upper": 85.23193782443434
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "none",
+          "tokens": 1654.9383838383837,
+          "score": 52.983374804637165,
+          "lower": 49.298048992814344,
+          "upper": 56.750446433019476
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "low",
+          "tokens": 2043.8848484848486,
+          "score": 57.404612666745656,
+          "lower": 53.8519469372926,
+          "upper": 61.02953428695142
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "medium",
+          "tokens": 3645.5747474747477,
+          "score": 68.11297084082787,
+          "lower": 65.09714128432753,
+          "upper": 71.01621740998037
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "high",
+          "tokens": 6186.520202020202,
+          "score": 72.69518361140388,
+          "lower": 69.83920917187619,
+          "upper": 75.41328796136104
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "max",
+          "tokens": 33685.30808080808,
+          "score": 77.56239224594255,
+          "lower": 74.98431823154063,
+          "upper": 79.952287187437
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "effort": "low",
+          "tokens": 1530,
+          "score": 78.37,
+          "lower": 75.25,
+          "upper": 81.38
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "effort": "medium",
+          "tokens": 2080,
+          "score": 80.01,
+          "lower": 77.07,
+          "upper": 82.82
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "effort": "high",
+          "tokens": 6610,
+          "score": 82.99,
+          "lower": 80.35,
+          "upper": 85.49
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "effort": "xhigh",
+          "tokens": 11000,
+          "score": 84.51,
+          "lower": 82.08,
+          "upper": 86.79
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "effort": "max",
+          "tokens": 28300,
+          "score": 85.6,
+          "lower": 83.27,
+          "upper": 87.77
+        }
+      ]
+    },
+    "transform": [
+      {
+        "calculate": "{\"GPT-5.6 Luna\": \"GPT-5.6 Luna\", \"GPT-5.6 Terra\": \"GPT-5.6 Terra\", \"GPT-5.6 Sol\": \"GPT-5.6 Sol\", \"GPT-6 Luna\": \"GPT-6 Luna\", \"GPT-6 Sol\": \"GPT-6 Sol\", \"GPT-6 Astra\": \"GPT-6 Astra\", \"GPT-6.1 Sol\": \"GPT-6.1 Sol\", \"GPT-6.1 Terra\": \"GPT-6.1 Terra\", \"GPT-6.2 Astra\": \"GPT-6.2 Astra\"}[datum.model]",
+        "as": "modelLabel"
+      },
+      {
+        "calculate": "{\"none\": \"none\", \"low\": \"low\", \"medium\": \"medium\", \"high\": \"high\", \"xhigh\": \"xhigh\", \"max\": \"max\"}[datum.effort]",
+        "as": "effortLabel"
+      }
+    ],
+    "encoding": {
+      "x": {
+        "field": "tokens",
+        "type": "quantitative",
+        "title": "Average output tokens per response",
+        "scale": {
+          "domain": [
+            0,
+            80000
+          ],
+          "nice": false
+        },
+        "axis": {
+          "values": [
+            0,
+            20000,
+            40000,
+            60000,
+            80000
+          ],
+          "format": "~s"
+        }
+      },
+      "y": {
+        "field": "score",
+        "type": "quantitative",
+        "title": "Average credit (%)",
+        "scale": {
+          "domain": [
+            0,
+            100
+          ],
+          "nice": false,
+          "zero": true
+        },
+        "axis": {
+          "values": [
+            0,
+            25,
+            50,
+            75,
+            100
+          ]
+        }
+      },
+      "color": {
+        "field": "modelLabel",
+        "type": "nominal",
+        "scale": {
+          "domain": [
+            "GPT-5.6 Luna",
+            "GPT-5.6 Terra",
+            "GPT-5.6 Sol",
+            "GPT-6 Luna",
+            "GPT-6 Sol",
+            "GPT-6 Astra",
+            "GPT-6.1 Sol",
+            "GPT-6.1 Terra",
+            "GPT-6.2 Astra"
+          ],
+          "range": [
+            "light_orange",
+            "dark_red",
+            "red",
+            "light_blue",
+            "blue",
+            "dark_blue",
+            "green",
+            "dark_green",
+            "dark_purple"
+          ]
+        },
+        "legend": {
+          "title": null
+        }
+      }
+    },
+    "layer": [
+      {
+        "mark": {
+          "type": "line",
+          "point": false
+        },
+        "encoding": {
+          "detail": {
+            "field": "model"
+          },
+          "order": {
+            "field": "tokens",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "errorbar",
+          "ticks": {
+            "opacity": 0.35
+          },
+          "rule": {
+            "opacity": 0.35
+          },
+          "clip": true
+        },
+        "encoding": {
+          "y": {
+            "field": "lower",
+            "type": "quantitative"
+          },
+          "y2": {
+            "field": "upper"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "point",
+          "filled": true
+        },
+        "encoding": {
+          "shape": {
+            "field": "modelLabel",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "GPT-5.6 Luna",
+                "GPT-5.6 Terra",
+                "GPT-5.6 Sol",
+                "GPT-6 Luna",
+                "GPT-6 Sol",
+                "GPT-6 Astra",
+                "GPT-6.1 Sol",
+                "GPT-6.1 Terra",
+                "GPT-6.2 Astra"
+              ],
+              "range": [
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "circle",
+                "$1c5",
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "$1c6",
+                "M0,-1.45L0.383525,-0.527945L1.379095,-0.44805L0.6206,0.201695L0.85231,1.17305L0,0.6525L-0.85231,1.17305L-0.6206,0.201695L-1.379095,-0.44805L-0.383525,-0.527945Z",
+                "$1c7",
+                "circle",
+                "M0,-1.45L0.383525,-0.527945L1.379095,-0.44805L0.6206,0.201695L0.85231,1.17305L0,0.6525L-0.85231,1.17305L-0.6206,0.201695L-1.379095,-0.44805L-0.383525,-0.527945Z"
+              ]
+            },
+            "legend": {
+              "title": null
+            }
+          },
+          "tooltip": [
+            {
+              "field": "modelLabel",
+              "title": "Model"
+            },
+            {
+              "field": "effortLabel",
+              "title": "Reasoning effort"
+            },
+            {
+              "field": "score",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Average credit (%)"
+            },
+            {
+              "field": "tokens",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "Average output tokens per response"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+    "title": {
+      "text": "Molecular structure"
+    },
+    "data": {
+      "values": [
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "none",
+          "tokens": 1836.2777777777778,
+          "score": 0.8388543823326431,
+          "lower": 0.04830917874396136,
+          "upper": 1.904856797791579
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "low",
+          "tokens": 2572.2747474747475,
+          "score": 1.4171029755268887,
+          "lower": 0.4373921670117323,
+          "upper": 2.6960615245261987
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "medium",
+          "tokens": 4385.821212121212,
+          "score": 3.5674011978359803,
+          "lower": 1.6331749168705687,
+          "upper": 5.866768798834015
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "high",
+          "tokens": 14079.226262626262,
+          "score": 11.507585258943955,
+          "lower": 7.3235660173160175,
+          "upper": 16.15966177165226
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "xhigh",
+          "tokens": 28923.45656565657,
+          "score": 15.306870514750951,
+          "lower": 10.419571917364037,
+          "upper": 20.563155643420586
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "max",
+          "tokens": 53134.82828282828,
+          "score": 17.66591711428668,
+          "lower": 12.333860719594417,
+          "upper": 23.53980297329481
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "none",
+          "tokens": 2174.360606060606,
+          "score": 1.6422526748613706,
+          "lower": 0.48307022084195994,
+          "upper": 3.088640073694421
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "low",
+          "tokens": 4148.80101010101,
+          "score": 4.457035416274547,
+          "lower": 2.0307722998619737,
+          "upper": 7.399196448177428
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "medium",
+          "tokens": 5396.251515151515,
+          "score": 5.111701854908376,
+          "lower": 2.5468274554551726,
+          "upper": 8.131453314197877
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "high",
+          "tokens": 11268.549494949493,
+          "score": 8.923820895288287,
+          "lower": 5.54963410306481,
+          "upper": 12.884982736918877
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "xhigh",
+          "tokens": 26725.33131313131,
+          "score": 17.002044905577513,
+          "lower": 12.140456829553296,
+          "upper": 22.496678057751414
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "max",
+          "tokens": 63434.17272727272,
+          "score": 21.231632497936843,
+          "lower": 15.924181404344449,
+          "upper": 27.023528946898505
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "none",
+          "tokens": 2038.861616161616,
+          "score": 9.50077775485384,
+          "lower": 5.703777178437504,
+          "upper": 13.839308393146688
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "low",
+          "tokens": 3322.8949494949493,
+          "score": 25.739234648202043,
+          "lower": 20.197730907377647,
+          "upper": 31.685602048917268
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "medium",
+          "tokens": 6635.078787878789,
+          "score": 35.59868317069403,
+          "lower": 29.353486542141432,
+          "upper": 41.95485712204461
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "high",
+          "tokens": 13061.332323232322,
+          "score": 43.791714324323024,
+          "lower": 37.04814518965334,
+          "upper": 50.70867726778053
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "xhigh",
+          "tokens": 23508.516161616164,
+          "score": 47.30560758685759,
+          "lower": 39.98424310064935,
+          "upper": 54.42788319017937
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "max",
+          "tokens": 40968.819191919196,
+          "score": 48.63580966490172,
+          "lower": 41.56467603865301,
+          "upper": 55.80867038305898
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "none",
+          "tokens": 2420.2232323232324,
+          "score": 1.03027950310559,
+          "lower": 0.15942028985507245,
+          "upper": 2.3038561076604553
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "low",
+          "tokens": 2547.110101010101,
+          "score": 1.7872592383461954,
+          "lower": 0.325679936006023,
+          "upper": 3.6408545862350197
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "medium",
+          "tokens": 7368.39797979798,
+          "score": 5.6288917905765725,
+          "lower": 3.168967381501349,
+          "upper": 8.617707892198382
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "high",
+          "tokens": 15292.69696969697,
+          "score": 10.54341220373829,
+          "lower": 6.729622717258586,
+          "upper": 14.826235977187064
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "xhigh",
+          "tokens": 24294.2898989899,
+          "score": 12.418594087072348,
+          "lower": 8.266803516531779,
+          "upper": 16.794198992432683
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "max",
+          "tokens": 62094.24343434343,
+          "score": 20.19692143605187,
+          "lower": 14.757587294951424,
+          "upper": 25.99058762041098
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "none",
+          "tokens": 1565.6858585858586,
+          "score": 13.681501771175682,
+          "lower": 9.011586164439427,
+          "upper": 18.843178055338377
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "low",
+          "tokens": 2552.0929292929295,
+          "score": 35.05071468386686,
+          "lower": 28.389271597967248,
+          "upper": 41.70644047226928
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "medium",
+          "tokens": 4907.530303030303,
+          "score": 51.8677245690513,
+          "lower": 44.569571825987666,
+          "upper": 58.899258740469186
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "high",
+          "tokens": 9159.574747474748,
+          "score": 60.97082150231128,
+          "lower": 53.99121423120784,
+          "upper": 67.7476724797297
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "xhigh",
+          "tokens": 15281.38383838384,
+          "score": 65.84827374245533,
+          "lower": 58.882938617133796,
+          "upper": 72.30008904893415
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "max",
+          "tokens": 29893.57777777778,
+          "score": 72.77685047617912,
+          "lower": 66.16972721350119,
+          "upper": 78.91307979415797
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "low",
+          "tokens": 2717.1171717171715,
+          "score": 71.82745960703122,
+          "lower": 65.26745219827062,
+          "upper": 78.07927449965491
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "medium",
+          "tokens": 4684.991919191919,
+          "score": 89.13238707867865,
+          "lower": 85.235980310273,
+          "upper": 92.52602073438071
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "high",
+          "tokens": 10136.8,
+          "score": 95.18711918232378,
+          "lower": 92.49577892668925,
+          "upper": 97.62901100081007
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "xhigh",
+          "tokens": 13985.960606060607,
+          "score": 95.36971998944503,
+          "lower": 92.584167009195,
+          "upper": 97.62752544858522
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "max",
+          "tokens": 22904.651515151516,
+          "score": 95.97133926034182,
+          "lower": 93.4958108786993,
+          "upper": 97.9875548045305
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "xhigh",
+          "tokens": 13705.48585858586,
+          "score": 93.7046870790477,
+          "lower": 90.87587141740755,
+          "upper": 96.07722626105779
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "xhigh",
+          "tokens": 11355.09898989899,
+          "score": 92.18411671448756,
+          "lower": 88.55873671520649,
+          "upper": 95.22892523654595
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "low",
+          "tokens": 2726.1353535353537,
+          "score": 65.62967649180884,
+          "lower": 58.748256360762355,
+          "upper": 72.32539999407207
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "medium",
+          "tokens": 4601.146464646465,
+          "score": 82.51078802733214,
+          "lower": 77.38904797426218,
+          "upper": 87.27658146015324
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "high",
+          "tokens": 9886.332323232324,
+          "score": 92.17946661536814,
+          "lower": 88.96753945649408,
+          "upper": 95.00753072144535
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "max",
+          "tokens": 20596.90404040404,
+          "score": 95.01585658586936,
+          "lower": 92.39083771354392,
+          "upper": 97.14624327345716
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "none",
+          "tokens": 1654.9383838383837,
+          "score": 45.314509215564215,
+          "lower": 38.065697735590646,
+          "upper": 52.41379435338035
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "low",
+          "tokens": 2043.8848484848486,
+          "score": 55.861181657217465,
+          "lower": 49.06175676545321,
+          "upper": 62.41625155401928
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "medium",
+          "tokens": 3645.5747474747477,
+          "score": 79.8604001674654,
+          "lower": 74.44486594323547,
+          "upper": 84.69883848036022
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "high",
+          "tokens": 6186.520202020202,
+          "score": 88.52083202035249,
+          "lower": 84.17092244836013,
+          "upper": 92.32654309760288
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "max",
+          "tokens": 33685.30808080808,
+          "score": 94.4937975849101,
+          "lower": 90.83074226231996,
+          "upper": 97.26108817209362
+        }
+      ]
+    },
+    "transform": [
+      {
+        "calculate": "{\"GPT-5.6 Luna\": \"GPT-5.6 Luna\", \"GPT-5.6 Terra\": \"GPT-5.6 Terra\", \"GPT-5.6 Sol\": \"GPT-5.6 Sol\", \"GPT-6 Luna\": \"GPT-6 Luna\", \"GPT-6 Sol\": \"GPT-6 Sol\", \"GPT-6 Astra\": \"GPT-6 Astra\", \"GPT-6.1 Sol\": \"GPT-6.1 Sol\", \"GPT-6.1 Terra\": \"GPT-6.1 Terra\"}[datum.model]",
+        "as": "modelLabel"
+      },
+      {
+        "calculate": "{\"none\": \"none\", \"low\": \"low\", \"medium\": \"medium\", \"high\": \"high\", \"xhigh\": \"xhigh\", \"max\": \"max\"}[datum.effort]",
+        "as": "effortLabel"
+      }
+    ],
+    "encoding": {
+      "x": {
+        "field": "tokens",
+        "type": "quantitative",
+        "title": "Average output tokens per response",
+        "scale": {
+          "domain": [
+            0,
+            80000
+          ],
+          "nice": false
+        },
+        "axis": {
+          "values": [
+            0,
+            20000,
+            40000,
+            60000,
+            80000
+          ],
+          "format": "~s"
+        }
+      },
+      "y": {
+        "field": "score",
+        "type": "quantitative",
+        "title": "Average credit (%)",
+        "scale": {
+          "domain": [
+            0,
+            100
+          ],
+          "nice": false,
+          "zero": true
+        },
+        "axis": {
+          "values": [
+            0,
+            25,
+            50,
+            75,
+            100
+          ]
+        }
+      },
+      "color": {
+        "field": "modelLabel",
+        "type": "nominal",
+        "scale": {
+          "domain": [
+            "GPT-5.6 Luna",
+            "GPT-5.6 Terra",
+            "GPT-5.6 Sol",
+            "GPT-6 Luna",
+            "GPT-6 Sol",
+            "GPT-6 Astra",
+            "GPT-6.1 Sol",
+            "GPT-6.1 Terra"
+          ],
+          "range": [
+            "light_orange",
+            "dark_red",
+            "red",
+            "light_blue",
+            "blue",
+            "dark_blue",
+            "green",
+            "dark_green"
+          ]
+        },
+        "legend": {
+          "title": null
+        }
+      }
+    },
+    "layer": [
+      {
+        "mark": {
+          "type": "line",
+          "point": false
+        },
+        "encoding": {
+          "detail": {
+            "field": "model"
+          },
+          "order": {
+            "field": "tokens",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "errorbar",
+          "ticks": {
+            "opacity": 0.35
+          },
+          "rule": {
+            "opacity": 0.35
+          },
+          "clip": true
+        },
+        "encoding": {
+          "y": {
+            "field": "lower",
+            "type": "quantitative"
+          },
+          "y2": {
+            "field": "upper"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "point",
+          "filled": true
+        },
+        "encoding": {
+          "shape": {
+            "field": "modelLabel",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "GPT-5.6 Luna",
+                "GPT-5.6 Terra",
+                "GPT-5.6 Sol",
+                "GPT-6 Luna",
+                "GPT-6 Sol",
+                "GPT-6 Astra",
+                "GPT-6.1 Sol",
+                "GPT-6.1 Terra"
+              ],
+              "range": [
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "circle",
+                "$1ca",
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "$1cb",
+                "M0,-1.45L0.383525,-0.527945L1.379095,-0.44805L0.6206,0.201695L0.85231,1.17305L0,0.6525L-0.85231,1.17305L-0.6206,0.201695L-1.379095,-0.44805L-0.383525,-0.527945Z",
+                "$1cc",
+                "circle"
+              ]
+            },
+            "legend": {
+              "title": null
+            }
+          },
+          "tooltip": [
+            {
+              "field": "modelLabel",
+              "title": "Model"
+            },
+            {
+              "field": "effortLabel",
+              "title": "Reasoning effort"
+            },
+            {
+              "field": "score",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Average credit (%)"
+            },
+            {
+              "field": "tokens",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "Average output tokens per response"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+    "title": {
+      "text": "Scientific explanation"
+    },
+    "data": {
+      "values": [
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "none",
+          "tokens": 1836.2777777777778,
+          "score": 38.20170694151787,
+          "lower": 35.156657674971555,
+          "upper": 41.30653616453753
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "low",
+          "tokens": 2572.2747474747475,
+          "score": 42.39105178560576,
+          "lower": 39.416023734534164,
+          "upper": 45.4668036202288
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "medium",
+          "tokens": 4385.821212121212,
+          "score": 46.72531481572367,
+          "lower": 43.4527033655492,
+          "upper": 49.79166038414199
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "high",
+          "tokens": 14079.226262626262,
+          "score": 54.53581181710625,
+          "lower": 50.97299285257855,
+          "upper": 58.072944767538544
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "xhigh",
+          "tokens": 28923.45656565657,
+          "score": 57.875125567530226,
+          "lower": 54.1194536014603,
+          "upper": 61.572645071028234
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "max",
+          "tokens": 53134.82828282828,
+          "score": 60.62513914567083,
+          "lower": 57.00710193596446,
+          "upper": 64.05174912709839
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "none",
+          "tokens": 2174.360606060606,
+          "score": 47.18669831120541,
+          "lower": 44.10012309668802,
+          "upper": 50.25930010021761
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "low",
+          "tokens": 4148.80101010101,
+          "score": 53.17440907060331,
+          "lower": 49.58687970048607,
+          "upper": 56.76816128244377
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "medium",
+          "tokens": 5396.251515151515,
+          "score": 54.24895806269433,
+          "lower": 50.572009442023194,
+          "upper": 57.72279581646178
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "high",
+          "tokens": 11268.549494949493,
+          "score": 57.3698706531205,
+          "lower": 53.74347475479344,
+          "upper": 61.05039110554119
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "xhigh",
+          "tokens": 26725.33131313131,
+          "score": 60.46208832645485,
+          "lower": 56.74413908090581,
+          "upper": 64.00802999925091
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "max",
+          "tokens": 63434.17272727272,
+          "score": 61.30130168886632,
+          "lower": 57.696210628078546,
+          "upper": 65.00864457922312
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "none",
+          "tokens": 2038.861616161616,
+          "score": 59.49040746117347,
+          "lower": 55.730894607484394,
+          "upper": 63.1476235200015
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "low",
+          "tokens": 3322.8949494949493,
+          "score": 64.04256490116218,
+          "lower": 60.5133102546649,
+          "upper": 67.72829003665301
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "medium",
+          "tokens": 6635.078787878789,
+          "score": 68.04097679954178,
+          "lower": 64.345086763861,
+          "upper": 71.64073205927521
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "high",
+          "tokens": 13061.332323232322,
+          "score": 72.42092059255118,
+          "lower": 69.04688820379775,
+          "upper": 75.64959761820722
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "xhigh",
+          "tokens": 23508.516161616164,
+          "score": 74.71942894514808,
+          "lower": 71.14466136454581,
+          "upper": 78.2026569541435
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "max",
+          "tokens": 40968.819191919196,
+          "score": 76.41103037323947,
+          "lower": 72.94563995550705,
+          "upper": 79.79595295606589
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "none",
+          "tokens": 2420.2232323232324,
+          "score": 30.145791716363796,
+          "lower": 26.915723260614982,
+          "upper": 33.33645100199843
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "low",
+          "tokens": 2547.110101010101,
+          "score": 31.33425445487501,
+          "lower": 27.723320119692136,
+          "upper": 35.089404466690745
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "medium",
+          "tokens": 7368.39797979798,
+          "score": 40.04979684540125,
+          "lower": 36.071175667595355,
+          "upper": 43.93941360177745
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "high",
+          "tokens": 15292.69696969697,
+          "score": 46.5960666891824,
+          "lower": 42.5156066438589,
+          "upper": 50.88655456117358
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "xhigh",
+          "tokens": 24294.2898989899,
+          "score": 50.93952571435604,
+          "lower": 46.857248457276945,
+          "upper": 55.09258637519021
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "max",
+          "tokens": 62094.24343434343,
+          "score": 55.644544401048925,
+          "lower": 51.486967047510234,
+          "upper": 59.78998200145218
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "none",
+          "tokens": 1565.6858585858586,
+          "score": 51.206871368773434,
+          "lower": 47.61310144938376,
+          "upper": 54.914324573831685
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "low",
+          "tokens": 2552.0929292929295,
+          "score": 56.2222930224627,
+          "lower": 52.44687316315265,
+          "upper": 60.065414223202275
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "medium",
+          "tokens": 4907.530303030303,
+          "score": 61.69375719267445,
+          "lower": 58.24730439607257,
+          "upper": 65.18255197798143
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "high",
+          "tokens": 9159.574747474748,
+          "score": 67.05997500936901,
+          "lower": 63.69973260960292,
+          "upper": 70.38183070448908
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "xhigh",
+          "tokens": 15281.38383838384,
+          "score": 71.60778228720214,
+          "lower": 68.36276662805611,
+          "upper": 74.81659305039031
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "max",
+          "tokens": 29893.57777777778,
+          "score": 75.30123626732386,
+          "lower": 72.20025440822285,
+          "upper": 78.3070142684786
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "low",
+          "tokens": 2717.1171717171715,
+          "score": 87.4250876116988,
+          "lower": 85.0670841974274,
+          "upper": 89.6795232711383
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "medium",
+          "tokens": 4684.991919191919,
+          "score": 89.67478318026153,
+          "lower": 87.53413585301433,
+          "upper": 91.7921844160831
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "high",
+          "tokens": 10136.8,
+          "score": 90.48792143807495,
+          "lower": 88.45719074719722,
+          "upper": 92.46464401207855
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "xhigh",
+          "tokens": 13985.960606060607,
+          "score": 91.04698362579747,
+          "lower": 89.01898057860404,
+          "upper": 92.96480631982936
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "max",
+          "tokens": 22904.651515151516,
+          "score": 91.7405528914094,
+          "lower": 89.88254183724771,
+          "upper": 93.54181823321046
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "xhigh",
+          "tokens": 13705.48585858586,
+          "score": 89.68190251625126,
+          "lower": 87.50394262492517,
+          "upper": 91.7323085248085
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "xhigh",
+          "tokens": 11355.09898989899,
+          "score": 71.02383889453216,
+          "lower": 67.37159045707668,
+          "upper": 74.66895667656071
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "low",
+          "tokens": 2726.1353535353537,
+          "score": 84.276639657118,
+          "lower": 81.39665829681343,
+          "upper": 86.98252796900542
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "medium",
+          "tokens": 4601.146464646465,
+          "score": 87.00066883934853,
+          "lower": 84.38138393850456,
+          "upper": 89.57072504719119
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "high",
+          "tokens": 9886.332323232324,
+          "score": 88.36133496432464,
+          "lower": 86.14749570632446,
+          "upper": 90.4247308276009
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "max",
+          "tokens": 20596.90404040404,
+          "score": 90.01891280360091,
+          "lower": 88.0103750475894,
+          "upper": 91.99212616066687
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "none",
+          "tokens": 1654.9383838383837,
+          "score": 65.8377461976363,
+          "lower": 62.212558599376635,
+          "upper": 69.46922391383484
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "low",
+          "tokens": 2043.8848484848486,
+          "score": 64.10888544497949,
+          "lower": 60.429412476282415,
+          "upper": 67.71594692669069
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "medium",
+          "tokens": 3645.5747474747477,
+          "score": 66.35071876069775,
+          "lower": 62.60117914078845,
+          "upper": 70.02529499212272
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "high",
+          "tokens": 6186.520202020202,
+          "score": 68.94070998311464,
+          "lower": 65.34673118243174,
+          "upper": 72.68731482713223
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "max",
+          "tokens": 33685.30808080808,
+          "score": 75.2527436113409,
+          "lower": 71.88294045491605,
+          "upper": 78.45417612580266
+        }
+      ]
+    },
+    "transform": [
+      {
+        "calculate": "{\"GPT-5.6 Luna\": \"GPT-5.6 Luna\", \"GPT-5.6 Terra\": \"GPT-5.6 Terra\", \"GPT-5.6 Sol\": \"GPT-5.6 Sol\", \"GPT-6 Luna\": \"GPT-6 Luna\", \"GPT-6 Sol\": \"GPT-6 Sol\", \"GPT-6 Astra\": \"GPT-6 Astra\", \"GPT-6.1 Sol\": \"GPT-6.1 Sol\", \"GPT-6.1 Terra\": \"GPT-6.1 Terra\"}[datum.model]",
+        "as": "modelLabel"
+      },
+      {
+        "calculate": "{\"none\": \"none\", \"low\": \"low\", \"medium\": \"medium\", \"high\": \"high\", \"xhigh\": \"xhigh\", \"max\": \"max\"}[datum.effort]",
+        "as": "effortLabel"
+      }
+    ],
+    "encoding": {
+      "x": {
+        "field": "tokens",
+        "type": "quantitative",
+        "title": "Average output tokens per response",
+        "scale": {
+          "domain": [
+            0,
+            80000
+          ],
+          "nice": false
+        },
+        "axis": {
+          "values": [
+            0,
+            20000,
+            40000,
+            60000,
+            80000
+          ],
+          "format": "~s"
+        }
+      },
+      "y": {
+        "field": "score",
+        "type": "quantitative",
+        "title": "Average credit (%)",
+        "scale": {
+          "domain": [
+            0,
+            100
+          ],
+          "nice": false,
+          "zero": true
+        },
+        "axis": {
+          "values": [
+            0,
+            25,
+            50,
+            75,
+            100
+          ]
+        }
+      },
+      "color": {
+        "field": "modelLabel",
+        "type": "nominal",
+        "scale": {
+          "domain": [
+            "GPT-5.6 Luna",
+            "GPT-5.6 Terra",
+            "GPT-5.6 Sol",
+            "GPT-6 Luna",
+            "GPT-6 Sol",
+            "GPT-6 Astra",
+            "GPT-6.1 Sol",
+            "GPT-6.1 Terra"
+          ],
+          "range": [
+            "light_orange",
+            "dark_red",
+            "red",
+            "light_blue",
+            "blue",
+            "dark_blue",
+            "green",
+            "dark_green"
+          ]
+        },
+        "legend": {
+          "title": null
+        }
+      }
+    },
+    "layer": [
+      {
+        "mark": {
+          "type": "line",
+          "point": false
+        },
+        "encoding": {
+          "detail": {
+            "field": "model"
+          },
+          "order": {
+            "field": "tokens",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "errorbar",
+          "ticks": {
+            "opacity": 0.35
+          },
+          "rule": {
+            "opacity": 0.35
+          },
+          "clip": true
+        },
+        "encoding": {
+          "y": {
+            "field": "lower",
+            "type": "quantitative"
+          },
+          "y2": {
+            "field": "upper"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "point",
+          "filled": true
+        },
+        "encoding": {
+          "shape": {
+            "field": "modelLabel",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "GPT-5.6 Luna",
+                "GPT-5.6 Terra",
+                "GPT-5.6 Sol",
+                "GPT-6 Luna",
+                "GPT-6 Sol",
+                "GPT-6 Astra",
+                "GPT-6.1 Sol",
+                "GPT-6.1 Terra"
+              ],
+              "range": [
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "circle",
+                "$1d1",
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "$1d2",
+                "M0,-1.45L0.383525,-0.527945L1.379095,-0.44805L0.6206,0.201695L0.85231,1.17305L0,0.6525L-0.85231,1.17305L-0.6206,0.201695L-1.379095,-0.44805L-0.383525,-0.527945Z",
+                "$1d3",
+                "circle"
+              ]
+            },
+            "legend": {
+              "title": null
+            }
+          },
+          "tooltip": [
+            {
+              "field": "modelLabel",
+              "title": "Model"
+            },
+            {
+              "field": "effortLabel",
+              "title": "Reasoning effort"
+            },
+            {
+              "field": "score",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Average credit (%)"
+            },
+            {
+              "field": "tokens",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "Average output tokens per response"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+    "title": {
+      "text": "Ranking and selection"
+    },
+    "data": {
+      "values": [
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "none",
+          "tokens": 1836.2777777777778,
+          "score": 29.646789307357064,
+          "lower": 24.121541835355302,
+          "upper": 35.339853789682756
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "low",
+          "tokens": 2572.2747474747475,
+          "score": 36.83495379520919,
+          "lower": 31.236789293769977,
+          "upper": 42.88680392377128
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "medium",
+          "tokens": 4385.821212121212,
+          "score": 39.532426286321524,
+          "lower": 33.57924737110766,
+          "upper": 45.45618261218048
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "high",
+          "tokens": 14079.226262626262,
+          "score": 43.08732006404059,
+          "lower": 36.984380899238275,
+          "upper": 49.56293053382888
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "xhigh",
+          "tokens": 28923.45656565657,
+          "score": 43.57925678622918,
+          "lower": 37.14185585869833,
+          "upper": 50.247750790831205
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "max",
+          "tokens": 53134.82828282828,
+          "score": 45.66000638068818,
+          "lower": 39.080313534994055,
+          "upper": 52.393321387900805
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "none",
+          "tokens": 2174.360606060606,
+          "score": 39.48734355033946,
+          "lower": 33.18243354331298,
+          "upper": 45.650076416128314
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "low",
+          "tokens": 4148.80101010101,
+          "score": 44.41596911066518,
+          "lower": 38.52613280790863,
+          "upper": 50.42238846999456
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "medium",
+          "tokens": 5396.251515151515,
+          "score": 44.14391888864257,
+          "lower": 37.734341158788155,
+          "upper": 50.5700927939007
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "high",
+          "tokens": 11268.549494949493,
+          "score": 47.79256448763473,
+          "lower": 41.371613045530985,
+          "upper": 54.06559384500397
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "xhigh",
+          "tokens": 26725.33131313131,
+          "score": 48.689907589442186,
+          "lower": 41.880333972098995,
+          "upper": 55.02357025994938
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "max",
+          "tokens": 63434.17272727272,
+          "score": 48.85288933655838,
+          "lower": 42.14035044787692,
+          "upper": 55.57272990112803
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "none",
+          "tokens": 2038.861616161616,
+          "score": 45.11494929926648,
+          "lower": 39.24525904551533,
+          "upper": 51.050807966618926
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "low",
+          "tokens": 3322.8949494949493,
+          "score": 48.776844119897696,
+          "lower": 42.72217746300655,
+          "upper": 54.712148610114994
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "medium",
+          "tokens": 6635.078787878789,
+          "score": 49.07655600007155,
+          "lower": 42.83577414618101,
+          "upper": 55.23879515786385
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "high",
+          "tokens": 13061.332323232322,
+          "score": 50.50485053547307,
+          "lower": 44.4565272877073,
+          "upper": 56.50449645831096
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "xhigh",
+          "tokens": 23508.516161616164,
+          "score": 50.006085493881045,
+          "lower": 43.8348234533969,
+          "upper": 56.16026582492808
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "max",
+          "tokens": 40968.819191919196,
+          "score": 50.80427670844146,
+          "lower": 44.691769423595126,
+          "upper": 56.80656859720059
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "none",
+          "tokens": 2420.2232323232324,
+          "score": 32.46666662643413,
+          "lower": 26.291642275823683,
+          "upper": 38.97104898465986
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "low",
+          "tokens": 2547.110101010101,
+          "score": 33.07583282309221,
+          "lower": 27.18470560920544,
+          "upper": 39.40786866558381
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "medium",
+          "tokens": 7368.39797979798,
+          "score": 42.37745580481563,
+          "lower": 35.92849688905307,
+          "upper": 48.78717031760689
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "high",
+          "tokens": 15292.69696969697,
+          "score": 44.53850717903874,
+          "lower": 37.65556385802473,
+          "upper": 51.440770514440004
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "xhigh",
+          "tokens": 24294.2898989899,
+          "score": 45.03442599242348,
+          "lower": 38.317216277256136,
+          "upper": 51.71442992197311
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "max",
+          "tokens": 62094.24343434343,
+          "score": 45.51144743120958,
+          "lower": 38.5665387476073,
+          "upper": 52.556384121696134
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "none",
+          "tokens": 1565.6858585858586,
+          "score": 43.93414752707355,
+          "lower": 37.6331720350248,
+          "upper": 50.21350179701102
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "low",
+          "tokens": 2552.0929292929295,
+          "score": 47.69499506739422,
+          "lower": 41.54401602448884,
+          "upper": 54.265775256003145
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "medium",
+          "tokens": 4907.530303030303,
+          "score": 48.7756996853723,
+          "lower": 42.161056004065905,
+          "upper": 55.23677998526064
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "high",
+          "tokens": 9159.574747474748,
+          "score": 49.5662155062959,
+          "lower": 42.83887952306501,
+          "upper": 56.065894655855
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "xhigh",
+          "tokens": 15281.38383838384,
+          "score": 50.74162297987122,
+          "lower": 44.39187509932743,
+          "upper": 56.89761687433178
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "max",
+          "tokens": 29893.57777777778,
+          "score": 51.62547765872304,
+          "lower": 45.347870962318986,
+          "upper": 58.02758046112076
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "low",
+          "tokens": 2717.1171717171715,
+          "score": 47.61284435464811,
+          "lower": 40.636405321599284,
+          "upper": 54.444290000955256
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "medium",
+          "tokens": 4684.991919191919,
+          "score": 49.15930907784726,
+          "lower": 42.40952664525246,
+          "upper": 55.98356979920026
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "high",
+          "tokens": 10136.8,
+          "score": 51.51862395200033,
+          "lower": 44.567606535458566,
+          "upper": 58.45936226314613
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "xhigh",
+          "tokens": 13985.960606060607,
+          "score": 50.4166988382179,
+          "lower": 43.76481629011468,
+          "upper": 57.032811401936726
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "max",
+          "tokens": 22904.651515151516,
+          "score": 50.44390982345526,
+          "lower": 43.43729365243753,
+          "upper": 57.05904078854126
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "xhigh",
+          "tokens": 13705.48585858586,
+          "score": 50.386072263380676,
+          "lower": 43.53323784552492,
+          "upper": 57.21982387991395
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "xhigh",
+          "tokens": 11355.09898989899,
+          "score": 51.78316039905447,
+          "lower": 45.03236059193287,
+          "upper": 58.6453939343196
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "low",
+          "tokens": 2726.1353535353537,
+          "score": 48.61262024580641,
+          "lower": 41.51741904586391,
+          "upper": 55.86810781541555
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "medium",
+          "tokens": 4601.146464646465,
+          "score": 50.03816492308402,
+          "lower": 43.00262307084952,
+          "upper": 56.486611003963446
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "high",
+          "tokens": 9886.332323232324,
+          "score": 50.75786419624884,
+          "lower": 44.272228693836006,
+          "upper": 57.24938424805133
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "max",
+          "tokens": 20596.90404040404,
+          "score": 50.64179528508862,
+          "lower": 44.171906779821036,
+          "upper": 57.43849981638569
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "none",
+          "tokens": 1654.9383838383837,
+          "score": 51.074157297631054,
+          "lower": 44.22585490800418,
+          "upper": 57.64970644604074
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "low",
+          "tokens": 2043.8848484848486,
+          "score": 51.744005579601634,
+          "lower": 45.33556914713503,
+          "upper": 57.8979407681481
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "medium",
+          "tokens": 3645.5747474747477,
+          "score": 50.221791494467595,
+          "lower": 43.82943811039156,
+          "upper": 56.63493027230997
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "high",
+          "tokens": 6186.520202020202,
+          "score": 52.11456890993136,
+          "lower": 45.220756125074345,
+          "upper": 58.5896614364316
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "max",
+          "tokens": 33685.30808080808,
+          "score": 52.08896664494008,
+          "lower": 45.63915936808278,
+          "upper": 58.77616189222653
+        }
+      ]
+    },
+    "transform": [
+      {
+        "calculate": "{\"GPT-5.6 Luna\": \"GPT-5.6 Luna\", \"GPT-5.6 Terra\": \"GPT-5.6 Terra\", \"GPT-5.6 Sol\": \"GPT-5.6 Sol\", \"GPT-6 Luna\": \"GPT-6 Luna\", \"GPT-6 Sol\": \"GPT-6 Sol\", \"GPT-6 Astra\": \"GPT-6 Astra\", \"GPT-6.1 Sol\": \"GPT-6.1 Sol\", \"GPT-6.1 Terra\": \"GPT-6.1 Terra\"}[datum.model]",
+        "as": "modelLabel"
+      },
+      {
+        "calculate": "{\"none\": \"none\", \"low\": \"low\", \"medium\": \"medium\", \"high\": \"high\", \"xhigh\": \"xhigh\", \"max\": \"max\"}[datum.effort]",
+        "as": "effortLabel"
+      }
+    ],
+    "encoding": {
+      "x": {
+        "field": "tokens",
+        "type": "quantitative",
+        "title": "Average output tokens per response",
+        "scale": {
+          "domain": [
+            0,
+            80000
+          ],
+          "nice": false
+        },
+        "axis": {
+          "values": [
+            0,
+            20000,
+            40000,
+            60000,
+            80000
+          ],
+          "format": "~s"
+        }
+      },
+      "y": {
+        "field": "score",
+        "type": "quantitative",
+        "title": "Average credit (%)",
+        "scale": {
+          "domain": [
+            15,
+            65
+          ],
+          "nice": false,
+          "zero": false
+        },
+        "axis": {
+          "values": [
+            15,
+            25,
+            35,
+            45,
+            55,
+            65
+          ]
+        }
+      },
+      "color": {
+        "field": "modelLabel",
+        "type": "nominal",
+        "scale": {
+          "domain": [
+            "GPT-5.6 Luna",
+            "GPT-5.6 Terra",
+            "GPT-5.6 Sol",
+            "GPT-6 Luna",
+            "GPT-6 Sol",
+            "GPT-6 Astra",
+            "GPT-6.1 Sol",
+            "GPT-6.1 Terra"
+          ],
+          "range": [
+            "light_orange",
+            "dark_red",
+            "red",
+            "light_blue",
+            "blue",
+            "dark_blue",
+            "green",
+            "dark_green"
+          ]
+        },
+        "legend": {
+          "title": null
+        }
+      }
+    },
+    "layer": [
+      {
+        "mark": {
+          "type": "line",
+          "point": false
+        },
+        "encoding": {
+          "detail": {
+            "field": "model"
+          },
+          "order": {
+            "field": "tokens",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "errorbar",
+          "ticks": {
+            "opacity": 0.35
+          },
+          "rule": {
+            "opacity": 0.35
+          },
+          "clip": true
+        },
+        "encoding": {
+          "y": {
+            "field": "lower",
+            "type": "quantitative"
+          },
+          "y2": {
+            "field": "upper"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "point",
+          "filled": true
+        },
+        "encoding": {
+          "shape": {
+            "field": "modelLabel",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "GPT-5.6 Luna",
+                "GPT-5.6 Terra",
+                "GPT-5.6 Sol",
+                "GPT-6 Luna",
+                "GPT-6 Sol",
+                "GPT-6 Astra",
+                "GPT-6.1 Sol",
+                "GPT-6.1 Terra"
+              ],
+              "range": [
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "circle",
+                "$1d5",
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "$1d6",
+                "M0,-1.45L0.383525,-0.527945L1.379095,-0.44805L0.6206,0.201695L0.85231,1.17305L0,0.6525L-0.85231,1.17305L-0.6206,0.201695L-1.379095,-0.44805L-0.383525,-0.527945Z",
+                "$1d7",
+                "circle"
+              ]
+            },
+            "legend": {
+              "title": null
+            }
+          },
+          "tooltip": [
+            {
+              "field": "modelLabel",
+              "title": "Model"
+            },
+            {
+              "field": "effortLabel",
+              "title": "Reasoning effort"
+            },
+            {
+              "field": "score",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Average credit (%)"
+            },
+            {
+              "field": "tokens",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "Average output tokens per response"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+    "title": {
+      "text": "Numerical prediction"
+    },
+    "data": {
+      "values": [
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "none",
+          "tokens": 1836.2777777777778,
+          "score": 31.644856795668296,
+          "lower": 22.74783663846608,
+          "upper": 41.76657339914487
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "low",
+          "tokens": 2572.2747474747475,
+          "score": 34.64096974205905,
+          "lower": 25.51204404668716,
+          "upper": 44.358395665605386
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "medium",
+          "tokens": 4385.821212121212,
+          "score": 35.17359550169899,
+          "lower": 25.692841034402907,
+          "upper": 45.36288459702157
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "high",
+          "tokens": 14079.226262626262,
+          "score": 36.585509705260655,
+          "lower": 26.42704718156444,
+          "upper": 47.37290407663109
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "xhigh",
+          "tokens": 28923.45656565657,
+          "score": 37.68998890444358,
+          "lower": 28.098333984192397,
+          "upper": 47.81491411360083
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "effort": "max",
+          "tokens": 53134.82828282828,
+          "score": 38.58669370049619,
+          "lower": 28.941610102064608,
+          "upper": 49.10863645923341
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "none",
+          "tokens": 2174.360606060606,
+          "score": 36.36456992359702,
+          "lower": 27.55362098051132,
+          "upper": 46.04889811758484
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "low",
+          "tokens": 4148.80101010101,
+          "score": 37.171582117898375,
+          "lower": 27.968233523226026,
+          "upper": 47.07788597646646
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "medium",
+          "tokens": 5396.251515151515,
+          "score": 38.458623148974894,
+          "lower": 29.422870182285138,
+          "upper": 48.352266575873955
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "high",
+          "tokens": 11268.549494949493,
+          "score": 39.08692104232827,
+          "lower": 29.510537081793192,
+          "upper": 49.265300972998936
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "xhigh",
+          "tokens": 26725.33131313131,
+          "score": 40.90395107633257,
+          "lower": 31.81911026804259,
+          "upper": 50.45630037328911
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "effort": "max",
+          "tokens": 63434.17272727272,
+          "score": 41.7537923519304,
+          "lower": 32.991485050843146,
+          "upper": 51.16218711795704
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "none",
+          "tokens": 2038.861616161616,
+          "score": 39.58411009181732,
+          "lower": 30.797888532477995,
+          "upper": 48.82462248824299
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "low",
+          "tokens": 3322.8949494949493,
+          "score": 38.63484037591426,
+          "lower": 28.999806113038485,
+          "upper": 49.05536913816761
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "medium",
+          "tokens": 6635.078787878789,
+          "score": 40.725312131598734,
+          "lower": 31.430643522997414,
+          "upper": 50.345511123029716
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "high",
+          "tokens": 13061.332323232322,
+          "score": 42.60370617255024,
+          "lower": 34.1353268489716,
+          "upper": 51.97559183444325
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "xhigh",
+          "tokens": 23508.516161616164,
+          "score": 42.850864630545246,
+          "lower": 33.59605029332127,
+          "upper": 52.637119915581124
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "effort": "max",
+          "tokens": 40968.819191919196,
+          "score": 44.46209843623455,
+          "lower": 34.943549513006836,
+          "upper": 54.4714126979439
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "none",
+          "tokens": 2420.2232323232324,
+          "score": 31.17623807633776,
+          "lower": 22.792582242377442,
+          "upper": 40.91920157911478
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "low",
+          "tokens": 2547.110101010101,
+          "score": 27.333772318594562,
+          "lower": 18.517108361270942,
+          "upper": 37.95681083055083
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "medium",
+          "tokens": 7368.39797979798,
+          "score": 32.482734828636815,
+          "lower": 22.998638149346398,
+          "upper": 43.4005407244468
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "high",
+          "tokens": 15292.69696969697,
+          "score": 36.674534491660935,
+          "lower": 27.526868264883902,
+          "upper": 46.55956034530621
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "xhigh",
+          "tokens": 24294.2898989899,
+          "score": 37.85068691637217,
+          "lower": 28.268410979917046,
+          "upper": 48.047004557187186
+        },
+        {
+          "model": "GPT-6 Luna",
+          "effort": "max",
+          "tokens": 62094.24343434343,
+          "score": 39.99464482180413,
+          "lower": 29.96129923399374,
+          "upper": 50.47087567950764
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "none",
+          "tokens": 1565.6858585858586,
+          "score": 43.52578141364163,
+          "lower": 35.266132257277754,
+          "upper": 52.366222606086964
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "low",
+          "tokens": 2552.0929292929295,
+          "score": 42.5903085088781,
+          "lower": 33.50906479302197,
+          "upper": 52.35774966570621
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "medium",
+          "tokens": 4907.530303030303,
+          "score": 44.57492078556252,
+          "lower": 35.13635632650628,
+          "upper": 54.3062984743016
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "high",
+          "tokens": 9159.574747474748,
+          "score": 45.04568040436149,
+          "lower": 35.818918471433,
+          "upper": 55.190446914367264
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "xhigh",
+          "tokens": 15281.38383838384,
+          "score": 43.499357829201344,
+          "lower": 33.744077314582846,
+          "upper": 52.96520093189236
+        },
+        {
+          "model": "GPT-6 Sol",
+          "effort": "max",
+          "tokens": 29893.57777777778,
+          "score": 45.08443477540796,
+          "lower": 34.89134183180197,
+          "upper": 55.19039804823716
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "low",
+          "tokens": 2717.1171717171715,
+          "score": 44.95297105707576,
+          "lower": 35.21400406127545,
+          "upper": 54.2917202267889
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "medium",
+          "tokens": 4684.991919191919,
+          "score": 45.36802314629809,
+          "lower": 35.57599623277056,
+          "upper": 55.139570045043776
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "high",
+          "tokens": 10136.8,
+          "score": 45.36417727725915,
+          "lower": 35.26414998335288,
+          "upper": 55.60962393964894
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "xhigh",
+          "tokens": 13985.960606060607,
+          "score": 47.015526044364464,
+          "lower": 37.115813286486556,
+          "upper": 56.94657064731625
+        },
+        {
+          "model": "GPT-6 Astra",
+          "effort": "max",
+          "tokens": 22904.651515151516,
+          "score": 47.571637966857445,
+          "lower": 38.08407448672072,
+          "upper": 57.321450367136485
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "xhigh",
+          "tokens": 13705.48585858586,
+          "score": 45.78540785607317,
+          "lower": 35.84470759955255,
+          "upper": 55.630811204721
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "xhigh",
+          "tokens": 11355.09898989899,
+          "score": 44.834760845144366,
+          "lower": 35.368819507197706,
+          "upper": 54.598271171444914
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "low",
+          "tokens": 2726.1353535353537,
+          "score": 45.60333372382562,
+          "lower": 35.13787954451972,
+          "upper": 55.71666471232969
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "medium",
+          "tokens": 4601.146464646465,
+          "score": 45.502811243459526,
+          "lower": 35.22395435937902,
+          "upper": 55.748518145196854
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "high",
+          "tokens": 9886.332323232324,
+          "score": 44.73351321862775,
+          "lower": 34.42706489587307,
+          "upper": 55.04797944732465
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "effort": "max",
+          "tokens": 20596.90404040404,
+          "score": 46.76273198835029,
+          "lower": 37.3807386554794,
+          "upper": 56.75942449880566
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "none",
+          "tokens": 1654.9383838383837,
+          "score": 40.48418042319615,
+          "lower": 30.480786060024666,
+          "upper": 50.964269433238115
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "low",
+          "tokens": 2043.8848484848486,
+          "score": 40.582778584409155,
+          "lower": 30.294820111254474,
+          "upper": 51.06138558608701
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "medium",
+          "tokens": 3645.5747474747477,
+          "score": 41.69410423659635,
+          "lower": 31.38470791411815,
+          "upper": 52.19482007878437
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "high",
+          "tokens": 6186.520202020202,
+          "score": 42.20111363879312,
+          "lower": 31.92916238665992,
+          "upper": 52.677595783283635
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "effort": "max",
+          "tokens": 33685.30808080808,
+          "score": 45.54921842784429,
+          "lower": 35.61426154430926,
+          "upper": 55.951456053338966
+        }
+      ]
+    },
+    "transform": [
+      {
+        "calculate": "{\"GPT-5.6 Luna\": \"GPT-5.6 Luna\", \"GPT-5.6 Terra\": \"GPT-5.6 Terra\", \"GPT-5.6 Sol\": \"GPT-5.6 Sol\", \"GPT-6 Luna\": \"GPT-6 Luna\", \"GPT-6 Sol\": \"GPT-6 Sol\", \"GPT-6 Astra\": \"GPT-6 Astra\", \"GPT-6.1 Sol\": \"GPT-6.1 Sol\", \"GPT-6.1 Terra\": \"GPT-6.1 Terra\"}[datum.model]",
+        "as": "modelLabel"
+      },
+      {
+        "calculate": "{\"none\": \"none\", \"low\": \"low\", \"medium\": \"medium\", \"high\": \"high\", \"xhigh\": \"xhigh\", \"max\": \"max\"}[datum.effort]",
+        "as": "effortLabel"
+      }
+    ],
+    "encoding": {
+      "x": {
+        "field": "tokens",
+        "type": "quantitative",
+        "title": "Average output tokens per response",
+        "scale": {
+          "domain": [
+            0,
+            80000
+          ],
+          "nice": false
+        },
+        "axis": {
+          "values": [
+            0,
+            20000,
+            40000,
+            60000,
+            80000
+          ],
+          "format": "~s"
+        }
+      },
+      "y": {
+        "field": "score",
+        "type": "quantitative",
+        "title": "Average credit (%)",
+        "scale": {
+          "domain": [
+            15,
+            65
+          ],
+          "nice": false,
+          "zero": false
+        },
+        "axis": {
+          "values": [
+            15,
+            25,
+            35,
+            45,
+            55,
+            65
+          ]
+        }
+      },
+      "color": {
+        "field": "modelLabel",
+        "type": "nominal",
+        "scale": {
+          "domain": [
+            "GPT-5.6 Luna",
+            "GPT-5.6 Terra",
+            "GPT-5.6 Sol",
+            "GPT-6 Luna",
+            "GPT-6 Sol",
+            "GPT-6 Astra",
+            "GPT-6.1 Sol",
+            "GPT-6.1 Terra"
+          ],
+          "range": [
+            "light_orange",
+            "dark_red",
+            "red",
+            "light_blue",
+            "blue",
+            "dark_blue",
+            "green",
+            "dark_green"
+          ]
+        },
+        "legend": {
+          "title": null
+        }
+      }
+    },
+    "layer": [
+      {
+        "mark": {
+          "type": "line",
+          "point": false
+        },
+        "encoding": {
+          "detail": {
+            "field": "model"
+          },
+          "order": {
+            "field": "tokens",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "errorbar",
+          "ticks": {
+            "opacity": 0.35
+          },
+          "rule": {
+            "opacity": 0.35
+          },
+          "clip": true
+        },
+        "encoding": {
+          "y": {
+            "field": "lower",
+            "type": "quantitative"
+          },
+          "y2": {
+            "field": "upper"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "point",
+          "filled": true
+        },
+        "encoding": {
+          "shape": {
+            "field": "modelLabel",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "GPT-5.6 Luna",
+                "GPT-5.6 Terra",
+                "GPT-5.6 Sol",
+                "GPT-6 Luna",
+                "GPT-6 Sol",
+                "GPT-6 Astra",
+                "GPT-6.1 Sol",
+                "GPT-6.1 Terra"
+              ],
+              "range": [
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "circle",
+                "$1d9",
+                "M0.336237,-1.171557A1.07,1.07 -25 1,0 1.113854,0.49605A0.82,0.96 -25 0,1 0.336237,-1.171557Z",
+                "$1da",
+                "M0,-1.45L0.383525,-0.527945L1.379095,-0.44805L0.6206,0.201695L0.85231,1.17305L0,0.6525L-0.85231,1.17305L-0.6206,0.201695L-1.379095,-0.44805L-0.383525,-0.527945Z",
+                "$1db",
+                "circle"
+              ]
+            },
+            "legend": {
+              "title": null
+            }
+          },
+          "tooltip": [
+            {
+              "field": "modelLabel",
+              "title": "Model"
+            },
+            {
+              "field": "effortLabel",
+              "title": "Reasoning effort"
+            },
+            {
+              "field": "score",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Average credit (%)"
+            },
+            {
+              "field": "tokens",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "Average output tokens per response"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

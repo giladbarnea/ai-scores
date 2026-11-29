@@ -8,7 +8,7 @@
   click("level-max");
   click("x-effort");
   await settle();
-  const plot = document.querySelector('.panel > .plot[data-metric="aa-intelligence-index"]');
+  const plot = document.querySelector('.panel > .plot[data-metric="aa-intelligence-index-v5-0-2"]');
   const [low, high] = plot.dataset.xLimits.split(",").map(Number);
   assert(low > 3 && high < 5, `Max-only must use one column, not retain low–xhigh: ${low}–${high}`);
   const ticks = [...plot.querySelectorAll(".effort-axis text, .fitted-effort-axis text")]

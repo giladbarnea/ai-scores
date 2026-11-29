@@ -12,7 +12,7 @@
     assert(selected(models) === wantedModels, `A shared URL did not restore its models: ${selected(models)}`);
     assert(selected(levels) === wantedLevels, `A shared URL did not restore its levels: ${selected(levels)}`);
     assert(document.getElementById("x-cost").checked, "A shared Cost URL opened in effort mode");
-    const plot = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
+    const plot = document.querySelector('.plot[data-metric="aa-intelligence-index-v5-0-2"]');
     const points = [...plot.querySelectorAll(".marker")].filter(node => getComputedStyle(node).display !== "none");
     assert(points.length === 4, `The shared two-model, two-level view must show four AA Index points, got ${points.length}`);
   }

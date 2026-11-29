@@ -12,7 +12,7 @@
   document.querySelector('label[for="level-max"]').click();
   document.querySelector('label[for="x-cost"]').click();
   await settle();
-  const plot = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
+  const plot = document.querySelector('.plot[data-metric="aa-intelligence-index-v5-0-2"]');
   const box = plot.getBoundingClientRect();
   const drag = (start, end) => {
     for (const [type, coordinates] of [["pointerdown", start], ["pointermove", end], ["pointerup", end]]) {

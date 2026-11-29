@@ -35,7 +35,7 @@ class ChartCoverageTests(unittest.TestCase):
     def test_dense_elo_chart_renders_with_the_full_model_name_column(self) -> None:
         metric = next(metric for metric in charts.CURVES if metric.name == "AA-Briefcase")
         rendered = charts.plot_html(metric, charts.LAYOUTS[0], "effort")
-        self.assertIn("1469", rendered, "A crowded nearest-score label must find a farther placement, not abort the build")
+        self.assertIn("1812", rendered, "A crowded nearest-score label must find a farther placement, not abort the build")
 
     def test_compact_curve_labels_include_static_icons_and_preserve_full_tooltips(self) -> None:
         metric = next(metric for metric in charts.CURVES if metric.name == "AA Intelligence Index")
@@ -70,11 +70,16 @@ class ChartCoverageTests(unittest.TestCase):
                 rows = list(csv.DictReader(file))
         matches = [row for row in rows if row["metric"] == "Vals Index" and row["model"] == "GPT-6 Astra" and row["measure"] == "score"]
         self.assertEqual(len(matches), 1, "The Vals bar must also be present in the downloadable data")
-        self.assertEqual(float(matches[0]["max"]), 65.02)
+        self.assertEqual(float(matches[0]["max"]), 63.55)
         self.assertTrue(all(matches[0][level] == "" for level in ["low", "medium", "high", "xhigh"]))
 
     def test_every_supported_snapshot_point_is_available_to_the_page(self) -> None:
         snapshot = json.loads((Path(__file__).parent / "sources/gpt62.json").read_text())
+        refresh = json.loads((Path(__file__).parent / "sources/backfill-2026-11-29/approved.json").read_text())
+        for point in refresh:
+            values = snapshot["scores"].get(point["chart"], {}).get(point["model"])
+            if values is not None:
+                values[charts.EFFORT_LEVELS.index(point["effort"])] = point["score"]
         data = charts.chart_data()
         model_names = {model["slug"]: model["name"] for model in data["models"]}
         metrics = {metric["name"]: metric for metric in data["metrics"].values()}
@@ -214,6 +219,53 @@ class ChartCoverageTests(unittest.TestCase):
                 self.assertTrue(name in metrics, f"Stored historical version {name} must remain available")
                 self.assertEqual(metrics[name].scores[charts.GPT_6_ASTRA], values)
         self.assertEqual(metrics["CritPt v1"].costs[charts.GPT_6_ASTRA][0], 0.145)
+
+    def test_refresh_keeps_new_versions_separate_and_full_evaluation_costs_intact(self) -> None:
+        data = charts.chart_data()
+        metrics = data["metrics"]
+        current = metrics.get("aa-intelligence-index-v5-0-2")
+        self.assertIsNotNone(current, "The Nov 29 index must not overwrite the stored v5.0.1 scores")
+        self.assertEqual(current["scores"]["gemini-4-neon"], [44.1, 54.9, 59.8, 61.5, None])
+        self.assertEqual(metrics["aa-intelligence-index"]["scores"]["gemini-4-neon"],
+                         [44.1, 54.9, 59.6, 61.4, None])
+        adapter = metrics["arc-agi-3-provider-adapter"]
+        self.assertEqual(adapter["scores"]["gpt-6-2-astra"][3], 100.0)
+        self.assertAlmostEqual(adapter["costs"]["gpt-6-2-astra"][3], 4112.399250400001)
+        self.assertIn("whole evaluation", adapter["costUnit"], "ARC3 dollars are not per-task costs")
+        families = {family["name"]: family for family in data["versions"]}
+        self.assertEqual([version["label"] for version in families["Vibe Code Bench"]["versions"]],
+                         ["1.1.1", "1.1"])
+        self.assertTrue({"arc-agi-2", "arc-agi-3-standard", "arc-agi-3-provider-adapter"} <= metrics.keys())
+
+    def test_every_approved_refresh_point_round_trips_through_csv(self) -> None:
+        approved = json.loads((Path(__file__).parent / "sources/backfill-2026-11-29/approved.json").read_text())
+        with tempfile.TemporaryDirectory() as directory:
+            destination = Path(directory) / "data.csv"
+            charts.write_table(destination)
+            with destination.open() as file:
+                rows = {(row["metric"], row["model"], row["measure"]): row for row in csv.DictReader(file)}
+        for point in approved:
+            with self.subTest(chart=point["chart"], model=point["model"], effort=point["effort"]):
+                score = rows[(point["chart"], point["model"], "score")]
+                column = point["effort"] if point["effort"] in charts.EFFORT_LEVELS else "reported_score"
+                self.assertEqual(float(score[column]), point["score"], "Approved source scores must survive the CSV export")
+                if point["cost"] is not None:
+                    cost = rows[(point["chart"], point["model"], "cost_usd")]
+                    self.assertEqual(float(cost[column]), point["cost"], "Approved costs must stay at their actual effort")
+
+    def test_refresh_exports_selected_headlines_without_component_charts(self) -> None:
+        names = {metric.name for metric in [*charts.CURVES, *charts.REPORTED]}
+        self.assertTrue({"MedChemBench", "GDPx v1.0", "SAGE v1.1", "AA Cyber Index",
+                         "Humanity's First Exam v1 (paper)", "Humanity's First Exam v1 (Kaggle Harbor)"} <= names)
+        self.assertFalse(any("Siren" in name or "MedChemBench —" in name for name in names))
+        self.assertNotIn("CyberGym-E2E-AA", names, "Cyber component scores stay in the source snapshot")
+        self.assertEqual(charts.FOOTNOTES["Aggregates"],
+                         "Scores checked on 29 November 2026. Gaps mean no score, not zero. "
+                         "Costs are point estimates: they ignore statistical uncertainty and harness differences.")
+        standard = charts.chart_data()["metrics"]["arc-agi-3-standard"]
+        self.assertIn("Fable max hit the 12-hour limit on 28 of 55 games", standard["unit"])
+        self.assertNotIn("HFE paper", charts.FOOTNOTES["Intelligence & knowledge"],
+                         "Run caveats belong on their charts, not in a repeated section note")
 
     def test_csv_preserves_scores_with_an_unspecified_effort(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

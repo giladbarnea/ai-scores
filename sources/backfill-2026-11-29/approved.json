@@ -1,0 +1,5078 @@
+[
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 16.4,
+    "cost": 88.2,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 11.9,
+    "cost": 51.9,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 9.6,
+    "cost": 54.5,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 8.4,
+    "cost": 9.8,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 8.2,
+    "cost": 45.3,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 10.9,
+    "cost": 16.3,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 19.3,
+    "cost": 46.8,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 11.5,
+    "cost": 9.22,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "GDPx v1.0",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 10.1,
+    "cost": 29.0,
+    "source_benchmark": "GDPx"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 33.3,
+    "cost": 95.42,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 27.4,
+    "cost": 26.95,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 27.4,
+    "cost": 65.08,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 26.8,
+    "cost": 11.84,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 23.2,
+    "cost": 9.95,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 23.2,
+    "cost": 26.91,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 21.4,
+    "cost": 2.89,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 19.6,
+    "cost": 19.21,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 19.6,
+    "cost": 5.33,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "FrontierPhysics (BenchFlow)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 19,
+    "cost": 9.88,
+    "source_benchmark": "FrontierPhysics (BenchFlow)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 59.7,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "GPT-6 Astra",
+    "effort": "medium",
+    "score": 63.7,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 64.0,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 58.0,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 61.7,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 60.3,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 60.3,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 65.0,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 63.7,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 62.0,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 59.7,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 58.3,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Opus 5.5",
+    "effort": "low",
+    "score": 41.7,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Opus 5.5",
+    "effort": "medium",
+    "score": 52.3,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Opus 5.5",
+    "effort": "high",
+    "score": 54.0,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 29.7,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Sonnet 5.5",
+    "effort": "medium",
+    "score": 35.3,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "ShellBench v1 (OpenClaw)",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 47.3,
+    "cost": null,
+    "source_benchmark": "ShellBench (paper; OpenClaw)"
+  },
+  {
+    "lane": "scout",
+    "chart": "SAGE v1.1",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 91.3,
+    "cost": 0.283,
+    "source_benchmark": "SAGE"
+  },
+  {
+    "lane": "scout",
+    "chart": "SAGE v1.1",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 90.49,
+    "cost": 0.0827,
+    "source_benchmark": "SAGE"
+  },
+  {
+    "lane": "scout",
+    "chart": "SAGE v1.1",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 88.03,
+    "cost": 0.16,
+    "source_benchmark": "SAGE"
+  },
+  {
+    "lane": "scout",
+    "chart": "Autoform-Hard v0.2",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 87.5,
+    "cost": 15.2,
+    "source_benchmark": "Autoform-Hard"
+  },
+  {
+    "lane": "scout",
+    "chart": "Autoform-Hard v0.2",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 85.71,
+    "cost": 23.2,
+    "source_benchmark": "Autoform-Hard"
+  },
+  {
+    "lane": "scout",
+    "chart": "Autoform-Hard v0.2",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 85.71,
+    "cost": 8.09,
+    "source_benchmark": "Autoform-Hard"
+  },
+  {
+    "lane": "scout",
+    "chart": "Autoform-Hard v0.2",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 71.43,
+    "cost": 12.4,
+    "source_benchmark": "Autoform-Hard"
+  },
+  {
+    "lane": "scout",
+    "chart": "Autoform-Hard v0.2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 64.29,
+    "cost": 23.3,
+    "source_benchmark": "Autoform-Hard"
+  },
+  {
+    "lane": "scout",
+    "chart": "Financial Coaching Bench v1",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 76.16,
+    "cost": 1.63,
+    "source_benchmark": "Financial Coaching Bench"
+  },
+  {
+    "lane": "scout",
+    "chart": "Financial Coaching Bench v1",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 74.94,
+    "cost": 0.803,
+    "source_benchmark": "Financial Coaching Bench"
+  },
+  {
+    "lane": "scout",
+    "chart": "Financial Coaching Bench v1",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 68.55,
+    "cost": 0.295,
+    "source_benchmark": "Financial Coaching Bench"
+  },
+  {
+    "lane": "scout",
+    "chart": "Financial Coaching Bench v1",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 67.53,
+    "cost": 1.72,
+    "source_benchmark": "Financial Coaching Bench"
+  },
+  {
+    "lane": "scout",
+    "chart": "Immigration v1",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 73.98,
+    "cost": 0.639,
+    "source_benchmark": "Immigration"
+  },
+  {
+    "lane": "scout",
+    "chart": "Immigration v1",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 72.14,
+    "cost": 2.16,
+    "source_benchmark": "Immigration"
+  },
+  {
+    "lane": "scout",
+    "chart": "Immigration v1",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 68.96,
+    "cost": 1.16,
+    "source_benchmark": "Immigration"
+  },
+  {
+    "lane": "scout",
+    "chart": "Immigration v1",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 67.81,
+    "cost": 0.232,
+    "source_benchmark": "Immigration"
+  },
+  {
+    "lane": "scout",
+    "chart": "Immigration v1",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 67.69,
+    "cost": 1.37,
+    "source_benchmark": "Immigration"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 72.60758679144413,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6 Astra",
+    "effort": "medium",
+    "score": 80.01864643423391,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 83.13600579452111,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 83.33207164407361,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 83.83391044069884,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 81.99267990500879,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 69.15967006033388,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 76.74338810504219,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 81.08993822394247,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 82.89176943066522,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 78.37,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 80.01,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 82.99,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 84.51,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "MedChemBench",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 85.6,
+    "cost": null,
+    "source_benchmark": "MedChemBench"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 92.4,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 74.3,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 86.9,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 68.7,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 85.8,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 86.8,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 83.4,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 80.9,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 80.5,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 63.1,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 79.1,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 67.5,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 73.7,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 65.5,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 68.9,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 70.2,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 67.6,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 35.3,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 63.0,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (paper)",
+    "model": "Opus 5.5",
+    "effort": "low",
+    "score": 61.1,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 90.68627450980392,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 87.51633986928104,
+    "cost": null,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 85.63725490196079,
+    "cost": 158.544723,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 84.00326797385621,
+    "cost": 78.813083,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 81.73202614379085,
+    "cost": 15.8469235,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 79.18300653594771,
+    "cost": 224.35427,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 70.51742919389979,
+    "cost": 67.188855,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 70.03267973856208,
+    "cost": 388.801084,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "labs",
+    "chart": "Humanity's First Exam v1 (Kaggle Harbor)",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 65.64814814814814,
+    "cost": 233.092558,
+    "source_benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 92.5,
+    "cost": 1.26,
+    "source_benchmark": "ARC-AGI-2"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 90.0,
+    "cost": 0.459,
+    "source_benchmark": "ARC-AGI-2"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "medium",
+    "score": 89.2,
+    "cost": 0.284,
+    "source_benchmark": "ARC-AGI-2"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 65.8,
+    "cost": 0.142,
+    "source_benchmark": "ARC-AGI-2"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-2",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 90.8,
+    "cost": 0.873,
+    "source_benchmark": "ARC-AGI-2"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-2",
+    "model": "Gemini 4 Neon",
+    "effort": "medium",
+    "score": 93.8,
+    "cost": 0.554,
+    "source_benchmark": "ARC-AGI-2"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-2",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 93.8,
+    "cost": 0.322,
+    "source_benchmark": "ARC-AGI-2"
+  },
+  {
+    "lane": "boards",
+    "chart": "EnterpriseBench: CoreCraft Agents",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 80.5,
+    "cost": null,
+    "source_benchmark": "EnterpriseBench: CoreCraft Agents"
+  },
+  {
+    "lane": "boards",
+    "chart": "EnterpriseBench: CoreCraft Agents",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 77.4,
+    "cost": null,
+    "source_benchmark": "EnterpriseBench: CoreCraft Agents"
+  },
+  {
+    "lane": "boards",
+    "chart": "EnterpriseBench: CoreCraft Agents",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 68.2,
+    "cost": null,
+    "source_benchmark": "EnterpriseBench: CoreCraft Agents"
+  },
+  {
+    "lane": "boards",
+    "chart": "EnterpriseBench: CoreCraft Agents",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 43.6,
+    "cost": null,
+    "source_benchmark": "EnterpriseBench: CoreCraft Agents"
+  },
+  {
+    "lane": "boards",
+    "chart": "EnterpriseBench: CoreCraft Agents",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 36.4,
+    "cost": null,
+    "source_benchmark": "EnterpriseBench: CoreCraft Agents"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Finance Index v1",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 57.9,
+    "cost": 6.23,
+    "source_benchmark": "Vals Finance Index v1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 70.06,
+    "cost": 17.9,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 69.45,
+    "cost": 16.2,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 69.23,
+    "cost": 7.4,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 68.83,
+    "cost": 10.5,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 68.7,
+    "cost": 24.8,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 67.07,
+    "cost": 7.75,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 66.36,
+    "cost": 10.7,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 65.07,
+    "cost": 3.18,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 63.55,
+    "cost": 21.3,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Index",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 62.26,
+    "cost": 3.61,
+    "source_benchmark": "Vals Index"
+  },
+  {
+    "lane": "boards",
+    "chart": "Tax Agent Bench v1",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 24.33,
+    "cost": 7.9,
+    "source_benchmark": "Tax Agent Bench v1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vals Legal Index v1",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 69.83,
+    "cost": 9.35,
+    "source_benchmark": "Vals Legal Index v1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 83.52,
+    "cost": 22.1,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 80.88,
+    "cost": 19.7,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 80.23,
+    "cost": 6.76,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 79.48,
+    "cost": 3.23,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 78.57,
+    "cost": 7.92,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 78.49,
+    "cost": 35.8,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 77.53,
+    "cost": 38.5,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 76.16,
+    "cost": 4.55,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 75.77,
+    "cost": 8.25,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Vibe Code Bench v1.1.1",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 75.1,
+    "cost": 6.23,
+    "source_benchmark": "Vibe Code Bench v1.1.1"
+  },
+  {
+    "lane": "boards",
+    "chart": "Terminal-Bench 4.1 (provider agents)",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 61.2,
+    "cost": 5.82,
+    "source_benchmark": "Terminal-Bench 4.1 (native provider agents)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 62.71280210060628,
+    "cost": 26097.501720000007,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 59.342954091460555,
+    "cost": 37317.38768,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 54.81905163612231,
+    "cost": 40704.722830000006,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6 Astra",
+    "effort": "medium",
+    "score": 38.58757449733784,
+    "cost": 48090.34598999999,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 17.452190401133805,
+    "cost": 38166.47030000001,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 98.55074288592294,
+    "cost": 17331.95327,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 98.44155844155843,
+    "cost": 18147.19112,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 99.94571232125699,
+    "cost": 18816.63138,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6 Astra",
+    "effort": "medium",
+    "score": 98.43861309255745,
+    "cost": 19284.776630000004,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 98.02838165829648,
+    "cost": 21297.92231,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 52.72904006820879,
+    "cost": 7632.480056,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 39.92932040733721,
+    "cost": 9104.425822,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 26.717284844257062,
+    "cost": 9757.61782,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 10.568764673656194,
+    "cost": 7369.782166,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 3.9243846587314177,
+    "cost": 7110.559762,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 96.17739071933946,
+    "cost": 3816.796008,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 96.37493342875182,
+    "cost": 4360.206418,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 94.99362560053225,
+    "cost": 5403.981038,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 91.02346102095301,
+    "cost": 5834.913158,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 82.7870673049169,
+    "cost": 6622.199092,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 24.310408006681435,
+    "cost": 7394.466286,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 1.203076515291301,
+    "cost": 5487.227968,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Sonnet 5.5",
+    "effort": "medium",
+    "score": 0.3961083341784243,
+    "cost": 4839.68249,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 0.4047513036164488,
+    "cost": 4756.680228,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 72.44170308802806,
+    "cost": 8169.902276,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 35.47664601535195,
+    "cost": 10244.13243,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Sonnet 5.5",
+    "effort": "medium",
+    "score": 4.887554909249332,
+    "cost": 5250.163516,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 0.6244567651378714,
+    "cost": 4796.883118,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 65.66315458367342,
+    "cost": 17140.981048,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 81.16735755134872,
+    "cost": 21948.827296,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 79.26322871141723,
+    "cost": 25173.93652,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 73.3178737634262,
+    "cost": 29034.482504,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 51.99995610096355,
+    "cost": 34906.927208,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 94.902914154632,
+    "cost": 17875.843416,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 97.26502218429086,
+    "cost": 18251.683872,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 97.7223543562379,
+    "cost": 18624.910248,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 96.78799198029346,
+    "cost": 21662.29024,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 92.3112612287421,
+    "cost": 27377.330144,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 63.85513762054875,
+    "cost": 7179.739444,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 65.12438170484839,
+    "cost": 7244.278346,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 96.8534347820933,
+    "cost": 4350.030428,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 99.08609363503959,
+    "cost": 4559.504952,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 97.67564591258025,
+    "cost": 4350.873732,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 70.30613806710849,
+    "cost": 24168.9116528,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 56.51331665739736,
+    "cost": 27866.8349092,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 57.99685677649193,
+    "cost": 29334.1386152,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 44.00424706195825,
+    "cost": 27556.6512736,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 38.73455817027813,
+    "cost": 28620.8817984,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 99.80414425292128,
+    "cost": 4106.9577648,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 100,
+    "cost": 4112.399250400001,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 99.79754933183767,
+    "cost": 3878.2227588000005,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 97.79171387477072,
+    "cost": 4848.1211724,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 95.09489790948221,
+    "cost": 7402.799616800001,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 54.926689097557755,
+    "cost": 5466.2136358,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 40.1228976754005,
+    "cost": 7326.4015019,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 31.106769205634745,
+    "cost": 8566.1911515,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 22.051606320371118,
+    "cost": 7949.0243403,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Standard)",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 8.167696285954355,
+    "cost": 6392.8520165,
+    "source_benchmark": "ARC-AGI-3 (Standard)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 98.20880465421105,
+    "cost": 1494.1886092000002,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 97.3711845954669,
+    "cost": 1486.5812256000002,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 90.06104570787178,
+    "cost": 1747.7058142000003,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 84.75988070307785,
+    "cost": 2189.6401962000004,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "ARC-AGI-3 (Provider Adapter)",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 54.41425541900783,
+    "cost": 2182.4362217000003,
+    "source_benchmark": "ARC-AGI-3 (Provider Adapter)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 47.4,
+    "cost": 4.44,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 62.3,
+    "cost": 18.6,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 76.1,
+    "cost": 81.0,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "Opus 5.5",
+    "effort": "low",
+    "score": 56.5,
+    "cost": 23.5,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "Opus 5.5",
+    "effort": "high",
+    "score": 75.9,
+    "cost": 59.1,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 77.6,
+    "cost": 87.5,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 72.9,
+    "cost": 15.3,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 76.5,
+    "cost": 22.2,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 76.9,
+    "cost": 23.5,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 77.9,
+    "cost": 25.5,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 82.1,
+    "cost": 39.5,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 81.2,
+    "cost": 88.4,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "boards",
+    "chart": "Code Migration v1.1 (Vals reasoning study)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 80.8,
+    "cost": 138.0,
+    "source_benchmark": "Code Migration v1.1 (Vals reasoning study)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Code2Video-AA",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 1369.3,
+    "cost": 0.315,
+    "source_benchmark": "Code2Video-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 54.7,
+    "cost": 1120.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 56.6,
+    "cost": 1.82,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 16.1,
+    "cost": 2.72,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 1556,
+    "cost": 2.31,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 47.0,
+    "cost": 1.41,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 52.4,
+    "cost": 718.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 1562,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 53.5,
+    "cost": 1.03,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 1508,
+    "cost": 1.04,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 44.5,
+    "cost": 0.832,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 50.3,
+    "cost": 573.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 1522,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 51.0,
+    "cost": 0.828,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 1471,
+    "cost": 0.837,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.1 Sol",
+    "effort": "high",
+    "score": 42.4,
+    "cost": 0.709,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 46.3,
+    "cost": 389.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 1464,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 48.0,
+    "cost": 0.614,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 1360,
+    "cost": 0.464,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.1 Sol",
+    "effort": "medium",
+    "score": 39.2,
+    "cost": 0.492,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 34.8,
+    "cost": 238.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 30.8,
+    "cost": 0.383,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.1 Sol",
+    "effort": "low",
+    "score": 24.4,
+    "cost": 0.274,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 64.8,
+    "cost": 22200.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 1827,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 61.6,
+    "cost": 31.6,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 32.9,
+    "cost": 66.0,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 1782,
+    "cost": 59.4,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 53.9,
+    "cost": 38.7,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 62.2,
+    "cost": 11700.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 1753,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 61.6,
+    "cost": 20.8,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 53.2,
+    "cost": 21.2,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "VIALS-AA",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 65.8,
+    "cost": null,
+    "source_benchmark": "VIALS-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 37.3,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 62.2,
+    "cost": 4530.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 64.6,
+    "cost": 4.66,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 26.3,
+    "cost": 5.97,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 1643,
+    "cost": 5.49,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 53.1,
+    "cost": 5.38,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 61.9,
+    "cost": 7110.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 1719,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 60.1,
+    "cost": 13.5,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 1676,
+    "cost": 15.5,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 53.5,
+    "cost": 11.2,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 40.6,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 61.8,
+    "cost": 2480.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 66.2,
+    "cost": 2.88,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 18.7,
+    "cost": 3.71,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 1593,
+    "cost": 3.54,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 55.8,
+    "cost": 3.4,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 61.5,
+    "cost": 7790.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 31.7,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Harvey LAB-AA v1.1",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 5.8,
+    "cost": null,
+    "source_benchmark": "Harvey LAB-AA v1.1"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 65.2,
+    "cost": 6.7,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 24.6,
+    "cost": 13.7,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-3D",
+    "model": "Gemini 4 Neon",
+    "effort": "not stated",
+    "score": 1246.4944,
+    "cost": null,
+    "source_benchmark": "AA-3D"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 1698,
+    "cost": 6.69,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 52.7,
+    "cost": 7.87,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 36.6,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 60.3,
+    "cost": 2010.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 62.1,
+    "cost": 2.5,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 17.9,
+    "cost": 3.08,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 1569,
+    "cost": 2.79,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 53.1,
+    "cost": 2.85,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 60.1,
+    "cost": 8240.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Omniscience Index",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 53.5,
+    "cost": 0.246,
+    "source_benchmark": "AA-Omniscience Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Harvey LAB-AA v1.1",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 3.9,
+    "cost": null,
+    "source_benchmark": "Harvey LAB-AA v1.1"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDP.pdf",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 28.4,
+    "cost": 0.847,
+    "source_benchmark": "GDP.pdf"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 66.2,
+    "cost": 10.1,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 40.6,
+    "cost": 12.0,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench Science 0.1",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 64.8,
+    "cost": 20.0,
+    "source_benchmark": "Terminal-Bench Science 0.1"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 12.7,
+    "cost": 13.9,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "HLE-Diamond",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 69.1,
+    "cost": 1.63,
+    "source_benchmark": "HLE-Diamond"
+  },
+  {
+    "lane": "aa",
+    "chart": "CritPt v2",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 69.0,
+    "cost": 3.91,
+    "source_benchmark": "CritPt v2"
+  },
+  {
+    "lane": "aa",
+    "chart": "AutomationBench-AA",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 77.8,
+    "cost": 1.89,
+    "source_benchmark": "AutomationBench-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-3D",
+    "model": "Gemini 4 Carbon",
+    "effort": "not stated",
+    "score": 1200.2982,
+    "cost": null,
+    "source_benchmark": "AA-3D"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 1611,
+    "cost": 8.16,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 50.8,
+    "cost": 11.2,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 59.8,
+    "cost": 3690.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 28.9,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 63.6,
+    "cost": 4.92,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 20.8,
+    "cost": 8.16,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 1631,
+    "cost": 4.23,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Neon",
+    "effort": "high",
+    "score": 51.4,
+    "cost": 4.92,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "Code2Video-AA",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 1535.6,
+    "cost": 3.08,
+    "source_benchmark": "Code2Video-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 28.7,
+    "cost": 9.75,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 59.1,
+    "cost": 8910.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 59.1,
+    "cost": 13.1,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 46.9,
+    "cost": 13.5,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 23.9,
+    "cost": 21.9,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 1797,
+    "cost": 21.0,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 51.8,
+    "cost": 13.3,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 58.4,
+    "cost": 5900.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Omniscience Index",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 46.8,
+    "cost": 0.0253,
+    "source_benchmark": "AA-Omniscience Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 18.3,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDP.pdf",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 29.6,
+    "cost": 0.48,
+    "source_benchmark": "GDP.pdf"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 61.6,
+    "cost": 8.82,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 39.5,
+    "cost": 10.1,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench Science 0.1",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 62.4,
+    "cost": 17.6,
+    "source_benchmark": "Terminal-Bench Science 0.1"
+  },
+  {
+    "lane": "aa",
+    "chart": "HLE-Diamond",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 67.4,
+    "cost": 0.786,
+    "source_benchmark": "HLE-Diamond"
+  },
+  {
+    "lane": "aa",
+    "chart": "CritPt v2",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 69.0,
+    "cost": 3.09,
+    "source_benchmark": "CritPt v2"
+  },
+  {
+    "lane": "aa",
+    "chart": "AutomationBench-AA",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 77.6,
+    "cost": 1.65,
+    "source_benchmark": "AutomationBench-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 1602,
+    "cost": 7.06,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Carbon",
+    "effort": "medium",
+    "score": 48.3,
+    "cost": 9.57,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Opus 5.5",
+    "effort": "xhigh",
+    "score": 57.5,
+    "cost": 4770.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Opus 5.5",
+    "effort": "xhigh",
+    "score": 59.6,
+    "cost": 8.78,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Opus 5.5",
+    "effort": "xhigh",
+    "score": 44.2,
+    "cost": 6.49,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Opus 5.5",
+    "effort": "xhigh",
+    "score": 1758,
+    "cost": 12.3,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Opus 5.5",
+    "effort": "xhigh",
+    "score": 50.4,
+    "cost": 7.41,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "VIALS-AA",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 62.7,
+    "cost": null,
+    "source_benchmark": "VIALS-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 37.7,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 57.3,
+    "cost": 1110.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 60.1,
+    "cost": 1.29,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 21.8,
+    "cost": 1.7,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 50.7,
+    "cost": 1.3,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 40.8,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 57.0,
+    "cost": 1460.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 59.1,
+    "cost": 1.75,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 17.0,
+    "cost": 2.41,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 1406,
+    "cost": 1.26,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 51.6,
+    "cost": 1.85,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 56.3,
+    "cost": 3360.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 54.5,
+    "cost": 5.25,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 1623,
+    "cost": 6.84,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 46.6,
+    "cost": 3.71,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 37.7,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 55.6,
+    "cost": 698.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 55.1,
+    "cost": 0.934,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 16.7,
+    "cost": 1.15,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 1579,
+    "cost": 1.01,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 47.7,
+    "cost": 0.854,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Neon",
+    "effort": "medium",
+    "score": 54.9,
+    "cost": 1870.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Neon",
+    "effort": "medium",
+    "score": 30.6,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "medium",
+    "score": 55.1,
+    "cost": 2.92,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "medium",
+    "score": 12.0,
+    "cost": 3.68,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Neon",
+    "effort": "medium",
+    "score": 1517,
+    "cost": 2.17,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Neon",
+    "effort": "medium",
+    "score": 44.2,
+    "cost": 2.62,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 37.0,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 54.8,
+    "cost": 553.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 58.1,
+    "cost": 0.771,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 17.9,
+    "cost": 1.11,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 47.4,
+    "cost": 0.703,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "Code2Video-AA",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 1443.3,
+    "cost": 1.78,
+    "source_benchmark": "Code2Video-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 54.7,
+    "cost": 7980.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 65.2,
+    "cost": 12.6,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 41.9,
+    "cost": 11.6,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 23.4,
+    "cost": 23.9,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 1812,
+    "cost": 20.5,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 51.2,
+    "cost": 12.0,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 54.2,
+    "cost": 5730.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Omniscience Index",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 39.2,
+    "cost": 0.00152,
+    "source_benchmark": "AA-Omniscience Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 18.9,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDP.pdf",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 28.6,
+    "cost": 0.381,
+    "source_benchmark": "GDP.pdf"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 62.1,
+    "cost": 8.57,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 29.6,
+    "cost": 13.2,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench Science 0.1",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 61.9,
+    "cost": 18.9,
+    "source_benchmark": "Terminal-Bench Science 0.1"
+  },
+  {
+    "lane": "aa",
+    "chart": "HLE-Diamond",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 61.9,
+    "cost": 0.687,
+    "source_benchmark": "HLE-Diamond"
+  },
+  {
+    "lane": "aa",
+    "chart": "CritPt v2",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 65.0,
+    "cost": 3.06,
+    "source_benchmark": "CritPt v2"
+  },
+  {
+    "lane": "aa",
+    "chart": "AutomationBench-AA",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 63.5,
+    "cost": 0.898,
+    "source_benchmark": "AutomationBench-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 1567,
+    "cost": 7.2,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Carbon",
+    "effort": "low",
+    "score": 42.6,
+    "cost": 11.3,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 54.1,
+    "cost": 4090.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 55.1,
+    "cost": 3.66,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 14.8,
+    "cost": 6.13,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-3D",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "not stated",
+    "score": 1196.0114,
+    "cost": null,
+    "source_benchmark": "AA-3D"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 45.4,
+    "cost": 4.14,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 53.9,
+    "cost": 2860.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 54.5,
+    "cost": 4.34,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 1564,
+    "cost": 5.62,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 44.9,
+    "cost": 3.01,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 36.0,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 52.4,
+    "cost": 405.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 53.5,
+    "cost": 0.677,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 15.5,
+    "cost": 0.888,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 1494,
+    "cost": 0.525,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 46.3,
+    "cost": 0.546,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 29.3,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 40.6,
+    "cost": 224.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 37.9,
+    "cost": 0.35,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 11.1,
+    "cost": 0.541,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 1229,
+    "cost": 0.181,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 34.0,
+    "cost": 0.274,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Opus 5.5",
+    "effort": "high",
+    "score": 51.8,
+    "cost": 2720.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Opus 5.5",
+    "effort": "high",
+    "score": 56.1,
+    "cost": 5.12,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Opus 5.5",
+    "effort": "high",
+    "score": 1681,
+    "cost": 6.27,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Opus 5.5",
+    "effort": "high",
+    "score": 44.0,
+    "cost": 3.54,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 51.0,
+    "cost": 1770.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 27.2,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 56.1,
+    "cost": 2.8,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 11.4,
+    "cost": 3.66,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 1495,
+    "cost": 1.73,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 44.2,
+    "cost": 2.67,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Opus 5.5",
+    "effort": "medium",
+    "score": 48.3,
+    "cost": 2030.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Opus 5.5",
+    "effort": "medium",
+    "score": 53.0,
+    "cost": 4.04,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Opus 5.5",
+    "effort": "medium",
+    "score": 1615,
+    "cost": 4.4,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Opus 5.5",
+    "effort": "medium",
+    "score": 41.1,
+    "cost": 2.64,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Opus 5.5",
+    "effort": "low",
+    "score": 34.8,
+    "cost": 980.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Opus 5.5",
+    "effort": "low",
+    "score": 31.3,
+    "cost": 2.08,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Opus 5.5",
+    "effort": "low",
+    "score": 22.0,
+    "cost": 1.21,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 49.9,
+    "cost": 2900.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 1742,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 56.6,
+    "cost": 6.08,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 1736,
+    "cost": 6.98,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 44.0,
+    "cost": 4.06,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 41.5,
+    "cost": 1270.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 43.9,
+    "cost": 2.19,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 25.5,
+    "cost": 0.76,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 1633,
+    "cost": 3.27,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Sonnet 5.5",
+    "effort": "high",
+    "score": 32.9,
+    "cost": 1.33,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Sonnet 5.5",
+    "effort": "medium",
+    "score": 30.9,
+    "cost": 679.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Sonnet 5.5",
+    "effort": "medium",
+    "score": 30.3,
+    "cost": 1.58,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Sonnet 5.5",
+    "effort": "medium",
+    "score": 1436,
+    "cost": 1.39,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Sonnet 5.5",
+    "effort": "medium",
+    "score": 18.7,
+    "cost": 0.825,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 25.6,
+    "cost": 499.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 20.2,
+    "cost": 1.28,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 1267,
+    "cost": 0.802,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Sonnet 5.5",
+    "effort": "low",
+    "score": 12.4,
+    "cost": 0.664,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "medium",
+    "score": 41.1,
+    "cost": 804.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "medium",
+    "score": 20.0,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "medium",
+    "score": 28.3,
+    "cost": 1.58,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "medium",
+    "score": 6.7,
+    "cost": 1.4,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "medium",
+    "score": 30.2,
+    "cost": 1.21,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 26.9,
+    "cost": 390.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 22.2,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 6.6,
+    "cost": 0.659,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 9.3,
+    "cost": 0.608,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench Science 0.1",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 2.4,
+    "cost": 0.945,
+    "source_benchmark": "Terminal-Bench Science 0.1"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 1.4,
+    "cost": 0.594,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "CritPt v2",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 48.0,
+    "cost": 0.129,
+    "source_benchmark": "CritPt v2"
+  },
+  {
+    "lane": "aa",
+    "chart": "AutomationBench-AA",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 60.5,
+    "cost": 0.186,
+    "source_benchmark": "AutomationBench-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 948,
+    "cost": 0.238,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "low",
+    "score": 8.2,
+    "cost": 0.628,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "Code2Video-AA",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 1426.8,
+    "cost": 1.62,
+    "source_benchmark": "Code2Video-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 33.4,
+    "cost": 4.98,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 56.9,
+    "cost": 5660.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 59.1,
+    "cost": 8.5,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 1570,
+    "cost": 9.5,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 49.1,
+    "cost": 7.32,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 55.4,
+    "cost": 3750.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "GDPval-AA",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 1571,
+    "cost": null,
+    "source_benchmark": "GDPval-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 60.1,
+    "cost": 5.86,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 1546,
+    "cost": 6.56,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6 Astra",
+    "effort": "xhigh",
+    "score": 48.9,
+    "cost": 4.77,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 54.9,
+    "cost": 3200.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 54.5,
+    "cost": 4.05,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 1504,
+    "cost": 4.76,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 45.9,
+    "cost": 3.88,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6 Astra",
+    "effort": "medium",
+    "score": 51.7,
+    "cost": 2640.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6 Astra",
+    "effort": "medium",
+    "score": 51.0,
+    "cost": 4.43,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6 Astra",
+    "effort": "medium",
+    "score": 42.4,
+    "cost": 3.45,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 43.5,
+    "cost": 1650.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 43.4,
+    "cost": 2.25,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6 Astra",
+    "effort": "low",
+    "score": 33.1,
+    "cost": 1.7,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Cyber Index",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 33.7,
+    "cost": null,
+    "source_benchmark": "AA Cyber Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 45.7,
+    "cost": 794.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 51.0,
+    "cost": 0.795,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 10.0,
+    "cost": 1.54,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 40.0,
+    "cost": 0.803,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Intelligence Index v5.0.2",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 44.1,
+    "cost": 936.0,
+    "source_benchmark": "AA Intelligence Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "MLCR-AA",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 26.1,
+    "cost": null,
+    "source_benchmark": "MLCR-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 32.8,
+    "cost": 1.58,
+    "source_benchmark": "Terminal-Bench 4.1 (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode-AA 2.0",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 26.9,
+    "cost": 1.16,
+    "source_benchmark": "FrontierCode-AA 2.0"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench Science 0.1",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 27.1,
+    "cost": 2.17,
+    "source_benchmark": "Terminal-Bench Science 0.1"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierPhysics (AA)",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 5.8,
+    "cost": 1.72,
+    "source_benchmark": "FrontierPhysics (AA)"
+  },
+  {
+    "lane": "aa",
+    "chart": "CritPt v2",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 62.0,
+    "cost": 0.372,
+    "source_benchmark": "CritPt v2"
+  },
+  {
+    "lane": "aa",
+    "chart": "AutomationBench-AA",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 76.0,
+    "cost": 0.44,
+    "source_benchmark": "AutomationBench-AA"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA-Briefcase",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 1296,
+    "cost": 0.928,
+    "source_benchmark": "AA-Briefcase"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Index coding category",
+    "model": "Gemini 4 Neon",
+    "effort": "low",
+    "score": 29.3,
+    "cost": 1.33,
+    "source_benchmark": "AA Index coding category"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 48.6,
+    "cost": 1.22,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 41.5,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "score": 58.1,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 49.8,
+    "cost": 0.898,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 40.4,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 57.6,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 58.6,
+    "cost": 6.86,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 43.0,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 65.2,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 35.6,
+    "cost": 0.704,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 26.5,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "low",
+    "score": 43.9,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 52.3,
+    "cost": 2.37,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 42.2,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "high",
+    "score": 60.1,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 53.5,
+    "cost": 5.12,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 41.7,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "max",
+    "score": 63.6,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 49.1,
+    "cost": 1.2,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 39.9,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "medium",
+    "score": 53.5,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 53.1,
+    "cost": 7.63,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 42.6,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 57.6,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 53.1,
+    "cost": 3.2,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 43.5,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 62.1,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 52.2,
+    "cost": 1.51,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 42.5,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.1 Sol",
+    "effort": "max",
+    "score": 54.0,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 37.2,
+    "cost": 0.325,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 28.1,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "low",
+    "score": 40.9,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 47.5,
+    "cost": 0.764,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 38.3,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "high",
+    "score": 53.5,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 52.3,
+    "cost": 4.45,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 36.6,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "score": 60.1,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 55.7,
+    "cost": 44.2,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 43.6,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "max",
+    "score": 63.1,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 53.0,
+    "cost": 2.89,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 35.8,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "medium",
+    "score": 59.6,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 58.5,
+    "cost": 15.5,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 49.2,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "xhigh",
+    "score": 64.1,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 48.0,
+    "cost": 2.49,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 30.9,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "low",
+    "score": 53.0,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 58.2,
+    "cost": 7.51,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 48.7,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Fable 5.2",
+    "effort": "high",
+    "score": 64.1,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 45.4,
+    "cost": 0.572,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 36.3,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "medium",
+    "score": 49.5,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 55.5,
+    "cost": 9.75,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 38.0,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 64.6,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 58.2,
+    "cost": 12.6,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 44.0,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Opus 5.5",
+    "effort": "max",
+    "score": 64.6,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "AA Coding Agents Index v2.1",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 56.3,
+    "cost": 11.4,
+    "source_benchmark": "AA Coding Agents Index"
+  },
+  {
+    "lane": "aa",
+    "chart": "FrontierCode 2.0 (AA provider agents)",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 39.1,
+    "cost": null,
+    "source_benchmark": "FrontierCode 2.0 (AA provider agents)"
+  },
+  {
+    "lane": "aa",
+    "chart": "Terminal-Bench 4.1 (AA provider agents)",
+    "model": "Sonnet 5.5",
+    "effort": "max",
+    "score": 65.7,
+    "cost": null,
+    "source_benchmark": "Terminal-Bench 4.1 (AA provider agents)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (mini-SWE-agent)",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "score": 74.8,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (mini-SWE-agent)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (mini-SWE-agent)",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "score": 71.5,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (mini-SWE-agent)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (mini-SWE-agent)",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "score": 69.1,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (mini-SWE-agent)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (mini-SWE-agent)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 68.7,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (mini-SWE-agent)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (provider agents)",
+    "model": "GPT-6.2 Astra",
+    "effort": "xhigh",
+    "score": 65.45,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (provider agents)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (provider agents)",
+    "model": "GPT-6 Astra",
+    "effort": "max",
+    "score": 65.4,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (provider agents)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (provider agents)",
+    "model": "GPT-6.2 Sol",
+    "effort": "xhigh",
+    "score": 62.2,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (provider agents)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (provider agents)",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 61.79,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (provider agents)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "DrugDiscoveryBench (provider agents)",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 60.98,
+    "cost": null,
+    "source_benchmark": "DrugDiscoveryBench (provider agents)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "Remote Labor Index (Scale)",
+    "model": "Fable 5.2",
+    "effort": "not stated",
+    "score": 41.25,
+    "cost": null,
+    "source_benchmark": "Remote Labor Index (Scale)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "Remote Labor Index (Scale)",
+    "model": "Opus 5.5",
+    "effort": "not stated",
+    "score": 21.25,
+    "cost": null,
+    "source_benchmark": "Remote Labor Index (Scale)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "Remote Labor Index (Scale)",
+    "model": "GPT-6 Astra",
+    "effort": "not stated",
+    "score": 20.83,
+    "cost": null,
+    "source_benchmark": "Remote Labor Index (Scale)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "Remote Labor Index (Scale)",
+    "model": "Gemini 4 Carbon",
+    "effort": "not stated",
+    "score": 20,
+    "cost": null,
+    "source_benchmark": "Remote Labor Index (Scale)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "SWE-Bench Pro V2 (Full, Scale native)",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 96.9,
+    "cost": null,
+    "source_benchmark": "SWE-Bench Pro V2 (Full, Scale native)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "SWE-Bench Pro V2 (Full, Scale native)",
+    "model": "GPT-6.1 Sol",
+    "effort": "xhigh",
+    "score": 96.11,
+    "cost": null,
+    "source_benchmark": "SWE-Bench Pro V2 (Full, Scale native)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "SWE-Bench Pro V2 (Full, Scale native)",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 95.79,
+    "cost": null,
+    "source_benchmark": "SWE-Bench Pro V2 (Full, Scale native)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "SWE-Bench Pro V2 (HARD, Scale native)",
+    "model": "GPT-6 Astra",
+    "effort": "high",
+    "score": 90.2,
+    "cost": null,
+    "source_benchmark": "SWE-Bench Pro V2 (HARD, Scale native)"
+  },
+  {
+    "lane": "boards-supplement",
+    "chart": "SWE-Bench Pro V2 (HARD, Scale native)",
+    "model": "Sonnet 5.5",
+    "effort": "xhigh",
+    "score": 70.59,
+    "cost": null,
+    "source_benchmark": "SWE-Bench Pro V2 (HARD, Scale native)"
+  }
+]

@@ -16,13 +16,13 @@
   document.querySelector("#levels-none").click();
   document.querySelector('label[for="level-high"]').click();
   await settle();
-  const plot = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
+  const plot = document.querySelector('.plot[data-metric="aa-intelligence-index-v5-0-2"]');
   const markers = [...plot.querySelectorAll(".marker")].filter(visible);
   assert(markers.length === 10, `High-only must show ten AA Index points, got ${markers.length}`);
   assert(markers.some(marker => marker.classList.contains("m-gemini-4-neon")), "Neon's real high point must be filterable");
   assert(markers.every(marker => marker.dataset.level === "high"), "A deselected level still has a visible point");
   const label = plot.querySelector(".filtered-labels .end.m-gpt-6-2-astra text");
-  assert(label?.textContent === "60.1", `Astra's high score must replace its max label, got ${label?.textContent}`);
+  assert(label?.textContent === "60.3", `Astra's high score must replace its max label, got ${label?.textContent}`);
   const plotBounds = plot.getBoundingClientRect();
   const overflowing = [...plot.querySelectorAll(".filtered-labels text")].filter(visible)
     .filter(node => node.getBoundingClientRect().right > plotBounds.right);
@@ -40,7 +40,7 @@
 
   document.querySelector('label[for="x-cost"]').click();
   await settle();
-  const costPlot = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
+  const costPlot = document.querySelector('.plot[data-metric="aa-intelligence-index-v5-0-2"]');
   const costMarkers = [...costPlot.querySelectorAll(".marker")].filter(visible);
   const links = () => [...costPlot.querySelectorAll(".dominance-link")];
   assert(costMarkers.length === 10 && links().length === 7,
@@ -71,7 +71,7 @@
     "With no levels selected, every chart must disappear instead of showing an empty selection");
   document.querySelector('label[for="level-max"]').click();
   await settle();
-  const maxPlot = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
+  const maxPlot = document.querySelector('.plot[data-metric="aa-intelligence-index-v5-0-2"]');
   assert([...maxPlot.querySelectorAll(".marker")].filter(visible).length === 7,
     "Max-only must not invent max scores for the Gemini models");
   const sparse = document.querySelector('.plot[data-metric="deepswe-v1-1"]');
@@ -81,7 +81,7 @@
   document.querySelector("#levels-none").click();
   document.querySelector('label[for="level-high"]').click();
   await settle();
-  const zoomSource = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
+  const zoomSource = document.querySelector('.plot[data-metric="aa-intelligence-index-v5-0-2"]');
   const sourceBox = zoomSource.getBoundingClientRect();
   const [left, top, width, height] = zoomSource.dataset.axes.split(",").map(Number);
   const start = { clientX: sourceBox.left + sourceBox.width * left / 100 + 1,
@@ -98,7 +98,7 @@
   assert(!zoom.open, "The zoom must still close normally");
   document.querySelector("#levels-all").click();
   await settle();
-  const reset = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
+  const reset = document.querySelector('.plot[data-metric="aa-intelligence-index-v5-0-2"]');
   assert([...reset.querySelectorAll(".marker")].filter(visible).length === 46, "All must restore every published AA Index point");
   const defaults = new URL(location.href).searchParams;
   const allModels = [...document.querySelectorAll('input[name="model"]')].map(input => input.value).join(",");

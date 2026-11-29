@@ -7,7 +7,7 @@
   const expected = "fable-5-2,gemini-4-carbon,gemini-4-neon,gpt-6-2-astra,opus-5-5";
   assert(selected() === expected, `Default models must be exactly the requested five, got ${selected()}`);
   assert(levels.length === 6 && levels.every(input => input.checked), "Every thinking level must remain on by default");
-  const plot = [...document.querySelectorAll('.plot[data-metric="aa-intelligence-index"]')].find(plot => plot.getBoundingClientRect().width);
+  const plot = [...document.querySelectorAll('.plot[data-metric="aa-intelligence-index-v5-0-2"]')].find(plot => plot.getBoundingClientRect().width);
   const visible = [...plot.querySelectorAll('.marker')].filter(marker => getComputedStyle(marker).display !== "none");
   assert(visible.length === 22, `Default AA Index must show 22 published points, got ${visible.length}`);
   assert(!new URL(location.href).searchParams.has("models"), "The default URL must omit models");

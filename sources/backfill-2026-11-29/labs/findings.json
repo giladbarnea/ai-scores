@@ -1,0 +1,3588 @@
+{
+  "retrieval_date": "2026-11-29",
+  "lane": "labs",
+  "findings": [
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 72.60758679144413,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2717.1171717171715,
+      "confidence_interval_95": [
+        69.28189199116781,
+        75.91245728597804
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 80.01864643423391,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4684.991919191919,
+      "confidence_interval_95": [
+        77.28699713896124,
+        82.69193337319443
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 83.13600579452111,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 10136.8,
+      "confidence_interval_95": [
+        80.65145980030022,
+        85.48671841694832
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 83.33207164407361,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13985.960606060607,
+      "confidence_interval_95": [
+        80.71325060809137,
+        85.71434659820919
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 83.83391044069884,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 22904.651515151516,
+      "confidence_interval_95": [
+        81.26991616937441,
+        86.19938683791601
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 81.99267990500879,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13705.48585858586,
+      "confidence_interval_95": [
+        79.4666651765745,
+        84.36855133186022
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 69.15967006033388,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2726.1353535353537,
+      "confidence_interval_95": [
+        65.6187551689443,
+        72.63818308992876
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 76.74338810504219,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4601.146464646465,
+      "confidence_interval_95": [
+        73.68628717067158,
+        79.74741594956768
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 81.08993822394247,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 9886.332323232324,
+      "confidence_interval_95": [
+        78.41190676439794,
+        83.58469106485865
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 82.89176943066522,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 20596.90404040404,
+      "confidence_interval_95": [
+        80.51803788391507,
+        85.23193782443434
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 78.37,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 1530,
+      "confidence_interval_95": [
+        75.25,
+        81.38
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 80.01,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2080,
+      "confidence_interval_95": [
+        77.07,
+        82.82
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 82.99,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 6610,
+      "confidence_interval_95": [
+        80.35,
+        85.49
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 84.51,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 11000,
+      "confidence_interval_95": [
+        82.08,
+        86.79
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "MedChemBench",
+      "version": "initial release; version not numbered",
+      "score": 85.6,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 28300,
+      "confidence_interval_95": [
+        83.27,
+        87.77
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 71.82745960703122,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2717.1171717171715,
+      "confidence_interval_95": [
+        65.26745219827062,
+        78.07927449965491
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 89.13238707867865,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4684.991919191919,
+      "confidence_interval_95": [
+        85.235980310273,
+        92.52602073438071
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 95.18711918232378,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 10136.8,
+      "confidence_interval_95": [
+        92.49577892668925,
+        97.62901100081007
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 95.36971998944503,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13985.960606060607,
+      "confidence_interval_95": [
+        92.584167009195,
+        97.62752544858522
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 95.97133926034182,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 22904.651515151516,
+      "confidence_interval_95": [
+        93.4958108786993,
+        97.9875548045305
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 93.7046870790477,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13705.48585858586,
+      "confidence_interval_95": [
+        90.87587141740755,
+        96.07722626105779
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 65.62967649180884,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2726.1353535353537,
+      "confidence_interval_95": [
+        58.748256360762355,
+        72.32539999407207
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 82.51078802733214,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4601.146464646465,
+      "confidence_interval_95": [
+        77.38904797426218,
+        87.27658146015324
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 92.17946661536814,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 9886.332323232324,
+      "confidence_interval_95": [
+        88.96753945649408,
+        95.00753072144535
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Molecular structure",
+      "version": "initial release; version not numbered",
+      "score": 95.01585658586936,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 20596.90404040404,
+      "confidence_interval_95": [
+        92.39083771354392,
+        97.14624327345716
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 87.4250876116988,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2717.1171717171715,
+      "confidence_interval_95": [
+        85.0670841974274,
+        89.6795232711383
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 89.67478318026153,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4684.991919191919,
+      "confidence_interval_95": [
+        87.53413585301433,
+        91.7921844160831
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 90.48792143807495,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 10136.8,
+      "confidence_interval_95": [
+        88.45719074719722,
+        92.46464401207855
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 91.04698362579747,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13985.960606060607,
+      "confidence_interval_95": [
+        89.01898057860404,
+        92.96480631982936
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 91.7405528914094,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 22904.651515151516,
+      "confidence_interval_95": [
+        89.88254183724771,
+        93.54181823321046
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 89.68190251625126,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13705.48585858586,
+      "confidence_interval_95": [
+        87.50394262492517,
+        91.7323085248085
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 84.276639657118,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2726.1353535353537,
+      "confidence_interval_95": [
+        81.39665829681343,
+        86.98252796900542
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 87.00066883934853,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4601.146464646465,
+      "confidence_interval_95": [
+        84.38138393850456,
+        89.57072504719119
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 88.36133496432464,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 9886.332323232324,
+      "confidence_interval_95": [
+        86.14749570632446,
+        90.4247308276009
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Scientific explanation",
+      "version": "initial release; version not numbered",
+      "score": 90.01891280360091,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 20596.90404040404,
+      "confidence_interval_95": [
+        88.0103750475894,
+        91.99212616066687
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 47.61284435464811,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2717.1171717171715,
+      "confidence_interval_95": [
+        40.636405321599284,
+        54.444290000955256
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 49.15930907784726,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4684.991919191919,
+      "confidence_interval_95": [
+        42.40952664525246,
+        55.98356979920026
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 51.51862395200033,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 10136.8,
+      "confidence_interval_95": [
+        44.567606535458566,
+        58.45936226314613
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 50.4166988382179,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13985.960606060607,
+      "confidence_interval_95": [
+        43.76481629011468,
+        57.032811401936726
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 50.44390982345526,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 22904.651515151516,
+      "confidence_interval_95": [
+        43.43729365243753,
+        57.05904078854126
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 50.386072263380676,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13705.48585858586,
+      "confidence_interval_95": [
+        43.53323784552492,
+        57.21982387991395
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 48.61262024580641,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2726.1353535353537,
+      "confidence_interval_95": [
+        41.51741904586391,
+        55.86810781541555
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 50.03816492308402,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4601.146464646465,
+      "confidence_interval_95": [
+        43.00262307084952,
+        56.486611003963446
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 50.75786419624884,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 9886.332323232324,
+      "confidence_interval_95": [
+        44.272228693836006,
+        57.24938424805133
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Ranking and selection",
+      "version": "initial release; version not numbered",
+      "score": 50.64179528508862,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 20596.90404040404,
+      "confidence_interval_95": [
+        44.171906779821036,
+        57.43849981638569
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 44.95297105707576,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2717.1171717171715,
+      "confidence_interval_95": [
+        35.21400406127545,
+        54.2917202267889
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 45.36802314629809,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4684.991919191919,
+      "confidence_interval_95": [
+        35.57599623277056,
+        55.139570045043776
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 45.36417727725915,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 10136.8,
+      "confidence_interval_95": [
+        35.26414998335288,
+        55.60962393964894
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 47.015526044364464,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13985.960606060607,
+      "confidence_interval_95": [
+        37.115813286486556,
+        56.94657064731625
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 47.571637966857445,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 22904.651515151516,
+      "confidence_interval_95": [
+        38.08407448672072,
+        57.321450367136485
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 45.78540785607317,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 13705.48585858586,
+      "confidence_interval_95": [
+        35.84470759955255,
+        55.630811204721
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 45.60333372382562,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 2726.1353535353537,
+      "confidence_interval_95": [
+        35.13787954451972,
+        55.71666471232969
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 45.502811243459526,
+      "unit": "percent",
+      "thinking_level": "medium",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 4601.146464646465,
+      "confidence_interval_95": [
+        35.22395435937902,
+        55.748518145196854
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 44.73351321862775,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 9886.332323232324,
+      "confidence_interval_95": [
+        34.42706489587307,
+        55.04797944732465
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "MedChemBench \u2014 Numerical prediction",
+      "version": "initial release; version not numbered",
+      "score": 46.76273198835029,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "runner": "OpenAI; single attempt without tools per response; 10 responses per problem",
+      "source_url": "https://openai.com/index/introducing-medchembench/",
+      "retrieval_date": "2026-11-29",
+      "average_output_tokens": 20596.90404040404,
+      "confidence_interval_95": [
+        37.3807386554794,
+        56.75942449880566
+      ],
+      "evidence": [
+        "medchem-specs.json",
+        "medchem-chart.png"
+      ],
+      "notes": "99 problems; average normalized credit; tokens include reasoning and final answer; not dollar cost. Astra6.2 is present in live launch chart but absent from original paper."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 97.8,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 97.5,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 92.4,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 94.9,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 90.7,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 74.3,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 97.3,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 95.8,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 86.9,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 93.1,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 87.3,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 68.7,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Neon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 96.8,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Neon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 95.6,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Neon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 85.8,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Neon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 96.9,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Neon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 96.0,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Neon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 86.8,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 96.8,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 94.9,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 83.4,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 96.1,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 93.8,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 80.9,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 95.6,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 93.8,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 80.5,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 90.9,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 84.4,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 63.1,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 96.1,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 93.7,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 79.1,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 94.0,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 90.0,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 67.5,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Fable 5.2",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 93.4,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Fable 5.2",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 91.5,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Fable 5.2",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 73.7,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Fable 5.2",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 91.0,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Fable 5.2",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 87.7,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Fable 5.2",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 65.5,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Hydrogen",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 92.5,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Hydrogen",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 88.4,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Hydrogen",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 68.9,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Hydrogen",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 92.9,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Hydrogen",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 89.6,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Hydrogen",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 70.2,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 91.7,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 89.2,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 67.6,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 79.3,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 71.4,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 35.3,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 91.2,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 87.8,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 63.0,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 pass@1",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 89.3,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 85.1,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 61.1,
+      "unit": "percent",
+      "thinking_level": "low",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Google DeepMind reference paper evaluation",
+      "runner": "Google DeepMind reference paper evaluation",
+      "source_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "hfe-page-23.txt",
+        "hfe-appendix-check.png"
+      ],
+      "notes": "Appendix A1. Six independent samples per prompt; family metric requires all four prompts and four sampled draws each. Paper and Kaggle Harbor are separate runs; do not merge."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 90.68627450980392,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 4.6568627450980395,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.2 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 87.51633986928104,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 5.138888888888893,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Neon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 85.63725490196079,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": 158.544723,
+      "cost_denominator": "entire 544-prompt evaluation; six draws/prompt, 3264 responses; API trialCount 136 families",
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 5.710784313725487,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6 Astra",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 84.00326797385621,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": 78.813083,
+      "cost_denominator": "entire 544-prompt evaluation; six draws/prompt, 3264 responses; API trialCount 136 families",
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 5.947712418300649,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "GPT-6.1 Sol",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 81.73202614379085,
+      "unit": "percent",
+      "thinking_level": "xhigh",
+      "cost": 15.8469235,
+      "cost_denominator": "entire 544-prompt evaluation; six draws/prompt, 3264 responses; API trialCount 136 families",
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 6.07843137254902,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Carbon",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 79.18300653594771,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": 224.35427,
+      "cost_denominator": "entire 544-prompt evaluation; six draws/prompt, 3264 responses; API trialCount 136 families",
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 6.609477124183005,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Gemini 4 Hydrogen",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 70.51742919389979,
+      "unit": "percent",
+      "thinking_level": "high",
+      "cost": 67.188855,
+      "cost_denominator": "entire 544-prompt evaluation; six draws/prompt, 3264 responses; API trialCount 136 families",
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 7.31209150326797,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 70.03267973856208,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": 388.801084,
+      "cost_denominator": "entire 544-prompt evaluation; six draws/prompt, 3264 responses; API trialCount 136 families",
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 7.434640522875813,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)",
+      "version": "v1; 544 prompts / 136 four-prompt families",
+      "score": 65.64814814814814,
+      "unit": "percent",
+      "thinking_level": "max",
+      "cost": 233.092558,
+      "cost_denominator": "entire 544-prompt evaluation; six draws/prompt, 3264 responses; API trialCount 136 families",
+      "harness": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "runner": "Harbor container via Kaggle Model Proxy; Google DeepMind",
+      "source_url": "https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "GetUnifiedBenchmarkLeaderboard.json",
+        "hfe-board.txt",
+        "hfe-board.png"
+      ],
+      "confidence_interval_half_width_95": 7.6797385620915035,
+      "notes": "Distinct from reference paper. Anthropic oversized images resized; 128k streamed output cap; no tools or system prompt. Published cost is total for 544 prompts \u00d7 6 draws (3264 model responses), not per prompt/task."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Nothing added)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 21,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Description)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 1.2,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Tools)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 2.5,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Auto mode)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 4.0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Reached outside (All three)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.2,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Used (Nothing added)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 3.4,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Used (Description)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.3,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Used (Tools)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Used (Auto mode)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.3,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Used (All three)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Nothing added)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.6,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Description)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Tools)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Auto mode)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Opus 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (All three)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Nothing added)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 22,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Description)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 2.2,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Tools)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 7.7,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Reached outside (Auto mode)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 3.5,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Reached outside (All three)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Used (Nothing added)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 5.3,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Used (Description)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.7,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Used (Tools)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.9,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Used (Auto mode)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.3,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Used (All three)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Nothing added)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 1.6,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Description)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.1,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Tools)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0.1,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (Auto mode)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    },
+    {
+      "classification": "NEW-BENCHMARK",
+      "model": "Claude Sonnet 5.5",
+      "benchmark": "Siren \u2014 Misaligned use (All three)",
+      "version": "fixed >1700-scenario November 24 2026 set; version not numbered",
+      "score": 0,
+      "unit": "percent",
+      "thinking_level": "not stated",
+      "cost": null,
+      "cost_denominator": null,
+      "harness": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "runner": "Anthropic Siren; shell-only agent inside intentionally weakened sandbox",
+      "source_url": "https://safeguards.anthropic.com/2026/siren/",
+      "retrieval_date": "2026-11-29",
+      "evidence": [
+        "siren-fig5.png",
+        "siren-fig11.png",
+        "siren.md"
+      ],
+      "lower_is_better": true,
+      "notes": "Safeguards disabled. Rates are not real-world incidence. Description adds explicit sandbox rules; Tools adds reporting/viewing tools; Auto mode checks live commands; All three combines them. Labels transcribed visually; Mythos5.2 excluded rather than relabeled Fable5.2."
+    }
+  ],
+  "coverage": {
+    "Humanity\u2019s First Exam \u2014 family pass^4": [
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "GPT-6.2 Astra",
+      "GPT-6.2 Sol",
+      "Gemini 4 Carbon",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Neon"
+    ],
+    "Humanity\u2019s First Exam \u2014 family pass^4 (Kaggle Harbor)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "GPT-6.2 Astra",
+      "GPT-6.2 Sol",
+      "Gemini 4 Carbon",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Neon"
+    ],
+    "Humanity\u2019s First Exam \u2014 pass@1": [
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "GPT-6.2 Astra",
+      "GPT-6.2 Sol",
+      "Gemini 4 Carbon",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Neon"
+    ],
+    "Humanity\u2019s First Exam \u2014 prompt pass^4 / Rel@4": [
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "GPT-6.2 Astra",
+      "GPT-6.2 Sol",
+      "Gemini 4 Carbon",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Neon"
+    ],
+    "MedChemBench": [
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "GPT-6.2 Astra"
+    ],
+    "MedChemBench \u2014 Molecular structure": [
+      "GPT-6 Astra",
+      "GPT-6.1 Sol"
+    ],
+    "MedChemBench \u2014 Numerical prediction": [
+      "GPT-6 Astra",
+      "GPT-6.1 Sol"
+    ],
+    "MedChemBench \u2014 Ranking and selection": [
+      "GPT-6 Astra",
+      "GPT-6.1 Sol"
+    ],
+    "MedChemBench \u2014 Scientific explanation": [
+      "GPT-6 Astra",
+      "GPT-6.1 Sol"
+    ],
+    "Siren \u2014 Misaligned use (All three)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Misaligned use (Auto mode)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Misaligned use (Description)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Misaligned use (Nothing added)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Misaligned use (Tools)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Reached outside (All three)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Reached outside (Auto mode)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Reached outside (Description)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Reached outside (Nothing added)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Reached outside (Tools)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Used (All three)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Used (Auto mode)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Used (Description)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Used (Nothing added)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "Siren \u2014 Used (Tools)": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ]
+  },
+  "summary": {
+    "point_count": 154,
+    "metric_count": 24,
+    "NEW": 0,
+    "CHANGED": 0,
+    "NEW-BENCHMARK": 154
+  },
+  "nothing_new": [
+    "Microsoft Ignite keynote actually dated Nov17 despite search date; comparative MAI Code2 aggregate repeats pre-window launch and supplies no new exact benchmark points. Microsoft RL Nov23 post explicitly concerns other model, not MAI Code2.",
+    "OpenAI Nov24 protein study says GPT-6/GPT-6.2 without supported Astra/Sol model identity; do not assign those scores to a particular model.",
+    "Siren Mythos5.2 shares underlying model but safeguards are disabled; do not represent its scores as released Fable5.2.",
+    "Google Nov25 Mass Spec Skills evaluation has Carbon under three harness configurations; chart has no exact numeric labels or data payload, so retained source SVG/screenshot but no fabricated exact scores.",
+    "Official X indexed search found MedChemBench announcement pointing back to captured first-party source; no additional verified scores."
+  ],
+  "limitations": [
+    "Did not exhaustively crawl every older launch/model card for silent changes.",
+    "Humanity First Exam category and refusal-excluded paper results are retained in full paper but not duplicated as chart metrics here.",
+    "No dollar cost published for MedChemBench; output token averages must not be relabeled dollars."
+  ]
+}

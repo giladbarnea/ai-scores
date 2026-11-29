@@ -18,9 +18,9 @@
   await settle();
   const arc = plot("arc-agi-2");
   const fullScoreTicks = [...plot("vals-index").querySelectorAll(".score-axis text")].map(node => Number(node.textContent));
-  assert(Math.min(...fullScoreTicks) <= 63.94 && Math.max(...fullScoreTicks) >= 71.31
+  assert(Math.min(...fullScoreTicks) <= 62.26 && Math.max(...fullScoreTicks) >= 70.06
     && Math.max(...fullScoreTicks) - Math.min(...fullScoreTicks) <= 20,
-    `The default Vals Cost scatter must fit its 63.94–71.31 scores, not retain the bar's 0–100 range: ${fullScoreTicks}`);
+    `The default Vals Cost scatter must fit its 62.26–70.06 scores, not retain the bar's 0–100 range: ${fullScoreTicks}`);
   const originalLimits = arc.dataset.xLimits;
   const originalPoint = center(arc.querySelector('.marker.m-opus-5-5[data-level="max"] use'));
   setModels(["opus-5-5", "sonnet-5-5"]);

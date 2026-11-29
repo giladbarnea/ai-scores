@@ -7,7 +7,7 @@
     document.querySelector(`label[for="x-${mode}"]`).click();
     const plots = [...document.querySelectorAll(".panel .plot")].filter(plot => plot.getBoundingClientRect().width);
     assert(plots.length > 80, `Without JavaScript, ${mode} must still render the benchmark collection, got ${plots.length}`);
-    const intelligence = plots.find(plot => plot.dataset.metric === "aa-intelligence-index");
+    const intelligence = plots.find(plot => plot.dataset.metric === "aa-intelligence-index-v5-0-2");
     assert(intelligence.querySelectorAll(".lab-icon path").length > 0, "No-JavaScript charts must contain real SVG lab icons");
     assert([...intelligence.querySelectorAll(".name text")].some(text => text.textContent === "4 Hydrogen"),
       "No-JavaScript charts must retain the compact model number and name");
@@ -34,7 +34,7 @@
   }
   document.querySelector('label[for="x-effort"]').click();
   for (const input of document.querySelectorAll('input[id^="show-"]')) input.checked = input.value === "opus-5-5";
-  const starts = [...document.querySelectorAll('.panel[data-chart="aa-intelligence-index"] .start text')]
+  const starts = [...document.querySelectorAll('.panel[data-chart="aa-intelligence-index-v5-0-2"] .start text')]
     .filter(label => label.getBoundingClientRect().width && label.textContent === "34.8");
   assert(starts.length === 1, "The no-JavaScript model filter must retain the remaining shared start score");
   for (const input of document.querySelectorAll('input[id^="show-"]')) input.checked = true;
