@@ -2934,7 +2934,7 @@ tr.first > * { border-top: 1px solid var(--grid); }
   background: var(--surface); color: var(--ink-1); }
 #zoom[open] { display: flex; flex-direction: column; }
 #zoom::backdrop { background: rgba(0, 0, 0, .45); }
-@media (max-width: 699.98px) { #zoom { padding: 16px 16px 12px; } }
+@media (max-width: 699.98px) { #zoom { padding: 16px 16px 12px; } .zoom-plot { margin-inline: -16px; } }
 #zoom:focus { outline: none; }
 .zoom-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
 .zoom-head h3 { margin: 0; font-size: 22px; }
