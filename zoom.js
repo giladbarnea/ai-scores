@@ -469,13 +469,15 @@
   function decorateLabIcons(plot) {
     const labels = [...plot.querySelectorAll(".name text, tspan.name")]
       .filter(text => text.textContent.startsWith("\u2003") && text.getClientRects().length)
-      .map(text => ({ text, start: text.getStartPositionOfChar(0), anchor: getComputedStyle(text).textAnchor }));
-    for (const { text, start, anchor } of labels) {
+      .map(text => {
+        const style = getComputedStyle(text);
+        return { text, start: text.getStartPositionOfChar(0), anchor: style.textAnchor, fontSize: parseFloat(style.fontSize) };
+      });
+    for (const { text, start, anchor, fontSize } of labels) {
       const model = data.models.find(model => text.closest(".m-" + model.slug)
         || text.parentElement.dataset.model === model.slug);
       const lab = model.name.startsWith("GPT-") ? "openai" : model.name.startsWith("Gemini ") ? "googlegemini"
         : "anthropic";
-      const fontSize = parseFloat(getComputedStyle(text).fontSize);
       const icon = element(text.ownerSVGElement, "svg", { x: start.x, y: start.y - fontSize * 0.76, width: fontSize * 0.8, height: fontSize * 0.8,
         viewBox: "0 0 24 24", class: "lab-icon", "aria-hidden": "true" }, { fill: "var(--ink-3)" });
       if (text.tagName === "tspan") text.parentElement.before(icon);
