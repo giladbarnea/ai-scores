@@ -84,6 +84,7 @@ GEMINI_4_HYDROGEN = Model("Gemini 4 Hydrogen", Color("series-10", "#ba9d79"))
 GEMINI_4_NEON = Model("Gemini 4 Neon", Color("series-11", "#6db7fa"))
 MAI_CODE_2 = Model("MAI Code 2", Color("series-12", "#dc8ae0"))
 MODELS = [GEMINI_4_NEON, MAI_CODE_2, GPT_6_ASTRA, GPT_6_2_ASTRA, GPT_6_1_SOL, GPT_6_2_SOL, CLAUDE_FABLE_5_2, CLAUDE_OPUS_5_5, CLAUDE_SONNET_5_5, GEMINI_4_CARBON, GEMINI_4_HYDROGEN]
+DEFAULT_MODELS = frozenset({GEMINI_4_NEON, GEMINI_4_CARBON, GPT_6_2_ASTRA, CLAUDE_FABLE_5_2, CLAUDE_OPUS_5_5})
 COLORS = [SURFACE, PAGE, TEXT_PRIMARY, TEXT_SECONDARY, TEXT_MUTED, GRIDLINE, BASELINE, BORDER,
           *(model.color for model in MODELS)]
 
@@ -2980,15 +2981,17 @@ FILTER_ICON = ('<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h8m4 0h
 CHEVRON_ICON = '<svg class="chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>'
 
 
-def chip_html(name: str, input_id: str, value: str, label: str, color: str) -> str:
+def chip_html(name: str, input_id: str, value: str, label: str, color: str, checked: bool = True) -> str:
     """A multi-select chip whose checkbox lives inside it, so CSS styles it from its own state.
 
     >>> chip_html("model", "show-a", "a", "A", "ink-2").count('checked')
     1
+    >>> chip_html("model", "show-a", "a", "A", "ink-2", checked=False).count('checked')
+    0
     """
     return (f'<label class="chip" for="{input_id}" style="--series: var(--{color})">'
             f'<input type="checkbox" class="toggle" name="{name}" id="{input_id}" value="{value}" '
-            f'data-label="{html.escape(label)}" checked><span class="tick">{CHECK_ICON}</span>{html.escape(label)}</label>')
+            f'data-label="{html.escape(label)}"{" checked" if checked else ""}><span class="tick">{CHECK_ICON}</span>{html.escape(label)}</label>')
 
 
 def filter_group_html(group: str, title: str, chips: str) -> str:
@@ -3001,8 +3004,8 @@ def filter_group_html(group: str, title: str, chips: str) -> str:
 
 def controls_html() -> str:
     """The sticky bar: a filters disclosure and the x-axis switch, with the model and thinking-level chips below."""
-    models = "".join(chip_html("model", f"show-{model.slug}", model.slug, model.name, model.color.variable)
-                     for model in MODELS)
+    models = "".join(chip_html("model", f"show-{model.slug}", model.slug, model.name, model.color.variable,
+                              checked=model in DEFAULT_MODELS) for model in MODELS)
     levels = "".join(chip_html("thinking-level", f"level-{level}", level, level.replace("-", " "), "ink-2")
                      for level in FILTER_LEVELS)
     axes = "".join(f'<label for="x-{mode}"><input type="radio" class="toggle" name="x-axis" id="x-{mode}" value="{mode}"'

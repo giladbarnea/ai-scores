@@ -30,7 +30,7 @@
   document.getElementById("levels-none").click();
   models.forEach(input => { if (input.checked) input.click(); });
   const empty = new URL(location.href).searchParams;
-  assert(empty.has("models") && empty.get("models") === "", "No models must be explicit, not confused with the all-models default");
+  assert(empty.has("models") && empty.get("models") === "", "No models must be explicit, not confused with the five-model default");
   assert(empty.has("levels") && empty.get("levels") === "", "No levels must be explicit, not confused with the all-levels default");
   const back = new Promise(resolve => window.addEventListener("popstate", resolve, { once: true }));
   history.back();

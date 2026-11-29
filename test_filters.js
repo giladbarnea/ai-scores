@@ -101,6 +101,8 @@
   const reset = document.querySelector('.plot[data-metric="aa-intelligence-index"]');
   assert([...reset.querySelectorAll(".marker")].filter(visible).length === 46, "All must restore every published AA Index point");
   const defaults = new URL(location.href).searchParams;
-  assert(!defaults.has("models") && !defaults.has("levels") && !defaults.has("axis"), "The all-model, all-level effort view must keep a clean URL");
+  const allModels = [...document.querySelectorAll('input[name="model"]')].map(input => input.value).join(",");
+  assert(defaults.get("models") === allModels && !defaults.has("levels") && !defaults.has("axis"),
+    "The all-model view must explicitly list every model while all levels and effort remain implicit");
   return "Thinking-level filter checks passed: effort, Cost dominance, model combinations, sparse/unknown results, hidden empty charts, reset and zoom";
 })();

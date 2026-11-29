@@ -882,7 +882,7 @@
     for (const [name, inputs] of [["models", modelInputs], ["levels", levelInputs]]) {
       const selection = params.get(name);
       const values = new Set(selection?.split(","));
-      inputs.forEach(input => { input.checked = selection === null || values.has(input.value); });
+      inputs.forEach(input => { input.checked = selection === null ? input.defaultChecked : values.has(input.value); });
     }
     document.getElementById("x-cost").checked = params.get("axis") === "cost";
     document.getElementById("x-effort").checked = params.get("axis") !== "cost";
@@ -892,7 +892,7 @@
     const url = new URL(location.href);
     for (const [name, inputs] of [["models", modelInputs], ["levels", levelInputs]]) {
       const selected = inputs.filter(input => input.checked).map(input => input.value);
-      if (selected.length === inputs.length) url.searchParams.delete(name);
+      if (inputs.every(input => input.checked === input.defaultChecked)) url.searchParams.delete(name);
       else url.searchParams.set(name, selected.join(","));
     }
     if (document.getElementById("x-cost").checked) url.searchParams.set("axis", "cost");
@@ -949,6 +949,7 @@
   function showUrlView() {
     versionOverrides.clear();
     readViewFromUrl();
+    writeViewToUrl();
     showSelection();
     renderCharts();
   }

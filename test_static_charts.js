@@ -2,6 +2,7 @@
 (() => {
   if (document.body.classList.contains("zoomable")) return "Static checks require page scripting disabled";
   const assert = (condition, message) => { if (!condition) throw new Error(message); };
+  for (const input of document.querySelectorAll('input[id^="show-"]')) input.checked = true;
   for (const mode of ["effort", "cost"]) {
     document.querySelector(`label[for="x-${mode}"]`).click();
     const plots = [...document.querySelectorAll(".panel .plot")].filter(plot => plot.getBoundingClientRect().width);
