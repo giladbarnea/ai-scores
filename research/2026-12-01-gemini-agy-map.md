@@ -12,13 +12,15 @@ confidence: Descriptive reading of published benchmarks (scores checked 29 Nov 2
 
 ## Bottom line
 
+Gilad reviewed this note on Dec 1. His working rules take priority over the benchmark reading below. Experience with real tasks and cost come first. The benchmark rows for reasoning, coding and hardest code were rejected.
+
 | If you are doing… | Good choices (pick by quota) |
 |---|---|
-| Hard reasoning, research, reviews, design decisions | Fable high–max · Astra xhigh–max · **Neon xhigh** |
-| Agentic coding: multi-step work in a harness, terminal tasks | **Neon xhigh** · Fable high · Astra xhigh · Opus max |
-| The hardest code: large, novel or subtle changes | Astra xhigh–max · Fable high–max. Neon xhigh is one step below. |
-| Planned worker tasks with a clear spec | Sol high–xhigh · **Hydrogen xhigh** · Neon medium |
-| Anything | Skip **Carbon**. |
+| Hard reasoning, research, reviews, design decisions | Gilad's map: Fable high–max is clearly ahead of Neon and of Astra. |
+| Coding | Sol xhigh+ · Opus high (medium+) · Astra medium–high. Never Fable. No max, which costs too much and sometimes does worse than xhigh. Neon only at high, and only if it is cheaper than Opus: see `2026-12-01-neon-opus-hydrogen-sonnet.md`. |
+| The hardest code | Sol max · Opus high–xhigh · Astra high–xhigh |
+| Planned worker tasks with a clear spec | Sol high–xhigh · **Hydrogen xhigh** · Neon medium (accepted). Hydrogen for coding is a last resort, because it costs 5–6× Sol per task. |
+| Anything | Skip **Carbon** (accepted). |
 
 Never run Neon or Hydrogen at low. Their scores drop sharply below medium. The Gemini models have no max level. Carbon stops at high.
 
